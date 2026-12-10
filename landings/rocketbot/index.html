@@ -17,7 +17,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
 
 <script>document.documentElement.classList.add('js')</script>
 
@@ -95,8 +95,8 @@
   --text-on-dark:#FFFFFF; --text-muted-dark:#C9C9CF; --text-on-light:#141414; --text-body-light:#334155;
   --state-ok:#86EFAC; --state-run:#F8B126; --state-alert:#F8A5A5;
 
-  --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:'Montserrat',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:var(--sans); /* Una sola tipografía: Montserrat */
   --ease:cubic-bezier(0.22,1,0.36,1);
   --wrap:1240px; --gut:32px; --pad:104px;
   /* Escala tipográfica (referencia Elementor) */
@@ -110,7 +110,7 @@
    ========================================================= */
 *,*::before,*::after{ box-sizing:border-box; }
 html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-body{ margin:0; background:var(--iac-night); color:var(--text-on-dark); font-family:var(--sans); font-size:var(--fs-body); line-height:1.65; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; overflow-x:hidden; overflow-x:clip; }
+body{ margin:0; background:var(--iac-night); color:var(--text-on-dark); font-family:var(--sans); font-size:var(--fs-body); line-height:1.65; font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; overflow-x:hidden; overflow-x:clip; }
 img,svg{ display:block; max-width:100%; }
 a{ color:inherit; }
 button,input,select,textarea{ font:inherit; color:inherit; }
@@ -877,7 +877,7 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
         <h1 id="t-hero" class="rv">Tu equipo no fue contratado para copiar y pegar. <span class="hl">Pero lo hace todos los días.</span></h1>
         <!-- Variante B (A/B): Cada mes, las mejores personas de tu empresa pierden cientos de horas en trabajo que <span class="hl">un robot haría en minutos.</span> -->
         <!-- Variante C (A/B): El trabajo repetitivo no se ve en el organigrama. <span class="hl">Se ve en tus resultados.</span> -->
-        <p class="hero-sub rv" style="--i:1">Facturas, pólizas y pedidos que hoy se procesan a mano: con Rocketbot, IAC pone robots de software e inteligencia artificial a trabajar sobre tus sistemas actuales, sin cambiarlos.</p>
+        <p class="hero-sub rv" style="--i:1">Facturas, pólizas y pedidos que hoy se hacen a mano: con Rocketbot, IAC pone robots de software e IA a trabajar sobre tus sistemas actuales, sin cambiarlos.</p>
         <div class="hero-ctas rv" style="--i:2">
           <a class="btn btn-primary magnetic" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="primario">Encuentra tus primeros 3 procesos para automatizar <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a class="btn btn-ghost" href="#simulacion" data-ev="cta_hero_click" data-ev-cta="secundario" data-replay>Mira cómo trabaja un robot</a>

@@ -50,7 +50,7 @@ Abre la página con `?revision` al final de la URL (por ejemplo `index.html?revi
 
 ## Escala tipográfica
 
-Plus Jakarta Sans para todo el texto y JetBrains Mono para los datos.
+Montserrat es la única tipografía de la página, también en datos, horas y contadores (con cifras tabulares para que no salten al animarse).
 
 | Elemento | Tamaño |
 |---|---|
