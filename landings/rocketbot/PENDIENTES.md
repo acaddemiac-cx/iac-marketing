@@ -12,7 +12,7 @@ Abre la página con `?revision` al final de la URL (por ejemplo `index.html?revi
 | `[LOGO OFICIAL]` Aciturri | Casos de éxito | Ídem. |
 | `[LOGO OFICIAL]` Hospital Pablo Tobón Uribe | Casos de éxito | Ídem. |
 | Clientes no nombrados | Casos de éxito | Conciliación bancaria, retail y e-commerce llevan un ícono de sector y el rótulo "Cliente confidencial", porque Rocketbot no publica sus nombres. |
-| `[LOGOS AUTORIZADOS]` franja de marcas | Casos de éxito | Samsung, Ricoh, BDO, Lockton, Decameron, Juan Valdez, Protección y Agrosuper (clientes que publica Rocketbot). Hoy van con su nombre. Cambiar por el logo oficial en gris, solo con autorización. |
+| Franja de marcas | Casos de éxito | Samsung, Ricoh, BDO, Lockton, Juan Valdez y Agrosuper usan los logos subidos a iaclatam.com. **Falta el logo de Protección**, que hoy va como texto. |
 | `[SI APLICAN]` sellos de certificación | Footer (oculto) | |
 
 ## [CONFIRMAR]
@@ -46,7 +46,8 @@ Abre la página con `?revision` al final de la URL (por ejemplo `index.html?revi
 - **Aislamiento del tema:** todo va dentro de `#iac-rb`, las clases llevan el prefijo `irb-` y las animaciones `irb-`, para no chocar con el tema.
 - **Contenido:** la landing ya no tiene menú, formulario, cierre ni footer. Usa la cabecera y el pie del sitio.
 - **CTA del hero y de la calculadora:** si la página tiene un elemento con ID CSS `diagnostico` (por ejemplo, un formulario de Elementor), bajan hasta él. Si no existe, abren WhatsApp con un mensaje prellenado. La calculadora incluye el cálculo en ese mensaje.
-- **WhatsApp flotante:** si el sitio ya tiene uno, bórralo de `index.html` o déjalo uno solo.
+- **WhatsApp:** la landing ya no trae botón propio; usa el del sitio.
+- **Animaciones:** se mantienen aunque el equipo del visitante tenga desactivados los efectos de animación. El script lleva `data-no-optimize`, `data-no-defer`, `data-cfasync="false"` y `nowprocket` para que LiteSpeed, WP Rocket o Cloudflare no lo retrasen.
 - **GA4 y Meta:** el código del widget no carga GA4 ni el píxel de Meta, porque eso lo hace el sitio (GTM o un plugin). Los eventos se envían a `gtag` o `dataLayer` si existen.
 - **Schema JSON-LD:** va incluido. Si Yoast o Rank Math ya publican el de la organización, puede quedar duplicado.
 

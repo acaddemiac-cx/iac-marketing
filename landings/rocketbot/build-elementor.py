@@ -138,6 +138,15 @@ def fix_literal(m):
     return q + body_ + q
 js = re.sub(r"(')((?:[^'\\\n]|\\.)*)'", fix_literal, js)
 
+# Script robusto ante optimizadores (LiteSpeed, WP Rocket, Cloudflare):
+# no se difiere ni se retrasa, y arranca cuando el DOM está listo.
+NOOPT = 'data-no-optimize="1" data-no-defer="1" data-cfasync="false" nowprocket'
+inner = js.strip()
+assert inner.startswith('<script>') and inner.endswith('</script>')
+inner = inner[len('<script>'):-len('</script>')].strip()
+js = ('<script ' + NOOPT + '>\n(function(){\n  function boot(){\n' + inner +
+      '\n  }\n  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();\n})();\n</script>')
+
 out = f"""<!-- ==========================================================
      Landing Rocketbot por IAC · Código para un widget HTML de Elementor
      Generado desde index.html con build-elementor.py. No editar a mano:
@@ -151,7 +160,7 @@ out = f"""<!-- ==========================================================
 {css_out}
 </style>
 <div id="iac-rb" class="iac-rb">
-<script>document.getElementById('iac-rb').classList.add('js');</script>
+<script data-no-optimize="1" data-no-defer="1" data-cfasync="false" nowprocket>document.getElementById('iac-rb').classList.add('js');</script>
 {markup}
 </div>
 {js.strip()}
