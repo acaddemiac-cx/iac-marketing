@@ -36,18 +36,19 @@ Abre la página con `?revision` al final de la URL (por ejemplo `index.html?revi
 
 | Marcador | Dónde | Qué falta |
 |---|---|---|
-| Endpoint del formulario / CRM | `<form id="lead" data-endpoint="">` | Sin endpoint, el envío abre un correo prellenado a info@iaclatam.com. |
 | ID de GA4 | `<head>`, snippet comentado | Eventos ya conectados: `cta_hero_click`, `industria_tab`, `calculadora_uso`, `form_start`, `form_submit`, `whatsapp_click`, `scroll_75`, `demo_repetir`. |
 | ID del píxel de Meta | `<head>`, snippet comentado | Eventos `ViewContent` y `Lead` ya conectados. |
 | og:image | `<head>` | Imagen 1200×630 con marca IAC. |
 
-## Formulario y conversión
+## Elementor
 
-- **Formulario en dos pasos:** primero contacto (nombre, correo corporativo, empresa y celular opcional) y después operación (cargo, sector, país, tamaño y tarea). El paso 2 dispara el evento `form_step2`.
-- **Versión corta para pauta:** se muestra solo el paso 1 cuando la URL lleva `?form=corto` o `utm_medium=cpc`, `ppc`, `paid`, `paid_social`, `paidsocial` o `display`. Hay que confirmar con el equipo de pauta qué valores de `utm_medium` usan.
-- **Calculadora:** "Validar este cálculo con un especialista" lleva al formulario con el resultado ya escrito en la tarea y origen `calculadora` (evento `calc_cta_click`). "Enviar por WhatsApp" abre el chat con el cálculo en el mensaje.
-- **WhatsApp:** botón "Hablar ahora por WhatsApp" dentro del formulario, además del botón flotante.
-- El envío incluye los campos `origen` (formulario o calculadora) y `version` (completa o corta) para medir en el CRM.
+- **Código:** `elementor-rocketbot.html` se pega en un widget **HTML** de Elementor. Se genera desde `index.html` con `python3 build-elementor.py`: no se edita a mano.
+- **Aislamiento del tema:** todo va dentro de `#iac-rb`, las clases llevan el prefijo `irb-` y las animaciones `irb-`, para no chocar con el tema.
+- **Contenido:** la landing ya no tiene menú, formulario, cierre ni footer. Usa la cabecera y el pie del sitio.
+- **CTA del hero y de la calculadora:** si la página tiene un elemento con ID CSS `diagnostico` (por ejemplo, un formulario de Elementor), bajan hasta él. Si no existe, abren WhatsApp con un mensaje prellenado. La calculadora incluye el cálculo en ese mensaje.
+- **WhatsApp flotante:** si el sitio ya tiene uno, bórralo de `index.html` o déjalo uno solo.
+- **GA4 y Meta:** el código del widget no carga GA4 ni el píxel de Meta, porque eso lo hace el sitio (GTM o un plugin). Los eventos se envían a `gtag` o `dataLayer` si existen.
+- **Schema JSON-LD:** va incluido. Si Yoast o Rank Math ya publican el de la organización, puede quedar duplicado.
 
 ## Datos ilustrativos (rotulados en la página)
 

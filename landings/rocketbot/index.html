@@ -173,47 +173,15 @@ section[id]{ scroll-margin-top:84px; }
 .btn-sm{ min-height:42px; padding:9px 18px; font-size:13.5px; }
 
 /* =========================================================
-   4. Progreso y menú
+   4. Barra de progreso
    ========================================================= */
 .progress{ position:fixed; top:0; left:0; right:0; height:2px; background:var(--iac-amber); transform-origin:0 50%; transform:scaleX(0); z-index:70; pointer-events:none; }
 html:not(.js) .progress{ display:none; }
-.nav{ position:fixed; z-index:60; top:14px; left:50%; width:min(1200px, calc(100% - 24px)); transform:translateX(-50%); display:flex; align-items:center; gap:14px; padding:8px 8px 8px 22px; background:rgba(0,0,0,.85); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border:1px solid var(--iac-line-dark); border-radius:999px; transition:transform .35s var(--ease), border-color .35s var(--ease); }
-.nav.compact{ transform:translateX(-50%) translateY(-6px) scale(.97); border-color:#34343A; }
-.brand{ display:flex; align-items:center; gap:14px; text-decoration:none; color:#fff; flex:none; }
-.logo-iac{ display:inline-flex; font-weight:800; font-size:24px; letter-spacing:1px; line-height:1; color:#fff; }
-.logo-iac .a{ position:relative; }
-.logo-iac .a::after{ content:""; position:absolute; left:50%; bottom:-7px; transform:translateX(-50%); border-left:6px solid transparent; border-right:6px solid transparent; border-top:6px solid var(--iac-amber); }
-.brand-sep{ width:1px; height:28px; background:#3A3A40; }
-.brand-dist{ display:flex; flex-direction:column; line-height:1.15; }
-.brand-dist small{ font-size:10.5px; color:#A3A3AB; font-weight:500; }
-.brand-dist span{ font-size:14px; font-weight:700; color:#fff; letter-spacing:-.2px; }
-.nav-links{ display:flex; align-items:center; gap:2px; list-style:none; margin:0 0 0 auto; padding:0; }
-.nav-links a{ position:relative; display:block; padding:10px 12px; font-size:13.5px; font-weight:500; color:#C9C9CF; text-decoration:none; border-radius:999px; transition:color .18s; }
-.nav-links a:hover, .nav-links a.active{ color:#fff; }
-.nav-links a.active::before{ content:""; position:absolute; left:50%; bottom:3px; width:5px; height:5px; margin-left:-2.5px; border-radius:50%; background:var(--iac-amber); }
-.nav-cta{ flex:none; }
-.nav-toggle{ display:none; margin-left:auto; width:44px; height:44px; border-radius:50%; border:1px solid #3A3A40; background:transparent; cursor:pointer; align-items:center; justify-content:center; }
-.nav-toggle span{ position:relative; width:18px; height:1.5px; background:#fff; }
-.nav-toggle span::before,.nav-toggle span::after{ content:""; position:absolute; left:0; width:18px; height:1.5px; background:#fff; transition:transform .2s var(--ease); }
-.nav-toggle span::before{ top:-6px; } .nav-toggle span::after{ top:6px; }
-.nav.open .nav-toggle span{ background:transparent; }
-.nav.open .nav-toggle span::before{ transform:translateY(6px) rotate(45deg); }
-.nav.open .nav-toggle span::after{ transform:translateY(-6px) rotate(-45deg); }
-@media (max-width:1139px){
-  .nav{ border-radius:28px; flex-wrap:wrap; padding:8px 8px 8px 18px; }
-  .nav-toggle{ display:inline-flex; }
-  .nav-links, .nav-cta{ display:none; }
-  .nav.open .nav-links{ display:flex; flex-direction:column; align-items:stretch; width:100%; margin:6px 0 0; padding:8px 0 4px; border-top:1px solid var(--iac-line-dark); }
-  .nav.open .nav-links a{ padding:13px 10px; font-size:15px; }
-  .nav.open .nav-links a.active::before{ left:auto; right:12px; top:50%; bottom:auto; margin:-2.5px 0 0; }
-  .nav.open .nav-cta{ display:inline-flex; width:100%; margin:4px 0 8px; }
-}
-@media (max-width:399px){ .brand{ gap:10px; } .brand-dist small{ font-size:9.5px; } .brand-dist span{ font-size:13px; } }
 
 /* =========================================================
    5. Hero
    ========================================================= */
-.hero{ padding-top:calc(var(--pad) + 64px); overflow:hidden; }
+.hero{ overflow:hidden; }
 .hero::after{ content:""; position:absolute; pointer-events:none; width:900px; height:900px; right:-220px; top:-80px; background:radial-gradient(closest-side, rgba(248,177,38,.11), rgba(248,177,38,0) 72%); }
 .hero-grid{ display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:56px; align-items:center; }
 .hero .kicker{ color:var(--text-muted-dark); }
@@ -243,7 +211,7 @@ html:not(.js) .progress{ display:none; }
 .ops-foot small{ display:block; margin-top:4px; font-family:var(--mono); font-size:10.5px; color:#8A8A93; }
 .ops-count{ font-family:var(--mono); font-weight:700; font-size:38px; line-height:1; color:var(--iac-amber); letter-spacing:-1px; }
 @media (max-width:1023px){ .hero-grid{ grid-template-columns:minmax(0,1fr); gap:44px; } .ops{ max-width:560px; } }
-@media (max-width:479px){ .hero{ padding-top:116px; } .hero-ctas .btn{ width:100%; } .row{ grid-template-columns:38px minmax(0,1fr) auto; gap:9px; font-size:11px; } .r-s{ font-size:9.5px; } .ops-count{ font-size:30px; } }
+@media (max-width:479px){ .hero-ctas .btn{ width:100%; } .row{ grid-template-columns:38px minmax(0,1fr) auto; gap:9px; font-size:11px; } .r-s{ font-size:9.5px; } .ops-count{ font-size:30px; } }
 
 /* =========================================================
    6. Franja de cifras
@@ -686,7 +654,7 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 /* =========================================================
    14. Calculadora
    ========================================================= */
-.calc{ display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:20px; margin-top:40px; align-items:stretch; }
+.calc{ display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:20px; margin-top:40px; align-items:start; }
 .calc-in{ background:var(--card-l); border:1px solid var(--line-l); border-radius:20px; padding:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px 20px; align-content:start; }
 .calc-in .full{ grid-column:1 / -1; }
 .field label, .field .lbl{ display:block; font-size:13px; font-weight:600; color:var(--text-on-light); margin-bottom:8px; }
@@ -734,8 +702,11 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 /* =========================================================
    15. Preguntas frecuentes
    ========================================================= */
-.faq{ display:grid; grid-template-columns:minmax(0,4fr) minmax(0,8fr); gap:56px; }
-.faq-list{ border-top:1px solid var(--iac-line-dark); }
+.faq{ max-width:860px; margin:0 auto; }
+.faq-hd{ text-align:center; margin-bottom:36px; }
+.faq-hd .kicker{ justify-content:center; }
+.faq-hd .title{ margin:0 auto; }
+.faq-list{ border-top:1px solid var(--iac-line-dark); text-align:left; }
 .faq details{ border-bottom:1px solid var(--iac-line-dark); }
 .faq summary{ list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:flex-start; gap:24px; padding:20px 0; font-size:var(--fs-sub); font-weight:600; letter-spacing:-.2px; color:#fff; }
 .faq summary::-webkit-details-marker{ display:none; }
@@ -745,91 +716,11 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 .faq details[open] summary .pm{ border-color:var(--iac-amber); }
 .faq details[open] summary .pm::after{ transform:rotate(0deg); }
 .faq .ans{ padding:0 52px 22px 0; color:var(--text-muted-dark); }
-@media (max-width:899px){ .faq{ grid-template-columns:1fr; gap:28px; } .faq .ans{ padding-right:0; } }
+@media (max-width:899px){ .faq .ans{ padding-right:0; } }
 
 /* =========================================================
-   16. Formulario
+   16. Botón flotante de WhatsApp
    ========================================================= */
-.form-sec{ padding-bottom:calc(var(--pad) + 90px); }
-.form{ max-width:860px; margin:0 auto; background:var(--iac-night); color:#fff; border:1px solid var(--iac-line-dark); border-radius:24px; padding:36px; }
-.form-hd{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; margin-bottom:22px; }
-.fsteps{ display:flex; align-items:center; gap:12px; margin-bottom:22px; font-size:12.5px; font-weight:600; color:#8A8A93; }
-.fs{ display:inline-flex; align-items:center; gap:8px; }
-.fs b{ display:grid; place-items:center; width:24px; height:24px; border-radius:50%; border:1px solid #3A3A40; font-size:11.5px; }
-.fs.on{ color:#fff; } .fs.on b{ background:var(--iac-amber); border-color:var(--iac-amber); color:#111; }
-.fs-l{ flex:1; height:1px; background:#3A3A40; max-width:120px; }
-.fstep{ border:0; margin:0; padding:0; min-width:0; }
-.fend{ margin-top:16px; }
-.opt{ font-weight:400; color:#A3A3AB; }
-.factions{ display:flex; gap:10px; }
-.factions .btn{ flex:1; margin-top:6px; }
-.factions .f-back{ flex:0 0 auto; }
-.form .factions .btn{ width:auto; }
-.form .form-hd .btn{ width:auto; margin-top:0; }
-@media (max-width:599px){ .form .form-hd .btn{ width:100%; } }
-.js .form:not(.short) .fstep[data-step="2"]{ display:none; }
-.js .form.s2 .fstep[data-step="1"]{ display:none; }
-.js .form.s2 .fstep[data-step="2"]{ display:block; }
-.form.short .fsteps, .form.short .fstep[data-step="2"]{ display:none!important; }
-.js .form:not(.short):not(.s2) .consent, .js .form:not(.short):not(.s2) #e-consent{ display:none; }
-.form-hd p{ font-size:var(--fs-sub); font-weight:700; }
-.form-hd small{ display:block; margin-top:4px; font-size:13px; color:var(--text-muted-dark); }
-.fgrid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-.fgrid .full{ grid-column:1 / -1; }
-.f label{ display:block; margin-bottom:7px; font-size:13px; font-weight:600; color:#E4E4E8; }
-.f input, .f select, .f textarea{ width:100%; min-height:48px; padding:11px 14px; border-radius:12px; border:1px solid #34343A; background:var(--iac-surface-2); color:#fff; font-size:14px; transition:border-color .18s; }
-.f select{ -webkit-appearance:none; appearance:none; padding-right:40px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%23C9C9CF' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 16px center; }
-.f select option{ background:#1B1B1F; color:#fff; }
-.f textarea{ min-height:100px; resize:vertical; line-height:1.5; }
-.f input::placeholder, .f textarea::placeholder{ color:#8A8A93; }
-.f input:focus, .f select:focus, .f textarea:focus{ outline:2px solid var(--iac-amber); outline-offset:1px; border-color:var(--iac-amber); }
-.f input[aria-invalid="true"], .f select[aria-invalid="true"]{ border-color:var(--state-alert); }
-.err{ margin-top:6px; font-size:12.5px; color:var(--state-alert); }
-.err:empty{ display:none; }
-.cnote{ grid-column:1 / -1; display:flex; gap:12px; padding:14px 16px; border:1px solid #4A3A16; background:rgba(248,177,38,.06); border-radius:14px; color:#E9E9EC; }
-.cnote::before{ content:""; flex:none; width:6px; height:6px; margin-top:8px; border-radius:50%; background:var(--iac-amber); }
-.cnote[hidden]{ display:none; }
-.consent{ display:flex; gap:12px; align-items:flex-start; font-size:13px; color:var(--text-muted-dark); }
-.consent input{ flex:none; width:20px; height:20px; margin-top:1px; accent-color:var(--iac-amber); }
-.consent a{ color:#fff; }
-.form .btn{ width:100%; margin-top:6px; }
-.form :focus-visible{ outline-color:var(--iac-amber); }
-.form-ok h4{ font-size:22px; }
-.form-ok p{ margin-top:10px; color:var(--text-muted-dark); }
-.form-ok .okc{ width:48px; height:48px; border-radius:50%; background:var(--iac-amber); display:grid; place-items:center; margin-bottom:20px; }
-.form-ok .okc path{ stroke:#111; stroke-width:2.2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
-@media (max-width:599px){ .fgrid{ grid-template-columns:1fr; } .form{ padding:22px 18px; border-radius:20px; } }
-
-/* =========================================================
-   17. Cierre y footer
-   ========================================================= */
-.foot{ background:var(--iac-black); color:#fff; padding-bottom:40px; }
-.close-band{ position:relative; margin-top:-96px; background:var(--iac-amber); color:#111; border-radius:28px; padding:48px 56px 56px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:32px; align-items:center; overflow:hidden; box-shadow:0 30px 60px -30px rgba(0,0,0,.5); }
-.close-band p{ font-size:26px; font-weight:700; letter-spacing:-.6px; line-height:1.2; max-width:720px; position:relative; z-index:1; }
-.close-band .btn{ position:relative; z-index:1; }
-.close-band :focus-visible{ outline-color:#111; }
-.close-line{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
-.close-line path{ fill:none; stroke:#111; stroke-width:2; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:0; }
-.js .close-line path{ stroke-dashoffset:1; transition:stroke-dashoffset 1.6s var(--ease); }
-.js .close-band.drawn .close-line path{ stroke-dashoffset:0; }
-.close-line circle{ fill:#111; }
-.js .close-line circle{ opacity:0; transition:opacity .3s var(--ease) 1.4s; }
-.js .close-band.drawn .close-line circle{ opacity:1; }
-.fcols{ display:grid; grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2.6fr)); gap:40px; padding:80px 0 52px; }
-.fcols h2{ font-size:12px; font-family:var(--mono); font-weight:500; letter-spacing:.02em; color:#8A8A93; margin-bottom:16px; }
-.fcols ul{ list-style:none; margin:0; padding:0; }
-.fcols li{ margin-bottom:10px; font-size:14px; color:#C9C9CF; }
-.fcols a{ color:#C9C9CF; text-decoration:none; }
-.fcols a:hover{ color:#fff; text-decoration:underline; text-decoration-color:var(--iac-amber); text-underline-offset:4px; }
-.fbrand p{ margin-top:22px; font-size:14px; color:#A3A3AB; max-width:340px; }
-.fbrand .logo-iac{ font-size:30px; }
-.office b{ display:block; color:#fff; font-weight:600; }
-.office span{ font-size:13px; color:#A3A3AB; }
-.fbottom{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px; padding-top:24px; border-top:1px solid var(--iac-line-dark); font-size:12px; color:#8A8A93; }
-.seals{ display:none; }
-@media (max-width:1023px){ .fcols{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media (max-width:719px){ .close-band{ grid-template-columns:1fr; padding:34px 24px 42px; border-radius:22px; margin-top:-72px; } .close-band p{ font-size:22px; } .close-band .btn{ width:100%; } .form-sec{ padding-bottom:calc(var(--pad) + 72px); } .fcols{ grid-template-columns:1fr; gap:30px; padding:60px 0 40px; } }
-
 .wa{ position:fixed; right:20px; bottom:20px; z-index:55; width:56px; height:56px; border-radius:50%; background:#25D366; display:grid; place-items:center; box-shadow:0 12px 28px -8px rgba(0,0,0,.45); transition:transform .18s var(--ease); }
 .wa:hover{ transform:translateY(-2px); }
 .wa svg{ width:28px; height:28px; }
@@ -875,28 +766,8 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 </head>
 
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
 <div class="progress" aria-hidden="true"></div>
 
-<!-- ===================== MENÚ ===================== -->
-<nav class="nav" aria-label="Principal">
-  <a class="brand" href="#top" aria-label="IAC, distribuidor oficial de Rocketbot. Ir al inicio">
-    <!-- [LOGO IAC SVG] Reemplazar este logotipo tipográfico por el SVG oficial -->
-    <span class="logo-iac" data-tbc="LOGO IAC SVG" aria-hidden="true"><span>I</span><span class="a">A</span><span>C</span></span>
-    <span class="brand-sep" aria-hidden="true"></span>
-    <!-- [LOGO ROCKETBOT] Reemplazar por el logo monocromo blanco -->
-    <span class="brand-dist" aria-hidden="true"><small>Distribuidor oficial</small><span data-tbc="LOGO ROCKETBOT">Rocketbot</span></span>
-  </a>
-  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span></button>
-  <ul class="nav-links" id="nav-links">
-    <li><a href="#problema">El problema</a></li>
-    <li><a href="#como-funciona">Cómo funciona</a></li>
-    <li><a href="#industrias">Industrias</a></li>
-    <li><a href="#casos">Casos de éxito</a></li>
-    <li><a href="#metodologia">Metodología</a></li>
-  </ul>
-  <a class="btn btn-primary btn-sm nav-cta" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="menu">Encuentra tus primeros robots</a>
-</nav>
 
 <main id="main">
 
@@ -1579,7 +1450,7 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 <section class="sec s-dark" id="preguntas" aria-labelledby="k-faq">
   <div class="wrap">
     <div class="faq">
-      <div>
+      <div class="faq-hd">
         <h2 class="kicker rv" id="k-faq">Preguntas frecuentes sobre RPA y Rocketbot</h2>
         <h3 class="title rv">Lo que suelen preguntarnos <span class="hl">antes de empezar.</span></h3>
       </div>
@@ -1603,119 +1474,8 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
   </div>
 </section>
 
-<!-- ===================== FORMULARIO ===================== -->
-<section class="sec s-light form-sec" id="diagnostico" aria-label="Formulario de contacto">
-  <div class="wrap">
-    <div class="form rv">
-      <!-- [PENDIENTE: endpoint del formulario / CRM] Poner la URL en data-endpoint. Sin endpoint, el envío abre un correo a info@iaclatam.com -->
-      <form id="lead" novalidate data-endpoint="">
-        <input type="hidden" name="origen" id="f-origin" value="formulario">
-        <div class="form-hd">
-          <div><p>Encuentra tus primeros robots</p><small>Déjanos tus datos y un especialista de IAC te contactará.</small></div>
-          <a class="btn btn-wa btn-sm" href="https://wa.me/573136234082?text=Hola%20IAC%2C%20quiero%20identificar%20procesos%20para%20automatizar%20con%20Rocketbot." target="_blank" rel="noopener" data-ev="whatsapp_click" data-ev-cta="formulario"><svg class="wa-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2.2-1.6-2.7-2.7l.8-1-1-2z" fill="currentColor"/></svg>Hablar ahora por WhatsApp</a>
-        </div>
-        <div class="fsteps" aria-hidden="true"><span class="fs on" data-s="1"><b>1</b>Contacto</span><span class="fs-l"></span><span class="fs" data-s="2"><b>2</b>Tu operación</span></div>
-        <p class="sr-only" id="f-step-l" aria-live="polite">Paso 1 de 2</p>
-
-        <fieldset class="fstep" data-step="1">
-          <legend class="sr-only">Paso 1: datos de contacto</legend>
-          <div class="fgrid">
-            <div class="f"><label for="f-name">Nombre</label><input id="f-name" name="nombre" autocomplete="name" required><p class="err" id="e-name"></p></div>
-            <div class="f"><label for="f-email">Correo corporativo</label><input id="f-email" name="correo" type="email" autocomplete="email" required placeholder="nombre@empresa.com"><p class="err" id="e-email"></p></div>
-            <div class="f"><label for="f-company">Empresa</label><input id="f-company" name="empresa" autocomplete="organization" required><p class="err" id="e-company"></p></div>
-            <div class="f"><label for="f-phone">Celular / WhatsApp <span class="opt">(opcional)</span></label><input id="f-phone" name="celular" type="tel" autocomplete="tel" inputmode="tel" placeholder="+57 300 000 0000"></div>
-          </div>
-        </fieldset>
-
-        <fieldset class="fstep" data-step="2">
-          <legend class="sr-only">Paso 2: tu operación</legend>
-          <div class="fgrid">
-            <div class="f"><label for="f-role">Cargo</label><input id="f-role" name="cargo" autocomplete="organization-title" required><p class="err" id="e-role"></p></div>
-            <div class="f"><label for="f-sector">Sector</label>
-              <select id="f-sector" name="sector" required><option value="">Selecciona</option><option>Telecomunicaciones</option><option>Seguros</option><option>Retail</option><option>Manufactura</option><option>Construcción</option><option>Otro</option></select><p class="err" id="e-sector"></p></div>
-            <div class="f"><label for="f-country">País</label>
-              <select id="f-country" name="pais" required><option value="">Selecciona</option><option>Colombia</option><option>Ecuador</option><option>México</option><option>Otro</option></select><p class="err" id="e-country"></p></div>
-            <div class="f"><label for="f-size">Tamaño de empresa</label>
-              <select id="f-size" name="tamano" required><option value="">Selecciona</option><option>Menos de 50 empleados</option><option>50–199 empleados</option><option>200–499 empleados</option><option value="500+">500+ empleados</option></select><p class="err" id="e-size"></p></div>
-            <p class="cnote" id="f-cm" hidden aria-live="polite">Si tu operación cruza muchos sistemas, también te mostraremos cómo BMC Control-M coordina todo el proceso.</p>
-            <div class="f full"><label for="f-task">¿Qué tarea repetitiva le quita más tiempo a tu equipo? <span class="opt">(opcional)</span></label>
-              <textarea id="f-task" name="tarea" placeholder="Ej.: registramos a mano 400 facturas de proveedores al mes."></textarea></div>
-          </div>
-        </fieldset>
-
-        <div class="fgrid fend">
-          <!-- [CONFIRMAR] URL de la política de tratamiento de datos (Ley 1581 de 2012) -->
-          <label class="consent full"><input type="checkbox" id="f-consent" required><span>Autorizo a IAC a tratar mis datos para contactarme sobre esta solicitud, según su <a href="https://iaclatam.com/" target="_blank" rel="noopener" data-tbc="URL POLÍTICA DE DATOS">política de tratamiento de datos</a>.</span></label>
-          <p class="err full" id="e-consent"></p>
-          <div class="factions full">
-            <button class="btn btn-ghost f-back" type="button" hidden>Volver</button>
-            <button class="btn btn-primary f-next" type="button" hidden>Continuar <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <button class="btn btn-primary magnetic f-submit" type="submit">Encontrar mis primeros robots <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          </div>
-        </div>
-      </form>
-      <div class="form-ok" id="lead-ok" hidden tabindex="-1">
-        <div class="okc" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></div>
-        <h4>Recibimos tu solicitud.</h4>
-        <p>Un especialista de IAC te escribirá para agendar la revisión. Si quieres adelantar, escríbenos por <a href="https://wa.me/573136234082" target="_blank" rel="noopener" data-ev="whatsapp_click" style="color:#fff">WhatsApp</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
 
-<!-- ===================== CIERRE Y FOOTER ===================== -->
-<footer class="foot" aria-label="Pie de página">
-  <div class="wrap">
-    <div class="close-band" id="cierre">
-      <svg class="close-line" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d=""/><circle r="4" cx="-10" cy="-10"/></svg>
-      <p>Cada hora que tu equipo pasa copiando datos es una hora que no pasa con tus clientes.</p>
-      <a class="btn btn-black magnetic" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="cierre">Encontrar mis primeros robots <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-
-    <div class="fcols">
-      <div class="fbrand">
-        <span class="logo-iac" data-tbc="LOGO IAC SVG" role="img" aria-label="IAC"><span>I</span><span class="a">A</span><span>C</span></span>
-        <p>IAC – Ingeniería Asistida por Computador. Integrador tecnológico colombiano desde 1996. Distribuidor oficial de Rocketbot.</p>
-      </div>
-      <div>
-        <h2>Industrias</h2>
-        <ul>
-          <li><a href="#industrias" data-tab="tab-telco">Telecomunicaciones</a></li>
-          <li><a href="#industrias" data-tab="tab-seguros">Seguros</a></li>
-          <li><a href="#industrias" data-tab="tab-retail">Retail</a></li>
-          <li><a href="#industrias" data-tab="tab-manu">Manufactura</a></li>
-          <li><a href="#industrias" data-tab="tab-cons">Construcción</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Oficinas</h2>
-        <ul>
-          <li class="office"><b>Bogotá</b><span>Cra 11 #73-44 Of. 803</span></li>
-          <li class="office"><b>Medellín</b><span>Cra 63B #32E-25 Of. 206</span></li>
-          <li class="office"><b>Quito</b><span>Av. Simón Bolívar Lote 90</span></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Contacto</h2>
-        <ul>
-          <li><a href="mailto:info@iaclatam.com">info@iaclatam.com</a></li>
-          <li><a href="tel:+573136234082">+57 313 623 4082</a></li>
-          <li><a href="https://wa.me/573136234082" target="_blank" rel="noopener" data-ev="whatsapp_click">WhatsApp</a></li>
-          <li><a href="https://iaclatam.com/">iaclatam.com</a></li>
-        </ul>
-        <!-- [SI APLICAN] Sellos de certificación de IAC -->
-        <div class="seals" data-tbc="SELLOS SI APLICAN">Sellos de certificación</div>
-      </div>
-    </div>
-
-    <div class="fbottom">
-      <span>© 2026 IAC – Ingeniería Asistida por Computador. Colombia · Ecuador · México.</span>
-      <span>Rocketbot y BMC Control-M son marcas de sus respectivos titulares.</span>
-    </div>
-  </div>
-</footer>
 
 <a class="wa" href="https://wa.me/573136234082" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-ev="whatsapp_click">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 3C8.86 3 3.02 8.83 3.02 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.74A13 13 0 0 0 16.04 29C23.2 29 29 23.17 29 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.95-.54-5.65-1.55l-.4-.24-3.97 1.03 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.2 16c0-5.96 4.86-10.8 10.84-10.8 5.97 0 10.8 4.84 10.8 10.8 0 5.97-4.84 10.8-10.8 10.8Zm5.93-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.22-.38.24-.7.08-.33-.16-1.38-.51-2.62-1.62-.97-.86-1.62-1.93-1.81-2.25-.19-.33-.02-.5.14-.66.15-.15.33-.38.49-.57.16-.19.22-.33.33-.54.1-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.87.41-.3.32-1.14 1.11-1.14 2.71 0 1.6 1.17 3.15 1.33 3.36.16.22 2.3 3.5 5.56 4.91.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.21-.62-.38Z"/></svg>
@@ -1743,25 +1503,12 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 
   if(/[?&]revision\b/.test(location.search)) root.classList.add('show-tbc');
 
-  /* ---------- Menú ---------- */
-  var nav=$('.nav'), tog=$('.nav-toggle');
-  tog.addEventListener('click',function(){ var open=!nav.classList.contains('open'); nav.classList.toggle('open',open); tog.setAttribute('aria-expanded',open); tog.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú'); });
-  $$('.nav-links a, .nav-cta').forEach(function(a){ a.addEventListener('click',function(){ nav.classList.remove('open'); tog.setAttribute('aria-expanded','false'); }); });
-  d.addEventListener('keydown',function(e){ if(e.key==='Escape' && nav.classList.contains('open')){ nav.classList.remove('open'); tog.setAttribute('aria-expanded','false'); tog.focus(); } });
-  var links=$$('.nav-links a');
-  if(IO){
-    var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
-    var secIO=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ var a=map[en.target.id]; links.forEach(function(x){ x.classList.remove('active'); x.removeAttribute('aria-current'); }); if(a){ a.classList.add('active'); a.setAttribute('aria-current','true'); } } }); },{rootMargin:'-45% 0px -50% 0px'});
-    $$('main section[id]').forEach(function(s){ secIO.observe(s); });
-  }
-
   /* ---------- Scroll ---------- */
   var prog=$('.progress'), wa=$('.wa'), s75=false, ticking=false;
   function onScroll(){
     ticking=false;
     var y=w.scrollY||w.pageYOffset, h=root.scrollHeight-w.innerHeight, p=h>0?y/h:0;
     prog.style.transform='scaleX('+p.toFixed(4)+')';
-    nav.classList.toggle('compact',y>40);
     wa.classList.toggle('on',y>w.innerHeight*0.6);
     if(!s75 && p>=0.75){ s75=true; track('scroll_75'); }
   }
@@ -1928,62 +1675,6 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
     $$('input[name="cur"]',f).forEach(function(x){ x.addEventListener('change',function(){ if(!touchedCost) C.value=DEF[curr()]; use(); last.c=0; calc(); }); });
   })();
 
-  /* ---------- Formulario ---------- */
-  (function(){
-    var f=$('#lead'); if(!f) return;
-    var FREE=['gmail.com','googlemail.com','hotmail.com','hotmail.es','hotmail.com.mx','outlook.com','outlook.es','live.com','live.com.mx','msn.com','yahoo.com','yahoo.es','yahoo.com.mx','ymail.com','icloud.com','me.com','mac.com','aol.com','protonmail.com','proton.me','gmx.com','mail.com','yandex.com','zoho.com','prodigy.net.mx'];
-    var size=$('#f-size'), note=$('#f-cm'), started=false;
-    size.addEventListener('change',function(){ note.hidden=size.value!=='500+'; });
-    f.addEventListener('focusin',function(){ if(!started){ started=true; track('form_start'); } });
-    var rules=[
-      ['f-name','e-name',function(v){ return v.trim().length>1||'Escribe tu nombre.'; }],
-      ['f-email','e-email',function(v){ v=v.trim().toLowerCase(); if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Escribe un correo válido.'; return FREE.indexOf(v.split('@')[1])===-1||'Usa tu correo corporativo, no uno personal.'; }],
-      ['f-company','e-company',function(v){ return v.trim().length>1||'Escribe el nombre de tu empresa.'; }],
-      ['f-role','e-role',function(v){ return v.trim().length>1||'Escribe tu cargo.'; }],
-      ['f-sector','e-sector',function(v){ return !!v||'Selecciona un sector.'; }],
-      ['f-country','e-country',function(v){ return !!v||'Selecciona un país.'; }],
-      ['f-size','e-size',function(v){ return !!v||'Selecciona el tamaño de tu empresa.'; }]
-    ];
-    var box=f.closest('.form'), q=location.search;
-    var SHORT=/[?&]form=corto\b/.test(q)||/[?&]utm_medium=(cpc|ppc|paid|paid_social|paidsocial|display)\b/i.test(q);
-    if(SHORT) box.classList.add('short');
-    var STEP1=['f-name','f-email','f-company'];
-    var next=$('.f-next',f), back=$('.f-back',f), sub=$('.f-submit',f), stepL=$('#f-step-l');
-    function setStep(n){
-      box.classList.toggle('s2',n===2);
-      $$('.fs',box).forEach(function(x){ x.classList.toggle('on',+x.getAttribute('data-s')<=n); });
-      next.hidden=SHORT||n!==1; sub.hidden=!SHORT&&n!==2; back.hidden=SHORT||n!==2;
-      stepL.textContent='Paso '+n+' de 2';
-    }
-    setStep(1);
-    function check(r){ var el=d.getElementById(r[0]), er=d.getElementById(r[1]), ok=r[2](el.value); if(ok===true){ el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); er.textContent=''; return true; } el.setAttribute('aria-invalid','true'); el.setAttribute('aria-describedby',r[1]); er.textContent=ok; return false; }
-    rules.forEach(function(r){ var el=d.getElementById(r[0]); el.addEventListener('blur',function(){ if(el.value) check(r); }); el.addEventListener('change',function(){ if(el.getAttribute('aria-invalid')) check(r); }); el.addEventListener('input',function(){ if(el.getAttribute('aria-invalid') && r[2](el.value)===true) check(r); }); });
-    function validate(ids){ var first=null; rules.forEach(function(r){ if(ids.indexOf(r[0])===-1) return; if(!check(r) && !first) first=d.getElementById(r[0]); }); return first; }
-    next.addEventListener('click',function(){ var bad=validate(STEP1); if(bad){ bad.focus(); return; } setStep(2); track('form_step2'); d.getElementById('f-role').focus(); });
-    back.addEventListener('click',function(){ setStep(1); d.getElementById('f-name').focus(); });
-    f.addEventListener('keydown',function(e){ if(e.key==='Enter' && e.target.tagName==='INPUT' && !box.classList.contains('s2') && !SHORT){ e.preventDefault(); next.click(); } });
-    f.addEventListener('submit',function(e){
-      e.preventDefault();
-      if(!SHORT && !box.classList.contains('s2')){ next.click(); return; }
-      var ids=SHORT?STEP1:rules.map(function(r){ return r[0]; });
-      var first=validate(ids);
-      if(!first && !SHORT){ var b1=validate(STEP1); if(b1){ setStep(1); first=b1; } }
-      var cs=$('#f-consent'), ce=$('#e-consent');
-      if(!cs.checked){ ce.textContent='Necesitamos tu autorización para contactarte.'; cs.setAttribute('aria-invalid','true'); cs.setAttribute('aria-describedby','e-consent'); first=first||cs; } else { ce.textContent=''; cs.removeAttribute('aria-invalid'); cs.removeAttribute('aria-describedby'); }
-      if(first){ first.focus(); return; }
-      var data={}; new FormData(f).forEach(function(v,k){ data[k]=v; });
-      track('form_submit',{sector:data.sector||'',tamano:data.tamano||'',origen:data.origen,version:SHORT?'corta':'completa'}); fb('Lead',{content_name:'Revisión de procesos Rocketbot'});
-      var ep=f.getAttribute('data-endpoint');
-      function done(){ f.hidden=true; var ok=$('#lead-ok'); ok.hidden=false; ok.focus(); }
-      if(ep){ fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(done).catch(done); }
-      else {
-        var body='Nombre: '+data.nombre+'\nCorreo: '+data.correo+'\nEmpresa: '+data.empresa+'\nCelular: '+(data.celular||'-')+'\nCargo: '+(data.cargo||'-')+'\nSector: '+(data.sector||'-')+'\nPaís: '+(data.pais||'-')+'\nTamaño: '+(data.tamano||'-')+'\nTarea repetitiva: '+(data.tarea||'-')+'\nOrigen: '+data.origen;
-        w.location.href='mailto:info@iaclatam.com?subject='+encodeURIComponent('Revisión de procesos Rocketbot · '+data.empresa)+'&body='+encodeURIComponent(body);
-        done();
-      }
-    });
-  })();
-
   /* ---------- CTA magnético ---------- */
   if(FINE && !RM){
     $$('.magnetic').forEach(function(b){
@@ -1992,20 +1683,18 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
     });
   }
 
-  /* ---------- Cierre: la línea termina como subrayado del botón ---------- */
+  /* ---------- CTA hacia el formulario de la página ----------
+     Si la página tiene un formulario con ID "diagnostico" (en Elementor: Avanzado > ID CSS),
+     los botones bajan hasta él. Si no existe, abren WhatsApp. */
   (function(){
-    var band=$('.close-band'); if(!band) return;
-    var svg=$('.close-line',band), path=$('path',svg), dot=$('circle',svg), btn=$('.btn',band), txt=$('p',band);
-    function layout(){
-      var b=band.getBoundingClientRect(), r=btn.getBoundingClientRect(), tx=txt.getBoundingClientRect();
-      svg.setAttribute('viewBox','0 0 '+b.width+' '+b.height);
-      var beside=r.left>tx.right, y=Math.min(b.height-14, r.bottom-b.top+12), x2=r.right-b.left-18, rad=14;
-      var sx=beside?Math.max(14,(tx.right-b.left+r.left-b.left)/2):Math.max(12,(tx.left-b.left)/2);
-      path.setAttribute('d','M'+sx+' 0 V'+(y-rad)+' Q'+sx+' '+y+' '+(sx+rad)+' '+y+' H'+x2);
-      dot.setAttribute('cx',x2); dot.setAttribute('cy',y);
-    }
-    layout(); w.addEventListener('resize',layout); if(d.fonts&&d.fonts.ready) d.fonts.ready.then(layout);
-    once('.close-band','drawn',0.5);
+    var WA='https://wa.me/573136234082?text=';
+    $$('a[href="#diagnostico"]').forEach(function(a){
+      if(d.getElementById('diagnostico')) return;
+      var msg=a.id==='calc-go'?function(){ return 'Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+(w.__calcSummary||''); }:function(){ return 'Hola IAC, quiero identificar mis primeros procesos para automatizar con Rocketbot.'; };
+      a.setAttribute('target','_blank'); a.setAttribute('rel','noopener');
+      a.href=WA+encodeURIComponent(msg());
+      a.addEventListener('click',function(){ a.href=WA+encodeURIComponent(msg()); track('whatsapp_click',{cta:a.getAttribute('data-ev-cta')||'cta'}); });
+    });
   })();
 })();
 </script>
