@@ -161,6 +161,7 @@ section[id]{ scroll-margin-top:84px; }
    ========================================================= */
 .btn{ --mx:0px; --my:0px; --lift:0px; display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:50px; padding:13px 24px; border-radius:999px; border:1px solid transparent; font-weight:700; font-size:14.5px; line-height:1.2; text-decoration:none; cursor:pointer; transform:translate3d(var(--mx), calc(var(--my) + var(--lift)), 0); transition:transform .18s var(--ease), background-color .18s var(--ease), border-color .18s var(--ease); }
 .btn:hover{ --lift:-2px; }
+.btn[hidden]{ display:none!important; }
 .btn .arr{ width:18px; height:18px; flex:none; transition:transform .18s var(--ease); }
 .btn:hover .arr{ transform:translateX(3px); }
 .btn-primary{ background:var(--iac-amber); color:#111111; }
@@ -605,8 +606,8 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 .rc::before{ content:""; position:absolute; left:0; right:0; top:0; height:3px; background:var(--iac-amber); transform-origin:0 50%; transform:scaleX(1); transition:transform .9s var(--ease) .15s; }
 .js .rc:not(.in)::before{ transform:scaleX(0); }
 .rc:hover{ transform:translateY(-4px); border-color:#D9D5CB; box-shadow:0 18px 40px -24px rgba(20,20,20,.25); }
-.logo-slot{ height:44px; display:flex; align-items:center; gap:10px; }
-.logo-slot .wm{ font-size:19px; font-weight:800; letter-spacing:-.4px; color:#141414; line-height:1.1; }
+.logo-slot{ min-height:56px; display:flex; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--line-l); }
+.logo-slot .wm{ font-size:24px; font-weight:800; letter-spacing:-.6px; color:#141414; line-height:1.05; }
 .logo-slot .wm small{ display:block; font-size:11px; font-weight:600; letter-spacing:0; color:#5B6472; }
 .logo-slot .gico{ width:44px; height:44px; border-radius:12px; display:grid; place-items:center; background:#fff; border:1px solid var(--line-l); color:#141414; }
 .logo-slot .gico svg{ width:22px; height:22px; }
@@ -686,7 +687,7 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
    14. Calculadora
    ========================================================= */
 .calc{ display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:20px; margin-top:40px; align-items:stretch; }
-.calc-in{ background:var(--card-l); border:1px solid var(--line-l); border-radius:20px; padding:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px 20px; }
+.calc-in{ background:var(--card-l); border:1px solid var(--line-l); border-radius:20px; padding:24px; display:grid; grid-template-columns:1fr 1fr; gap:18px 20px; align-content:start; }
 .calc-in .full{ grid-column:1 / -1; }
 .field label, .field .lbl{ display:block; font-size:13px; font-weight:600; color:var(--text-on-light); margin-bottom:8px; }
 .num-row{ display:grid; grid-template-columns:minmax(0,1fr) 76px; gap:12px; align-items:center; }
@@ -717,6 +718,19 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 @media (max-width:899px){ .calc{ grid-template-columns:1fr; } }
 @media (max-width:479px){ .calc-in{ grid-template-columns:1fr; } }
 
+.calc-cta{ display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+.calc-cta .btn{ flex:1 1 auto; }
+.btn-wa{ background:#25D366; color:#0B1F12; }
+.btn-wa:hover{ background:#1EBE5A; }
+.btn .wa-i{ width:18px; height:18px; flex:none; }
+.brands{ margin-top:36px; padding:22px 24px; border:1px solid var(--line-l); border-radius:20px; background:var(--card-l); }
+.brands-k{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; font-size:var(--fs-sub); font-weight:700; color:var(--text-on-light); }
+.brands-g{ list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:10px; }
+.brands-g li{ display:grid; place-items:center; min-height:64px; padding:8px; border-radius:14px; background:#fff; border:1px solid var(--line-l); font-size:16px; font-weight:800; letter-spacing:-.3px; color:#3B3B42; text-align:center; line-height:1.15; transition:transform .2s var(--ease), border-color .2s, color .2s; }
+.brands-g li:hover{ transform:translateY(-2px); border-color:#D9D5CB; color:#141414; }
+@media (max-width:1023px){ .brands-g{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+@media (max-width:479px){ .brands-g{ grid-template-columns:repeat(2,minmax(0,1fr)); } .brands{ padding:18px; } }
+
 /* =========================================================
    15. Preguntas frecuentes
    ========================================================= */
@@ -738,7 +752,26 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
    ========================================================= */
 .form-sec{ padding-bottom:calc(var(--pad) + 90px); }
 .form{ max-width:860px; margin:0 auto; background:var(--iac-night); color:#fff; border:1px solid var(--iac-line-dark); border-radius:24px; padding:36px; }
-.form-hd{ margin-bottom:24px; }
+.form-hd{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; margin-bottom:22px; }
+.fsteps{ display:flex; align-items:center; gap:12px; margin-bottom:22px; font-size:12.5px; font-weight:600; color:#8A8A93; }
+.fs{ display:inline-flex; align-items:center; gap:8px; }
+.fs b{ display:grid; place-items:center; width:24px; height:24px; border-radius:50%; border:1px solid #3A3A40; font-size:11.5px; }
+.fs.on{ color:#fff; } .fs.on b{ background:var(--iac-amber); border-color:var(--iac-amber); color:#111; }
+.fs-l{ flex:1; height:1px; background:#3A3A40; max-width:120px; }
+.fstep{ border:0; margin:0; padding:0; min-width:0; }
+.fend{ margin-top:16px; }
+.opt{ font-weight:400; color:#A3A3AB; }
+.factions{ display:flex; gap:10px; }
+.factions .btn{ flex:1; margin-top:6px; }
+.factions .f-back{ flex:0 0 auto; }
+.form .factions .btn{ width:auto; }
+.form .form-hd .btn{ width:auto; margin-top:0; }
+@media (max-width:599px){ .form .form-hd .btn{ width:100%; } }
+.js .form:not(.short) .fstep[data-step="2"]{ display:none; }
+.js .form.s2 .fstep[data-step="1"]{ display:none; }
+.js .form.s2 .fstep[data-step="2"]{ display:block; }
+.form.short .fsteps, .form.short .fstep[data-step="2"]{ display:none!important; }
+.js .form:not(.short):not(.s2) .consent, .js .form:not(.short):not(.s2) #e-consent{ display:none; }
 .form-hd p{ font-size:var(--fs-sub); font-weight:700; }
 .form-hd small{ display:block; margin-top:4px; font-size:13px; color:var(--text-muted-dark); }
 .fgrid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
@@ -879,7 +912,7 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
         <!-- Variante C (A/B): El trabajo repetitivo no se ve en el organigrama. <span class="hl">Se ve en tus resultados.</span> -->
         <p class="hero-sub rv" style="--i:1">Facturas, pólizas y pedidos que hoy se hacen a mano: con Rocketbot, IAC pone robots de software e IA a trabajar sobre tus sistemas actuales, sin cambiarlos.</p>
         <div class="hero-ctas rv" style="--i:2">
-          <a class="btn btn-primary magnetic" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="primario">Encuentra tus primeros 3 procesos para automatizar <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-primary magnetic" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="primario">Encuentra tus primeros 5 procesos para automatizar <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a class="btn btn-ghost" href="#simulacion" data-ev="cta_hero_click" data-ev-cta="secundario" data-replay>Mira cómo trabaja un robot</a>
         </div>
       </div>
@@ -1323,9 +1356,10 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
           <h4 class="ind-h">En obra, una orden de compra que se aprueba tarde detiene a una cuadrilla completa.</h4>
           <p class="stake"><b>En juego</b>Materiales que no llegan, subcontratistas sin pago y cronogramas que se corren.</p>
           <ul class="procs">
-            <li><span class="mono">01</span><span>Órdenes de compra de materiales y facturas de proveedores registradas en el ERP.</span></li>
-            <li><span class="mono">02</span><span>Actas de avance de obra y cortes de pago a subcontratistas.</span></li>
-            <li><span class="mono">03</span><span>Pólizas, permisos y documentos de proveedores consolidados y al día.</span></li>
+            <li><span class="mono">01</span><span>Cruce de órdenes de compra contra remisiones y entradas de almacén de materiales.</span></li>
+            <li><span class="mono">02</span><span>Conciliación de facturas y estados de cuenta con proveedores y subcontratistas.</span></li>
+            <li><span class="mono">03</span><span>Consolidación de reportes de avance y costos de obra entre hojas de cálculo, portales y ERP.</span></li>
+            <li><span class="mono">04</span><span>Actas de avance y cortes de pago a subcontratistas validados con soportes.</span></li>
           </ul>
         </div>
         <div class="scene" role="img" aria-label="Animación: una grúa baja una viga, el edificio suma un piso y se aprueba un acta de avance de obra.">
@@ -1342,12 +1376,12 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
             <g class="con-fl tbb"><rect class="a fs" x="228" y="110" width="90" height="30"/><path d="M242 120h14M268 120h14M294 120h12"/></g>
             <rect class="con-cable tbt" x="272" y="42" width="2" height="14" style="fill:#E4E4E8;stroke:none"/>
             <g class="con-hook"><path class="w" d="M273 56v6a5 5 0 1 1-5 5"/><rect class="a fs" x="236" y="74" width="74" height="10" rx="2"/></g>
-            <g class="con-ok"><rect class="fd a" x="160" y="52" width="150" height="26" rx="13" transform="translate(-40 0)"/><text class="tg" x="132" y="69">✓ Acta de avance #42</text></g>
+            <g class="con-ok"><rect class="fd a" x="160" y="52" width="150" height="26" rx="13" transform="translate(-40 0)"/><text class="tg" x="130" y="69">✓ OC cruzada con remisión</text></g>
           </svg>
           <ol class="ops-list" aria-hidden="true">
-            <li class="row is-done"><span class="r-t">08:30</span><span class="r-d">OC de acero #7781 aprobada</span><span class="r-s"><i></i><b>LISTO</b></span></li>
-            <li class="row is-done"><span class="r-t">08:31</span><span class="r-d">Acta de avance #42 validada con soportes</span><span class="r-s"><i></i><b>LISTO</b></span></li>
-            <li class="row is-run"><span class="r-t">08:31</span><span class="r-d">Corte de pago a subcontratista</span><span class="r-s"><i></i><b>EJECUTANDO</b></span></li>
+            <li class="row is-done"><span class="r-t">08:30</span><span class="r-d">Remisión #3381 cruzada con OC #7781</span><span class="r-s"><i></i><b>LISTO</b></span></li>
+            <li class="row is-done"><span class="r-t">08:31</span><span class="r-d">Entrada de almacén conciliada con el proveedor</span><span class="r-s"><i></i><b>LISTO</b></span></li>
+            <li class="row is-run"><span class="r-t">08:31</span><span class="r-d">Costos de obra consolidados en el ERP</span><span class="r-s"><i></i><b>EJECUTANDO</b></span></li>
           </ol>
         </div>
       </div>
@@ -1360,6 +1394,21 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
   <div class="wrap">
     <h2 class="kicker rv" id="k-casos">Resultados de la automatización de procesos con RPA e IA</h2>
     <h3 class="title rv">Casos de éxito de <span class="hl">Rocketbot</span></h3>
+
+    <div class="brands rv" style="--i:1">
+      <p class="brands-k">Empresas que ya automatizan con Rocketbot <span class="note">Según Rocketbot</span></p>
+      <!-- [LOGOS AUTORIZADOS] Reemplazar cada nombre por el logo oficial (SVG en gris) solo con autorización -->
+      <ul class="brands-g">
+        <li data-tbc="LOGO SAMSUNG">Samsung</li>
+        <li data-tbc="LOGO RICOH">Ricoh</li>
+        <li data-tbc="LOGO BDO">BDO</li>
+        <li data-tbc="LOGO LOCKTON">Lockton</li>
+        <li data-tbc="LOGO DECAMERON">Decameron</li>
+        <li data-tbc="LOGO JUAN VALDEZ">Juan Valdez</li>
+        <li data-tbc="LOGO PROTECCIÓN">Protección</li>
+        <li data-tbc="LOGO AGROSUPER">Agrosuper</li>
+      </ul>
+    </div>
 
     <div class="res">
       <article class="rc rv">
@@ -1516,6 +1565,10 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
         <div class="out-row"><p class="out-k">Horas al año en trabajo repetitivo</p><p class="out-v" id="o-hours">1.920<small>h</small></p></div>
         <div class="out-row"><p class="out-k">Costo anual de ese trabajo</p><p class="out-v amb" id="o-cost">$ 67.200.000<small>COP</small></p></div>
         <p class="formula" id="o-formula">4 personas × 10 h × 48 semanas laborales</p>
+        <div class="calc-cta">
+          <a class="btn btn-primary" href="#diagnostico" id="calc-go" data-ev="calc_cta_click" data-ev-cta="formulario">Validar este cálculo con un especialista <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-wa" href="https://wa.me/573136234082" id="calc-wa" target="_blank" rel="noopener" data-ev="whatsapp_click" data-ev-cta="calculadora"><svg class="wa-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2.2-1.6-2.7-2.7l.8-1-1-2z" fill="currentColor"/></svg>Enviar por WhatsApp</a>
+        </div>
         <p class="calc-note">Estimación de referencia. La revisión la valida con datos reales de tu proceso.</p>
       </div>
     </div>
@@ -1556,25 +1609,49 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
     <div class="form rv">
       <!-- [PENDIENTE: endpoint del formulario / CRM] Poner la URL en data-endpoint. Sin endpoint, el envío abre un correo a info@iaclatam.com -->
       <form id="lead" novalidate data-endpoint="">
-        <div class="form-hd"><p>Encuentra tus primeros robots</p><small>Déjanos tus datos y un especialista de IAC te contactará.</small></div>
-        <div class="fgrid">
-          <div class="f"><label for="f-name">Nombre</label><input id="f-name" name="nombre" autocomplete="name" required><p class="err" id="e-name"></p></div>
-          <div class="f"><label for="f-email">Correo corporativo</label><input id="f-email" name="correo" type="email" autocomplete="email" required placeholder="nombre@empresa.com"><p class="err" id="e-email"></p></div>
-          <div class="f"><label for="f-company">Empresa</label><input id="f-company" name="empresa" autocomplete="organization" required><p class="err" id="e-company"></p></div>
-          <div class="f"><label for="f-role">Cargo</label><input id="f-role" name="cargo" autocomplete="organization-title" required><p class="err" id="e-role"></p></div>
-          <div class="f"><label for="f-sector">Sector</label>
-            <select id="f-sector" name="sector" required><option value="">Selecciona</option><option>Telecomunicaciones</option><option>Seguros</option><option>Retail</option><option>Manufactura</option><option>Construcción</option><option>Otro</option></select><p class="err" id="e-sector"></p></div>
-          <div class="f"><label for="f-country">País</label>
-            <select id="f-country" name="pais" required><option value="">Selecciona</option><option>Colombia</option><option>Ecuador</option><option>México</option><option>Otro</option></select><p class="err" id="e-country"></p></div>
-          <div class="f full"><label for="f-size">Tamaño de empresa</label>
-            <select id="f-size" name="tamano" required><option value="">Selecciona</option><option>Menos de 50 empleados</option><option>50–199 empleados</option><option>200–499 empleados</option><option value="500+">500+ empleados</option></select><p class="err" id="e-size"></p></div>
-          <p class="cnote" id="f-cm" hidden aria-live="polite">Si tu operación cruza muchos sistemas, también te mostraremos cómo BMC Control-M coordina todo el proceso.</p>
-          <div class="f full"><label for="f-task">¿Qué tarea repetitiva le quita más tiempo a tu equipo? <span style="font-weight:400;color:#A3A3AB">(opcional)</span></label>
-            <textarea id="f-task" name="tarea" placeholder="Ej.: registramos a mano 400 facturas de proveedores al mes."></textarea></div>
+        <input type="hidden" name="origen" id="f-origin" value="formulario">
+        <div class="form-hd">
+          <div><p>Encuentra tus primeros robots</p><small>Déjanos tus datos y un especialista de IAC te contactará.</small></div>
+          <a class="btn btn-wa btn-sm" href="https://wa.me/573136234082?text=Hola%20IAC%2C%20quiero%20identificar%20procesos%20para%20automatizar%20con%20Rocketbot." target="_blank" rel="noopener" data-ev="whatsapp_click" data-ev-cta="formulario"><svg class="wa-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.4-2.2-1.6-2.7-2.7l.8-1-1-2z" fill="currentColor"/></svg>Hablar ahora por WhatsApp</a>
+        </div>
+        <div class="fsteps" aria-hidden="true"><span class="fs on" data-s="1"><b>1</b>Contacto</span><span class="fs-l"></span><span class="fs" data-s="2"><b>2</b>Tu operación</span></div>
+        <p class="sr-only" id="f-step-l" aria-live="polite">Paso 1 de 2</p>
+
+        <fieldset class="fstep" data-step="1">
+          <legend class="sr-only">Paso 1: datos de contacto</legend>
+          <div class="fgrid">
+            <div class="f"><label for="f-name">Nombre</label><input id="f-name" name="nombre" autocomplete="name" required><p class="err" id="e-name"></p></div>
+            <div class="f"><label for="f-email">Correo corporativo</label><input id="f-email" name="correo" type="email" autocomplete="email" required placeholder="nombre@empresa.com"><p class="err" id="e-email"></p></div>
+            <div class="f"><label for="f-company">Empresa</label><input id="f-company" name="empresa" autocomplete="organization" required><p class="err" id="e-company"></p></div>
+            <div class="f"><label for="f-phone">Celular / WhatsApp <span class="opt">(opcional)</span></label><input id="f-phone" name="celular" type="tel" autocomplete="tel" inputmode="tel" placeholder="+57 300 000 0000"></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fstep" data-step="2">
+          <legend class="sr-only">Paso 2: tu operación</legend>
+          <div class="fgrid">
+            <div class="f"><label for="f-role">Cargo</label><input id="f-role" name="cargo" autocomplete="organization-title" required><p class="err" id="e-role"></p></div>
+            <div class="f"><label for="f-sector">Sector</label>
+              <select id="f-sector" name="sector" required><option value="">Selecciona</option><option>Telecomunicaciones</option><option>Seguros</option><option>Retail</option><option>Manufactura</option><option>Construcción</option><option>Otro</option></select><p class="err" id="e-sector"></p></div>
+            <div class="f"><label for="f-country">País</label>
+              <select id="f-country" name="pais" required><option value="">Selecciona</option><option>Colombia</option><option>Ecuador</option><option>México</option><option>Otro</option></select><p class="err" id="e-country"></p></div>
+            <div class="f"><label for="f-size">Tamaño de empresa</label>
+              <select id="f-size" name="tamano" required><option value="">Selecciona</option><option>Menos de 50 empleados</option><option>50–199 empleados</option><option>200–499 empleados</option><option value="500+">500+ empleados</option></select><p class="err" id="e-size"></p></div>
+            <p class="cnote" id="f-cm" hidden aria-live="polite">Si tu operación cruza muchos sistemas, también te mostraremos cómo BMC Control-M coordina todo el proceso.</p>
+            <div class="f full"><label for="f-task">¿Qué tarea repetitiva le quita más tiempo a tu equipo? <span class="opt">(opcional)</span></label>
+              <textarea id="f-task" name="tarea" placeholder="Ej.: registramos a mano 400 facturas de proveedores al mes."></textarea></div>
+          </div>
+        </fieldset>
+
+        <div class="fgrid fend">
           <!-- [CONFIRMAR] URL de la política de tratamiento de datos (Ley 1581 de 2012) -->
           <label class="consent full"><input type="checkbox" id="f-consent" required><span>Autorizo a IAC a tratar mis datos para contactarme sobre esta solicitud, según su <a href="https://iaclatam.com/" target="_blank" rel="noopener" data-tbc="URL POLÍTICA DE DATOS">política de tratamiento de datos</a>.</span></label>
           <p class="err full" id="e-consent"></p>
-          <button class="btn btn-primary magnetic full" type="submit">Encontrar mis primeros robots <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="factions full">
+            <button class="btn btn-ghost f-back" type="button" hidden>Volver</button>
+            <button class="btn btn-primary f-next" type="button" hidden>Continuar <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="btn btn-primary magnetic f-submit" type="submit">Encontrar mis primeros robots <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
         </div>
       </form>
       <div class="form-ok" id="lead-ok" hidden tabindex="-1">
@@ -1729,10 +1806,10 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
   (function(){
     var list=$('#ops-list'), ops=$('.hero .ops'), counter=$('.ops-count'); if(!list||RM) return;
     var pool=[
-      ['Siniestro #2093 radicado con documentos leídos por IA'],['Portabilidad #5530 activada en 3 sistemas'],['Acta de obra #42 validada con soportes'],
+      ['Siniestro #2093 radicado con documentos leídos por IA'],['Portabilidad #5530 activada en 3 sistemas'],['Remisión #3381 cruzada con la OC de acero'],
       ['Factura #4907 con NIT inválido, derivada a una persona','alert'],['Precios de temporada cargados en 212 tiendas'],['Póliza #88-310 renovada y notificada'],
       ['Reporte de inventario enviado a planta'],['Orden de compra de acero #7781 aprobada'],['Factura #4822 registrada en SAP'],
-      ['Conciliación de 4 bancos cerrada'],['Reembolso verificado contra el medio de pago'],['Pago a subcontratista #315 programado']
+      ['Conciliación de 4 bancos cerrada'],['Reembolso verificado contra el medio de pago'],['Reporte de costos de obra consolidado']
     ];
     var i=0, min=3, perMin=0, paused=false, visible=true, count=parseInt(counter.getAttribute('data-count'),10), done=0;
     ops.addEventListener('mouseenter',function(){paused=true}); ops.addEventListener('mouseleave',function(){paused=false});
@@ -1833,6 +1910,9 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
       last={h:hrs,c:cost};
       of.textContent=fmt(p)+(p===1?' persona':' personas')+' × '+fmt(h)+' h × '+WEEKS+' semanas laborales';
       cl.textContent=cu;
+      var sumTxt='Calculadora: '+fmt(p)+(p===1?' persona':' personas')+' × '+fmt(h)+' h/semana = '+fmt(hrs)+' h al año, costo estimado '+PRE[cu]+fmt(cost)+' '+cu+'.';
+      w.__calcSummary=sumTxt;
+      var cw=$('#calc-wa'); if(cw) cw.href='https://wa.me/573136234082?text='+encodeURIComponent('Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+sumTxt);
     }
     function use(){ if(!used){ used=true; track('calculadora_uso'); } }
     function link(n,r){
@@ -1841,7 +1921,10 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
       paintRange(r);
     }
     link(P,Pr); link(H,Hr);
+    var go=$('#calc-go');
+    if(go) go.addEventListener('click',function(){ var t=$('#f-task'), o=$('#f-origin'); if(t && !t.value.trim()) t.value=w.__calcSummary||''; if(o) o.value='calculadora'; });
     C.addEventListener('input',function(){ touchedCost=true; use(); calc(); });
+    calc();
     $$('input[name="cur"]',f).forEach(function(x){ x.addEventListener('change',function(){ if(!touchedCost) C.value=DEF[curr()]; use(); last.c=0; calc(); }); });
   })();
 
@@ -1861,21 +1944,40 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
       ['f-country','e-country',function(v){ return !!v||'Selecciona un país.'; }],
       ['f-size','e-size',function(v){ return !!v||'Selecciona el tamaño de tu empresa.'; }]
     ];
+    var box=f.closest('.form'), q=location.search;
+    var SHORT=/[?&]form=corto\b/.test(q)||/[?&]utm_medium=(cpc|ppc|paid|paid_social|paidsocial|display)\b/i.test(q);
+    if(SHORT) box.classList.add('short');
+    var STEP1=['f-name','f-email','f-company'];
+    var next=$('.f-next',f), back=$('.f-back',f), sub=$('.f-submit',f), stepL=$('#f-step-l');
+    function setStep(n){
+      box.classList.toggle('s2',n===2);
+      $$('.fs',box).forEach(function(x){ x.classList.toggle('on',+x.getAttribute('data-s')<=n); });
+      next.hidden=SHORT||n!==1; sub.hidden=!SHORT&&n!==2; back.hidden=SHORT||n!==2;
+      stepL.textContent='Paso '+n+' de 2';
+    }
+    setStep(1);
     function check(r){ var el=d.getElementById(r[0]), er=d.getElementById(r[1]), ok=r[2](el.value); if(ok===true){ el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); er.textContent=''; return true; } el.setAttribute('aria-invalid','true'); el.setAttribute('aria-describedby',r[1]); er.textContent=ok; return false; }
-    rules.forEach(function(r){ var el=d.getElementById(r[0]); el.addEventListener('blur',function(){ if(el.value) check(r); }); el.addEventListener('change',function(){ if(el.getAttribute('aria-invalid')) check(r); }); });
+    rules.forEach(function(r){ var el=d.getElementById(r[0]); el.addEventListener('blur',function(){ if(el.value) check(r); }); el.addEventListener('change',function(){ if(el.getAttribute('aria-invalid')) check(r); }); el.addEventListener('input',function(){ if(el.getAttribute('aria-invalid') && r[2](el.value)===true) check(r); }); });
+    function validate(ids){ var first=null; rules.forEach(function(r){ if(ids.indexOf(r[0])===-1) return; if(!check(r) && !first) first=d.getElementById(r[0]); }); return first; }
+    next.addEventListener('click',function(){ var bad=validate(STEP1); if(bad){ bad.focus(); return; } setStep(2); track('form_step2'); d.getElementById('f-role').focus(); });
+    back.addEventListener('click',function(){ setStep(1); d.getElementById('f-name').focus(); });
+    f.addEventListener('keydown',function(e){ if(e.key==='Enter' && e.target.tagName==='INPUT' && !box.classList.contains('s2') && !SHORT){ e.preventDefault(); next.click(); } });
     f.addEventListener('submit',function(e){
-      e.preventDefault(); var first=null;
-      rules.forEach(function(r){ if(!check(r) && !first) first=d.getElementById(r[0]); });
+      e.preventDefault();
+      if(!SHORT && !box.classList.contains('s2')){ next.click(); return; }
+      var ids=SHORT?STEP1:rules.map(function(r){ return r[0]; });
+      var first=validate(ids);
+      if(!first && !SHORT){ var b1=validate(STEP1); if(b1){ setStep(1); first=b1; } }
       var cs=$('#f-consent'), ce=$('#e-consent');
       if(!cs.checked){ ce.textContent='Necesitamos tu autorización para contactarte.'; cs.setAttribute('aria-invalid','true'); cs.setAttribute('aria-describedby','e-consent'); first=first||cs; } else { ce.textContent=''; cs.removeAttribute('aria-invalid'); cs.removeAttribute('aria-describedby'); }
       if(first){ first.focus(); return; }
       var data={}; new FormData(f).forEach(function(v,k){ data[k]=v; });
-      track('form_submit',{sector:data.sector,tamano:data.tamano}); fb('Lead',{content_name:'Revisión de procesos Rocketbot'});
+      track('form_submit',{sector:data.sector||'',tamano:data.tamano||'',origen:data.origen,version:SHORT?'corta':'completa'}); fb('Lead',{content_name:'Revisión de procesos Rocketbot'});
       var ep=f.getAttribute('data-endpoint');
       function done(){ f.hidden=true; var ok=$('#lead-ok'); ok.hidden=false; ok.focus(); }
       if(ep){ fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(done).catch(done); }
       else {
-        var body='Nombre: '+data.nombre+'\nCorreo: '+data.correo+'\nEmpresa: '+data.empresa+'\nCargo: '+data.cargo+'\nSector: '+data.sector+'\nPaís: '+data.pais+'\nTamaño: '+data.tamano+'\nTarea repetitiva: '+(data.tarea||'-');
+        var body='Nombre: '+data.nombre+'\nCorreo: '+data.correo+'\nEmpresa: '+data.empresa+'\nCelular: '+(data.celular||'-')+'\nCargo: '+(data.cargo||'-')+'\nSector: '+(data.sector||'-')+'\nPaís: '+(data.pais||'-')+'\nTamaño: '+(data.tamano||'-')+'\nTarea repetitiva: '+(data.tarea||'-')+'\nOrigen: '+data.origen;
         w.location.href='mailto:info@iaclatam.com?subject='+encodeURIComponent('Revisión de procesos Rocketbot · '+data.empresa)+'&body='+encodeURIComponent(body);
         done();
       }

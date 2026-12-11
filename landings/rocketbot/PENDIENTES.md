@@ -12,6 +12,7 @@ Abre la página con `?revision` al final de la URL (por ejemplo `index.html?revi
 | `[LOGO OFICIAL]` Aciturri | Casos de éxito | Ídem. |
 | `[LOGO OFICIAL]` Hospital Pablo Tobón Uribe | Casos de éxito | Ídem. |
 | Clientes no nombrados | Casos de éxito | Conciliación bancaria, retail y e-commerce llevan un ícono de sector y el rótulo "Cliente confidencial", porque Rocketbot no publica sus nombres. |
+| `[LOGOS AUTORIZADOS]` franja de marcas | Casos de éxito | Samsung, Ricoh, BDO, Lockton, Decameron, Juan Valdez, Protección y Agrosuper (clientes que publica Rocketbot). Hoy van con su nombre. Cambiar por el logo oficial en gris, solo con autorización. |
 | `[SI APLICAN]` sellos de certificación | Footer (oculto) | |
 
 ## [CONFIRMAR]
@@ -39,6 +40,14 @@ Abre la página con `?revision` al final de la URL (por ejemplo `index.html?revi
 | ID de GA4 | `<head>`, snippet comentado | Eventos ya conectados: `cta_hero_click`, `industria_tab`, `calculadora_uso`, `form_start`, `form_submit`, `whatsapp_click`, `scroll_75`, `demo_repetir`. |
 | ID del píxel de Meta | `<head>`, snippet comentado | Eventos `ViewContent` y `Lead` ya conectados. |
 | og:image | `<head>` | Imagen 1200×630 con marca IAC. |
+
+## Formulario y conversión
+
+- **Formulario en dos pasos:** primero contacto (nombre, correo corporativo, empresa y celular opcional) y después operación (cargo, sector, país, tamaño y tarea). El paso 2 dispara el evento `form_step2`.
+- **Versión corta para pauta:** se muestra solo el paso 1 cuando la URL lleva `?form=corto` o `utm_medium=cpc`, `ppc`, `paid`, `paid_social`, `paidsocial` o `display`. Hay que confirmar con el equipo de pauta qué valores de `utm_medium` usan.
+- **Calculadora:** "Validar este cálculo con un especialista" lleva al formulario con el resultado ya escrito en la tarea y origen `calculadora` (evento `calc_cta_click`). "Enviar por WhatsApp" abre el chat con el cálculo en el mensaje.
+- **WhatsApp:** botón "Hablar ahora por WhatsApp" dentro del formulario, además del botón flotante.
+- El envío incluye los campos `origen` (formulario o calculadora) y `version` (completa o corta) para medir en el CRM.
 
 ## Datos ilustrativos (rotulados en la página)
 
