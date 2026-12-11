@@ -715,10 +715,11 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
 /* Hero: título en 2 líneas y bloque compacto */
 @media (min-width:1024px){
   .hero-grid{ grid-template-columns:minmax(0,1fr) 340px; gap:44px; }
-  .hero h1{ font-size:clamp(22px, 2.25vw, 29px); line-height:1.16; letter-spacing:-.6px; max-width:none; text-wrap:wrap; }
+  .hero h1{ font-size:clamp(20px, calc((100vw - 448px) / 23), 29px); line-height:1.16; letter-spacing:-.6px; max-width:none; text-wrap:wrap; }
 }
 .hero-sub{ max-width:680px; margin:16px 0 26px; font-size:14px; }
 
+@media (min-width:720px) and (max-width:1023px){ .hero h1{ font-size:clamp(20px, calc((100vw - 64px) / 23), 29px); line-height:1.16; max-width:none; text-wrap:wrap; } }
 /* Títulos de una sola línea en escritorio */
 @media (min-width:1024px){ .title.one{ white-space:nowrap; max-width:none; } }
 

@@ -67,16 +67,25 @@ def split_top(text):
         i = k
     return out
 
-def scope(text):
+def scope(text, in_container=False):
     res = []
     for pre, inner in split_top(text):
         if pre.startswith('@keyframes'):
             res.append(pre + '{' + inner + '}')
+        elif pre.startswith('@media') and 'width' in pre:
+            # El diseño responde al ancho real del widget, no al de la pantalla
+            cond = pre[len('@media'):].strip()
+            res.append('@container irb ' + cond + '{' + scope(inner, True) + '}')
         elif pre.startswith('@media') or pre.startswith('@supports'):
-            res.append(pre + '{' + scope(inner) + '}')
+            res.append(pre + '{' + scope(inner, in_container) + '}')
         else:
-            sels = ', '.join(scope_sel(x) for x in pre.split(','))
-            res.append(sels + '{' + inner.strip() + '}')
+            sels = []
+            for x in pre.split(','):
+                sc = scope_sel(x)
+                if in_container and sc == ROOT:
+                    sc = ROOT + ' .iac-main > *'   # un contenedor no puede estilarse a sí mismo
+                sels.append(sc)
+            res.append(', '.join(sels) + '{' + inner.strip() + '}')
     return '\n'.join(res)
 
 reset = f"""{ROOT}, {ROOT} *, {ROOT} *::before, {ROOT} *::after{{ box-sizing:border-box; }}
@@ -89,9 +98,12 @@ reset = f"""{ROOT}, {ROOT} *, {ROOT} *::before, {ROOT} *::after{{ box-sizing:bor
 {ROOT} input, {ROOT} select, {ROOT} textarea{{ margin:0; box-shadow:none; font-family:inherit; text-transform:none; letter-spacing:normal; line-height:normal; }}
 {ROOT} input[type=range]{{ border:0; padding:0; border-radius:0; background:transparent; box-shadow:none; }}
 {ROOT} input[type=radio]{{ margin:0; }}
-{ROOT}{{ position:relative; width:100%; text-align:left; isolation:isolate; }}"""
+{ROOT}{{ position:relative; width:100%; text-align:left; isolation:isolate; }}
+{ROOT} .iac-main{{ container-type:inline-size; container-name:irb; }}"""
 
 css_out = reset + '\n' + scope(css)
+# Unidades relativas a la pantalla → relativas al contenedor
+css_out = re.sub(r'(\d)vw\b', r'\1cqi', css_out)
 
 # ---------- HTML ----------
 markup = markup.replace('<main id="main">', '<div class="iac-main">').replace('</main>', '</div>')
