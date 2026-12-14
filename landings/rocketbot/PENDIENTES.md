@@ -89,7 +89,7 @@ Qué cambia en cada una:
 - **Calculadora:** Ecuador solo en USD (ejemplo: USD 6 por hora). México en MXN por defecto, con opción USD (ejemplo: MXN 170 por hora).
 
 Pendiente por país:
-- `[CONFIRMAR]` número de WhatsApp de cada país. Hoy los CTA abren el +57 313 623 4082.
+- Decidido: las tres versiones usan el mismo WhatsApp, +57 313 623 4082.
 - `[CONFIRMAR]` URL de publicación de cada país.
 - `[CONFIRMAR]` costo hora de ejemplo de la calculadora en cada país.
 
