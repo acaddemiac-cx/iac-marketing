@@ -1638,17 +1638,27 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
     });
   }
 
-  /* ---------- CTA hacia el formulario de la página ----------
-     Si la página tiene un formulario con ID "diagnostico" (en Elementor: Avanzado > ID CSS),
-     los botones bajan hasta él. Si no existe, abren WhatsApp. */
+  /* ---------- CTA hacia una sección de la página ----------
+     Los botones con href "#agendar" o "#diagnostico" bajan suavemente hasta el
+     elemento con ese ID CSS (en Elementor: Avanzado > ID CSS), aunque esté fuera
+     del widget. Si ese elemento no existe en la página, abren WhatsApp. */
   (function(){
     var WA='https://wa.me/573136234082?text=';
-    $$('a[href="#diagnostico"]').forEach(function(a){
-      if(d.getElementById('diagnostico')) return;
-      var msg=a.id==='calc-go'?function(){ return 'Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+(w.__calcSummary||''); }:function(){ return 'Hola IAC, quiero identificar mis primeros procesos para automatizar con Rocketbot.'; };
-      a.setAttribute('target','_blank'); a.setAttribute('rel','noopener');
-      a.href=WA+encodeURIComponent(msg());
-      a.addEventListener('click',function(){ a.href=WA+encodeURIComponent(msg()); track('whatsapp_click',{cta:a.getAttribute('data-ev-cta')||'cta'}); });
+    $$('a[href="#diagnostico"], a[href="#agendar"]').forEach(function(a){
+      var id=a.getAttribute('href').slice(1);
+      var msg=a.id==='calc-go'?function(){ return 'Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+(w.__calcSummary||''); }:function(){ return 'Hola IAC, quiero agendar una asesoría sobre automatización con Rocketbot.'; };
+      a.addEventListener('click',function(e){
+        var t=d.getElementById(id);
+        e.preventDefault();
+        if(t){
+          var top=t.getBoundingClientRect().top+(w.scrollY||w.pageYOffset)-100;
+          w.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+          if(history.replaceState) history.replaceState(null,'','#'+id);
+          return;
+        }
+        track('whatsapp_click',{cta:a.getAttribute('data-ev-cta')||'cta'});
+        w.open(WA+encodeURIComponent(msg()),'_blank','noopener');
+      });
     });
   })();
 })();

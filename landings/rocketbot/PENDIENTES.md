@@ -77,6 +77,7 @@ Montserrat es la única tipografía de la página, también en datos, horas y co
 
 | País | Página completa | Código Elementor |
 |---|---|---|
+| Colombia | `index-co.html` | `elementor-rocketbot-co.html` |
 | Ecuador | `index-ec.html` | `elementor-rocketbot-ec.html` |
 | México | `index-mx.html` | `elementor-rocketbot-mx.html` |
 
@@ -95,3 +96,9 @@ Pendiente por país:
 
 Cualquier cambio de diseño o contenido se hace en `index.html` y luego se corren `build-elementor.py` y `build-country.py`, para que las tres versiones queden iguales.
 
+
+### Colombia
+- **Botón del hero:** "Agenda una asesoría", que baja a la sección con ID CSS `agendar`. Si esa sección no existe en la página, abre WhatsApp.
+- **Textos por industria con contexto colombiano:** PQR, CRC y SIC en telecomunicaciones; SOAT y Superfinanciera en seguros; días sin IVA, derecho de retracto y factura electrónica DIAN en retail; comercio exterior y agencias de aduanas en manufactura; retenciones y retención en garantía en construcción.
+- **Calculadora:** COP por defecto, con opción USD.
+- **Publicación:** usar `elementor-rocketbot-co.html` para la página de Colombia. `elementor-rocketbot.html` es la versión base, sin país.

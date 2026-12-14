@@ -43,7 +43,72 @@ COMMON = [
     ('<span class="inp">$ 8.200.000</span>', '<span class="inp">{AMT}</span>'),
 ]
 
+def P(t):  # texto de un proceso dentro de la lista de una industria
+    return '<span>' + t + '</span></li>'
+
+
 COUNTRIES = {
+    'co': {
+        'PAIS': 'Colombia', 'ISO': 'CO', 'LANG': 'es-CO', 'OGL': 'es_CO',
+        'TAX': 'NIT', 'TAXID': '900.123.456-7', 'SOC': 'S.A.S.', 'SOC2': 'Ltda.',
+        'AMT_SHORT': '$ 8,2 M', 'AMT': '$ 8.200.000',
+        'extra': [
+            # CTA del hero: agenda una asesoría → sección con ID CSS "agendar"
+            ('<a class="btn btn-primary magnetic" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="primario">Encuentra tus primeros 5 procesos para automatizar',
+             '<a class="btn btn-primary magnetic" href="#agendar" data-ev="cta_hero_click" data-ev-cta="primario">Agenda una asesoría'),
+            ('IAC la distribuye e implementa en Colombia.', 'IAC la distribuye e implementa en Colombia, con equipos en Bogotá y Medellín.'),
+            # Contexto colombiano
+            ('Copiar datos de un correo al ERP, descargar reportes de tres portales, revisar facturas una por una: trabajo necesario, repetitivo y propenso a errores, hecho por personas que podrían atender clientes, analizar o decidir.',
+             'Copiar datos de un correo al ERP, descargar reportes de la DIAN y de tres bancos, revisar facturas electrónicas una por una: trabajo repetitivo y propenso a errores, hecho por personas que podrían atender clientes o decidir.'),
+            ('<span class="r-d">Factura #4821 registrada en SAP</span>', '<span class="r-d">Factura electrónica #4821 registrada en SAP</span>'),
+            ("['Factura #4822 registrada en SAP']", "['Factura electrónica #4822 validada y registrada en SAP']"),
+            ('<h2 class="kicker rv" id="k-ind">Automatización de procesos por industria</h2>',
+             '<h2 class="kicker rv" id="k-ind">Automatización de procesos por industria en Colombia</h2>'),
+            # Telecomunicaciones
+            ('Cada activación, portabilidad o reclamo pasa por cinco pantallas antes de resolverse.',
+             'Cada portabilidad, activación o PQR pasa por cinco pantallas antes de resolverse.'),
+            ('Clientes esperando, ejecutivos saturados y reclamos que escalan.',
+             'PQR que se vencen, usuarios que escalan su queja a la SIC y ejecutivos saturados.'),
+            (P('Activaciones y portabilidad entre sistemas.'), P('Portabilidad numérica y activaciones entre CRM, facturación y red.')),
+            (P('Conciliación de pagos y reconexión de servicios.'), P('Conciliación de recaudos con bancos y corresponsales, y reconexión de servicios.')),
+            (P('Apoyo a ejecutivos de servicio: el robot reúne la información del cliente mientras atienden.'),
+             P('Respuesta a PQR dentro de los plazos de la CRC, con la información del usuario reunida por el robot.')),
+            # Seguros
+            ('Una póliza o un siniestro no deberían esperar a que alguien tenga tiempo de digitarlos.',
+             'Una póliza, un siniestro o una reclamación de SOAT no deberían esperar a que alguien tenga tiempo de digitarlos.'),
+            ('Renovaciones que se pierden, SLA incumplidos y clientes que no vuelven.',
+             'Renovaciones que se pierden, reportes a la Superfinanciera fuera de tiempo y clientes que no vuelven.'),
+            (P('Emisión, renovación y migración de pólizas.'), P('Expedición, renovación y migración de pólizas, incluido SOAT.')),
+            (P('Recepción y validación de siniestros con documentos leídos por IA.'), P('Radicación y validación de siniestros con soportes leídos por IA.')),
+            (P('Intercambio de archivos con bancos, aliados y proveedores.'), P('Conciliación de primas y reportes regulatorios con bancos, intermediarios y aliados.')),
+            # Retail
+            ('En temporada alta, el equipo que procesa devoluciones a mano se convierte en el cuello de botella.',
+             'En días sin IVA, Black Friday y diciembre, el equipo que procesa devoluciones a mano se vuelve el cuello de botella.'),
+            ('Reclamos, clientes esperando su dinero y precios o stock desactualizados en fechas clave.',
+             'Quejas ante la SIC, clientes esperando su dinero y precios o stock desactualizados en fechas clave.'),
+            (P('Devoluciones y reembolsos verificados contra el medio de pago.'), P('Devoluciones, derecho de retracto y reembolsos verificados contra el medio de pago.')),
+            (P('Carga de precios y stock para eventos comerciales.'), P('Facturas electrónicas y notas crédito conciliadas con la DIAN y el ERP.')),
+            (P('Reportes de venta listos en tienda a primera hora.'), P('Carga de precios y stock en tiendas y marketplaces para eventos comerciales.')),
+            # Manufactura
+            ('Cuando compras, planta y logística se cruzan información a mano, el error llega antes que el pedido.',
+             'Cuando compras, planta y comercio exterior se cruzan información a mano, el error llega antes que el pedido.'),
+            ('Órdenes duplicadas, inventario que no cuadra y despachos detenidos.',
+             'Órdenes duplicadas, inventario que no cuadra y mercancía detenida en puerto.'),
+            (P('Órdenes de compra y facturas de proveedores registradas en el ERP.'), P('Órdenes de compra y facturas electrónicas de proveedores registradas en el ERP.')),
+            (P('Cruce de información con navieras, agentes y puertos.'), P('Documentos de importación cruzados con agencias de aduanas, navieras y puertos.')),
+            ('<text x="438" y="44" class="t1">Logística</text><text x="438" y="62" class="t2">Despacho</text>',
+             '<text x="438" y="44" class="t1">Aduana</text><text x="438" y="62" class="t2">Importación</text>'),
+            # Construcción
+            (P('Conciliación de facturas y estados de cuenta con proveedores y subcontratistas.'),
+             P('Conciliación de facturas electrónicas, retenciones y estados de cuenta con proveedores y subcontratistas.')),
+            (P('Consolidación de reportes de avance y costos de obra entre hojas de cálculo, portales y ERP.'),
+             P('Consolidación de reportes de avance y costos de obra entre Excel, portales y ERP.')),
+            (P('Actas de avance y cortes de pago a subcontratistas validados con soportes.'),
+             P('Actas de avance, cortes de obra y retención en garantía de subcontratistas.')),
+            # Calculadora: COP por defecto, también USD
+            ('            <input type="radio" name="cur" id="cur-mxn" value="MXN"><label for="cur-mxn">MXN</label>\n', ''),
+        ],
+    },
     'ec': {
         'PAIS': 'Ecuador', 'ISO': 'EC', 'LANG': 'es-EC', 'OGL': 'es_EC',
         'TAX': 'RUC', 'TAXID': '1790012345001', 'SOC': 'S.A.', 'SOC2': 'Cía. Ltda.',
