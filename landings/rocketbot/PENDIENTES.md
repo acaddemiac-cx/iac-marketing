@@ -70,3 +70,28 @@ Montserrat es la única tipografía de la página, también en datos, horas y co
 | Títulos secundarios (H4) | 17 px |
 | Texto interno | 14 px |
 | H1 del hero | 46 px (3 líneas en escritorio) |
+
+## Versiones por país
+
+`python3 build-country.py` genera, a partir de `index.html`:
+
+| País | Página completa | Código Elementor |
+|---|---|---|
+| Ecuador | `index-ec.html` | `elementor-rocketbot-ec.html` |
+| México | `index-mx.html` | `elementor-rocketbot-mx.html` |
+
+Qué cambia en cada una:
+- **Textos de ubicación:** frase del hero, título SEO, respuesta "¿Qué es Rocketbot?" y país del schema.
+- **Idioma del documento y formato de cifras:** `es-EC` usa punto de miles; `es-MX` usa coma de miles (1,284).
+- **Identificación tributaria en los ejemplos:** RUC en Ecuador y RFC en México, en lugar de NIT.
+- **Tipo de sociedad en los ejemplos:** S.A. y Cía. Ltda. en Ecuador; S.A. de C.V. y S. de R.L. en México.
+- **México:** las facturas de los ejemplos aparecen como CFDI.
+- **Calculadora:** Ecuador solo en USD (ejemplo: USD 6 por hora). México en MXN por defecto, con opción USD (ejemplo: MXN 170 por hora).
+
+Pendiente por país:
+- `[CONFIRMAR]` número de WhatsApp de cada país. Hoy los CTA abren el +57 313 623 4082.
+- `[CONFIRMAR]` URL de publicación de cada país.
+- `[CONFIRMAR]` costo hora de ejemplo de la calculadora en cada país.
+
+Cualquier cambio de diseño o contenido se hace en `index.html` y luego se corren `build-elementor.py` y `build-country.py`, para que las tres versiones queden iguales.
+

@@ -5,14 +5,15 @@ limitado al contenedor #iac-rb, las animaciones llevan el prefijo irb- y el
 JavaScript solo busca elementos dentro de ese contenedor, para no chocar con
 el tema de WordPress.
 
-Uso:  python3 build-elementor.py
+Uso:  python3 build-elementor.py [origen.html] [salida.html]
 """
 import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, 'index.html')
-OUT = os.path.join(HERE, 'elementor-rocketbot.html')
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'index.html')
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'elementor-rocketbot.html')
 ROOT = '#iac-rb'
 
 src = open(SRC, encoding='utf-8').read()

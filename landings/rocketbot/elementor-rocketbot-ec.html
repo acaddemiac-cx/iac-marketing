@@ -1,0 +1,1549 @@
+<!-- ==========================================================
+     Landing Rocketbot por IAC · Código para un widget HTML de Elementor
+     Generado desde index.html con build-elementor.py. No editar a mano:
+     cambia index.html y vuelve a generar este archivo.
+     ========================================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://iaclatam.com/#org",
+      "name": "IAC – Ingeniería Asistida por Computador",
+      "url": "https://iaclatam.com/",
+      "foundingDate": "1996",
+      "email": "info@iaclatam.com",
+      "telephone": "+57 313 6234082",
+      "areaServed": ["CO", "EC", "MX"],
+      "address": [
+        {"@type": "PostalAddress", "streetAddress": "Cra 11 #73-44 Of. 803", "addressLocality": "Bogotá", "addressCountry": "CO"},
+        {"@type": "PostalAddress", "streetAddress": "Cra 63B #32E-25 Of. 206", "addressLocality": "Medellín", "addressCountry": "CO"},
+        {"@type": "PostalAddress", "streetAddress": "Av. Simón Bolívar Lote 90", "addressLocality": "Quito", "addressCountry": "EC"}
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Implementación de Rocketbot: robots de software e inteligencia artificial",
+      "serviceType": "Automatización de procesos con RPA e IA",
+      "provider": {"@id": "https://iaclatam.com/#org"},
+      "areaServed": [{"@type": "Country", "name": "EC"}],
+      "audience": {"@type": "BusinessAudience", "name": "Telecomunicaciones, seguros, retail, manufactura y construcción"},
+      "url": "https://iaclatam.com/servicios/rocketbot/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://iaclatam.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Servicios", "item": "https://iaclatam.com/servicios/"},
+        {"@type": "ListItem", "position": 3, "name": "Rocketbot", "item": "https://iaclatam.com/servicios/rocketbot/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "¿Qué es RPA?", "acceptedAnswer": {"@type": "Answer", "text": "RPA (automatización robótica de procesos) son robots de software que ejecutan tareas repetitivas en los sistemas de tu empresa, como lo haría una persona: abren programas, copian datos, validan y registran."}},
+        {"@type": "Question", "name": "¿Qué es Rocketbot?", "acceptedAnswer": {"@type": "Answer", "text": "Rocketbot es una plataforma creada en Chile en 2018 que combina robots de software, inteligencia artificial y orquestación de procesos. IAC la distribuye e implementa en Ecuador."}},
+        {"@type": "Question", "name": "¿Qué procesos se pueden automatizar?", "acceptedAnswer": {"@type": "Answer", "text": "Los que son repetitivos, siguen reglas claras y pasan por sistemas digitales: registro de facturas, conciliaciones, órdenes de compra, pólizas, devoluciones, reportes y cruces de información entre plataformas."}},
+        {"@type": "Question", "name": "¿Los robots reemplazan a mi equipo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Se quedan con lo repetitivo para que tu equipo se dedique a lo que requiere criterio, atención y decisión."}},
+        {"@type": "Question", "name": "¿Tengo que cambiar mis sistemas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Los robots trabajan sobre los programas que ya usas: ERP, CRM, portales, correo y Excel."}},
+        {"@type": "Question", "name": "¿Qué diferencia hay entre un robot y la inteligencia artificial?", "acceptedAnswer": {"@type": "Answer", "text": "El robot ejecuta pasos definidos. La IA lee y entiende documentos o correos. Juntos cubren tareas que antes necesitaban a una persona de principio a fin."}},
+        
+        {"@type": "Question", "name": "¿Cuánto tarda el primer robot?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del proceso. La revisión define el alcance y, con él, el plazo de tu primer robot en producción."}}
+        
+        
+      ]
+    }
+  ]
+}
+</script>
+<style>
+#iac-rb, #iac-rb *, #iac-rb *::before, #iac-rb *::after{ box-sizing:border-box; }
+#iac-rb h1, #iac-rb h2, #iac-rb h3, #iac-rb h4, #iac-rb p, #iac-rb li, #iac-rb a, #iac-rb span, #iac-rb label, #iac-rb summary{ font-family:inherit; text-transform:none; }
+#iac-rb h1, #iac-rb h2, #iac-rb h3, #iac-rb h4{ color:inherit; letter-spacing:normal; font-style:normal; }
+#iac-rb ul, #iac-rb ol{ margin:0; padding:0; }
+#iac-rb li{ margin:0; }
+#iac-rb button{ background:none; border:0; padding:0; margin:0; box-shadow:none; text-transform:none; letter-spacing:inherit; line-height:inherit; border-radius:0; min-height:0; width:auto; }
+#iac-rb a:hover, #iac-rb a:focus{ text-decoration:inherit; }
+#iac-rb input, #iac-rb select, #iac-rb textarea{ margin:0; box-shadow:none; font-family:inherit; text-transform:none; letter-spacing:normal; line-height:normal; }
+#iac-rb input[type=range]{ border:0; padding:0; border-radius:0; background:transparent; box-shadow:none; }
+#iac-rb input[type=radio]{ margin:0; }
+#iac-rb{ position:relative; width:100%; text-align:left; isolation:isolate; }
+#iac-rb .irb-iac-main{ container-type:inline-size; container-name:irb; }
+#iac-rb{--iac-amber:#F8B126; --iac-amber-hover:#FBAF33; --iac-amber-deep:#B37400; --iac-amber-ink:#9A6400; --iac-amber-wash:rgba(248,177,38,.10);
+  --iac-black:#000000; --iac-night:#0E0E10; --iac-surface:#141417; --iac-surface-2:#1B1B1F; --iac-line-dark:#2A2A2E;
+  --iac-white:#FFFFFF; --iac-ivory:#F6F4EF; --iac-gray-1:#E7E7E7; --iac-gray-2:#D8D8D8; --line-l:#E9E7E1; --card-l:#FAFAF8;
+  --text-on-dark:#FFFFFF; --text-muted-dark:#C9C9CF; --text-on-light:#141414; --text-body-light:#334155;
+  --state-ok:#F8B126; --state-run:#F8B126; --state-alert:#F8A5A5;
+
+  --sans:'Montserrat',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:var(--sans); 
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --wrap:1100px; --gut:32px; --pad:83.2px;
+  
+  --fs-title:26.4px; --fs-sub:13.6px; --fs-body:12px;}
+@container irb (max-width:899px){#iac-rb .irb-iac-main > *{--pad:64px;}}
+@container irb (max-width:719px){#iac-rb .irb-iac-main > *{--gut:16px; --pad:51.2px; --fs-title:20.8px;}}
+#iac-rb *, #iac-rb *::before, #iac-rb *::after{box-sizing:border-box;}
+#iac-rb{scroll-behavior:smooth; -webkit-text-size-adjust:100%; text-size-adjust:100%;}
+#iac-rb{margin:0; background:var(--iac-night); color:var(--text-on-dark); font-family:var(--sans); font-size:var(--fs-body); line-height:1.65; font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; overflow-x:hidden; overflow-x:clip;}
+#iac-rb img, #iac-rb svg{display:block; max-width:100%;}
+#iac-rb a{color:inherit;}
+#iac-rb button, #iac-rb input, #iac-rb select, #iac-rb textarea{font:inherit; color:inherit;}
+#iac-rb p{margin:0;}
+#iac-rb h1, #iac-rb h2, #iac-rb h3, #iac-rb h4{margin:0; text-wrap:balance;}
+#iac-rb h4{font-size:var(--fs-sub); font-weight:700; line-height:1.3; letter-spacing:-.2px;}
+#iac-rb .irb-mono{font-family:var(--mono); font-weight:500;}
+#iac-rb .irb-sr-only{position:absolute!important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+#iac-rb :focus-visible{outline:2px solid var(--iac-amber); outline-offset:2.4px; border-radius:3.2px;}
+#iac-rb .irb-s-light :focus-visible{outline-color:var(--iac-amber-deep);}
+#iac-rb section[id]{scroll-margin-top:67.2px;}
+#iac-rb .irb-skip{position:absolute; left:12.8px; top:-64px; z-index:100; background:var(--iac-amber); color:#111; padding:8px 12.8px; border-radius:799.2px; font-weight:700; text-decoration:none;}
+#iac-rb .irb-skip:focus{top:12.8px;}
+#iac-rb .irb-wrap{position:relative; max-width:calc(var(--wrap) + var(--gut) * 2); margin:0 auto; padding:0 var(--gut);}
+#iac-rb .irb-sec{position:relative; padding:var(--pad) 0;}
+#iac-rb .irb-s-dark{background:var(--iac-night); color:var(--text-on-dark);}
+#iac-rb .irb-s-black{background:var(--iac-black); color:var(--text-on-dark);}
+#iac-rb .irb-s-light{background:var(--iac-white); color:var(--text-on-light);}
+#iac-rb .irb-s-dark::before, #iac-rb .irb-s-black.irb-grid::before{content:""; position:absolute; inset:0; pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:44.8px 44.8px;}
+#iac-rb .irb-s-dark > .irb-wrap, #iac-rb .irb-s-black > .irb-wrap{z-index:1;}
+#iac-rb .irb-kicker{display:flex; align-items:center; gap:8px; margin:0 0 11.2px; font-size:12px; font-weight:600; line-height:1.4; letter-spacing:.01em;}
+#iac-rb .irb-kicker::before{content:""; flex:none; width:17.6px; height:2px; border-radius:2px; background:var(--iac-amber);}
+#iac-rb .irb-s-dark .irb-kicker, #iac-rb .irb-s-black .irb-kicker{color:var(--text-muted-dark);}
+#iac-rb .irb-s-light .irb-kicker{color:#4B5563;}
+#iac-rb .irb-title{font-size:var(--fs-title); font-weight:700; line-height:1.18; letter-spacing:-.6px; max-width:720px;}
+#iac-rb .irb-desc{margin-top:12.8px; max-width:688px; font-size:var(--fs-body); line-height:1.7;}
+#iac-rb .irb-s-dark .irb-desc, #iac-rb .irb-s-black .irb-desc{color:var(--text-muted-dark);}
+#iac-rb .irb-s-light .irb-desc{color:var(--text-body-light);}
+#iac-rb .irb-hl{color:var(--iac-amber);}
+#iac-rb .irb-s-light .irb-hl{color:#F8B126;}
+#iac-rb .irb-note{font-family:var(--mono); font-size:11.5px; letter-spacing:.02em;}
+#iac-rb .irb-s-dark .irb-note, #iac-rb .irb-s-black .irb-note{color:#A3A3AB;}
+#iac-rb .irb-s-light .irb-note{color:#5B6472;}
+#iac-rb .irb-src{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2.4px;}
+#iac-rb .irb-s-light .irb-src{color:var(--iac-amber-ink);}
+#iac-rb .irb-s-dark .irb-src{color:var(--text-muted-dark);}
+#iac-rb .irb-tagsim{font-family:var(--mono); font-size:10.5px; padding:2.4px 7.2px; border-radius:799.2px; border:1px solid #34343A; color:#A3A3AB; white-space:nowrap;}
+#iac-rb .irb-btn{--mx:0px; --my:0px; --lift:0px; display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:10.4px 19.2px; border-radius:799.2px; border:1px solid transparent; font-weight:700; font-size:12px; line-height:1.2; text-decoration:none; cursor:pointer; transform:translate3d(var(--mx), calc(var(--my) + var(--lift)), 0); transition:transform .18s var(--ease), background-color .18s var(--ease), border-color .18s var(--ease);}
+#iac-rb .irb-btn:hover{--lift:-2px;}
+#iac-rb .irb-btn[hidden]{display:none!important;}
+#iac-rb .irb-btn .irb-arr{width:14.4px; height:14.4px; flex:none; transition:transform .18s var(--ease);}
+#iac-rb .irb-btn:hover .irb-arr{transform:translateX(2.4px);}
+#iac-rb .irb-btn-primary{background:var(--iac-amber); color:#111111;}
+#iac-rb .irb-btn-primary:hover{background:var(--iac-amber-hover);}
+#iac-rb .irb-btn-ghost{background:transparent; border-color:#4A4A52; color:#FFFFFF;}
+#iac-rb .irb-btn-ghost:hover{border-color:#8A8A93;}
+#iac-rb .irb-btn-black{background:#111111; color:#FFFFFF;}
+#iac-rb .irb-btn-black:hover{background:#000;}
+#iac-rb .irb-btn-sm{min-height:33.6px; padding:7.2px 14.4px; font-size:12px;}
+#iac-rb .irb-progress{position:fixed; top:0; left:0; right:0; height:2px; background:var(--iac-amber); transform-origin:0 50%; transform:scaleX(0); z-index:70; pointer-events:none;}
+#iac-rb:not(.js) .irb-progress{display:none;}
+#iac-rb .irb-hero{overflow:hidden;}
+#iac-rb .irb-hero::after{content:""; position:absolute; pointer-events:none; width:720px; height:720px; right:-176px; top:-64px; background:radial-gradient(closest-side, rgba(248,177,38,.11), rgba(248,177,38,0) 72%);}
+#iac-rb .irb-hero-grid{display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:44.8px; align-items:center;}
+#iac-rb .irb-hero .irb-kicker{color:var(--text-muted-dark);}
+#iac-rb .irb-hero h1{font-size:clamp(20.8px, 3.55cqi, 36.8px); font-weight:700; line-height:1.12; letter-spacing:-1.2px; max-width:576px; text-wrap:balance;}
+#iac-rb .irb-hero-sub{margin:17.6px 0 27.2px; max-width:552px; font-size:12.8px; line-height:1.65; color:var(--text-muted-dark);}
+#iac-rb .irb-hero-ctas{display:flex; flex-wrap:wrap; gap:9.6px;}
+#iac-rb .irb-ops{position:relative; background:var(--iac-surface); border:1px solid var(--iac-line-dark); border-radius:16px; overflow:hidden; box-shadow:0 32px 64px -32px rgba(0,0,0,.8);}
+#iac-rb .irb-ops-head{display:flex; align-items:center; justify-content:space-between; gap:9.6px; padding:12.8px 16px; border-bottom:1px solid var(--iac-line-dark);}
+#iac-rb .irb-ops-title{display:flex; align-items:center; gap:8px; font-size:12px; font-weight:600; color:#fff;}
+#iac-rb .irb-ops-title i{width:6.4px; height:6.4px; border-radius:50%; background:var(--state-run); box-shadow:0 0 0 3.2px rgba(248,177,38,.14);}
+#iac-rb .irb-ops-list{list-style:none; margin:0; padding:0 16px; height:240px; display:flex; flex-direction:column; justify-content:flex-end; overflow:hidden; -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 32px); mask-image:linear-gradient(to bottom, transparent 0, #000 32px); transition:transform .55s var(--ease);}
+#iac-rb .irb-row{flex:none; display:grid; grid-template-columns:35.2px minmax(0,1fr) auto; align-items:center; gap:9.6px; height:48px; border-bottom:1px solid var(--iac-surface-2); font-family:var(--mono); font-size:12px; line-height:1.35; transition:opacity .5s var(--ease), transform .5s var(--ease);}
+#iac-rb .irb-row:last-child{border-bottom:0;}
+#iac-rb .irb-row.irb-enter{opacity:0; transform:translateY(11.2px);}
+#iac-rb .irb-r-t{color:#8A8A93;}
+#iac-rb .irb-r-d{color:#E4E4E8; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+#iac-rb .irb-r-s{display:inline-flex; align-items:center; gap:5.6px; font-size:10.5px; font-weight:700; letter-spacing:.04em; white-space:nowrap;}
+#iac-rb .irb-r-s i{width:5.6px; height:5.6px; border-radius:50%; background:currentColor;}
+#iac-rb .irb-is-done .irb-r-s{color:var(--state-ok);}
+#iac-rb .irb-is-run .irb-r-s{color:#E4E4E8;}
+#iac-rb .irb-is-run .irb-r-s i{animation:irb-pulse 1.1s ease-in-out infinite;}
+#iac-rb .irb-is-alert .irb-r-s{color:var(--state-alert);}
+@keyframes irb-pulse{ 0%,100%{ opacity:1; transform:scale(1); } 50%{ opacity:.35; transform:scale(.7); } }
+#iac-rb .irb-ops-foot{display:flex; align-items:flex-end; justify-content:space-between; gap:12.8px; padding:14.4px 16px 16px; background:var(--iac-surface-2); border-top:1px solid var(--iac-line-dark);}
+#iac-rb .irb-ops-foot p{font-size:12px; color:#C9C9CF; max-width:152px; line-height:1.4;}
+#iac-rb .irb-ops-foot small{display:block; margin-top:3.2px; font-family:var(--mono); font-size:10.5px; color:#8A8A93;}
+#iac-rb .irb-ops-count{font-family:var(--mono); font-weight:700; font-size:30.4px; line-height:1; color:var(--iac-amber); letter-spacing:-1px;}
+@container irb (max-width:1023px){#iac-rb .irb-hero-grid{grid-template-columns:minmax(0,1fr); gap:35.2px;}
+#iac-rb .irb-ops{max-width:448px;}}
+@container irb (max-width:479px){#iac-rb .irb-hero-ctas .irb-btn{width:100%;}
+#iac-rb .irb-row{grid-template-columns:30.4px minmax(0,1fr) auto; gap:7.2px; font-size:11px;}
+#iac-rb .irb-r-s{font-size:9.5px;}
+#iac-rb .irb-ops-count{font-size:24px;}}
+#iac-rb .irb-proof{padding:0; border-top:1px solid var(--iac-line-dark); border-bottom:1px solid var(--iac-line-dark);}
+#iac-rb .irb-proof-grid{display:grid; grid-template-columns:repeat(4, minmax(0,1fr));}
+#iac-rb .irb-stat{padding:32px 22.4px 28.8px; border-left:1px solid var(--iac-line-dark);}
+#iac-rb .irb-stat:first-child{border-left:0; padding-left:0;}
+#iac-rb .irb-stat .irb-stat-n{font-size:clamp(24px,3.2cqi,35.2px); font-weight:700; letter-spacing:-1.2px; line-height:1; color:#fff; font-variant-numeric:tabular-nums;}
+#iac-rb .irb-stat .irb-stat-n b{color:var(--iac-amber); font-weight:700;}
+#iac-rb .irb-stat p:not(.irb-stat-n){margin-top:9.6px; font-size:12px; line-height:1.5; color:var(--text-muted-dark); max-width:184px;}
+#iac-rb .irb-stat .irb-note{display:block; margin-top:8px;}
+@container irb (max-width:899px){#iac-rb .irb-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+#iac-rb .irb-stat{padding:24px 14.4px;}
+#iac-rb .irb-stat:nth-child(odd){border-left:0; padding-left:0;}
+#iac-rb .irb-stat:nth-child(n+3){border-top:1px solid var(--iac-line-dark);}}
+#iac-rb .irb-conseq{list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:38.4px 0 0;}
+#iac-rb .irb-conseq li{display:grid; grid-template-columns:41.6px 1fr; gap:12.8px; align-items:start; padding:17.6px; border:1px solid var(--line-l); border-radius:14.4px; background:var(--card-l);}
+#iac-rb .irb-ico-box{width:41.6px; height:41.6px; border-radius:11.2px; display:grid; place-items:center; background:#fff; border:1px solid var(--line-l); color:#141414;}
+#iac-rb .irb-ico-box svg{width:20.8px; height:20.8px;}
+#iac-rb .irb-ico-box svg *{fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-conseq p{font-size:var(--fs-sub); line-height:1.35; font-weight:500; color:var(--text-on-light); letter-spacing:-.2px;}
+#iac-rb .irb-conseq strong{display:block; font-weight:700; color:#F8B126;}
+@container irb (max-width:899px){#iac-rb .irb-conseq{grid-template-columns:1fr; gap:11.2px; margin-top:28.8px;}}
+#iac-rb .irb-sim{margin-top:44.8px; background:var(--iac-night); color:#fff; border-radius:19.2px; padding:25.6px;}
+#iac-rb .irb-sim-head{display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:12.8px 19.2px; margin-bottom:20.8px;}
+#iac-rb .irb-sim-head .irb-note{display:block; color:#A3A3AB; margin-bottom:6.4px;}
+#iac-rb .irb-sim-head h4{font-size:16px;}
+#iac-rb .irb-sim-head p.irb-sub{margin-top:4.8px; color:var(--text-muted-dark); font-size:12px;}
+#iac-rb .irb-sim .irb-btn-ghost svg{width:12.8px; height:12.8px;}
+#iac-rb .irb-lanes{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12.8px;}
+#iac-rb .irb-lane{background:var(--iac-surface); border:1px solid var(--iac-line-dark); border-radius:14.4px; padding:17.6px;}
+#iac-rb .irb-lane.irb-robot{border-color:#4A3A16;}
+#iac-rb .irb-lane-top{display:flex; justify-content:space-between; align-items:flex-start; gap:9.6px;}
+#iac-rb .irb-lane-top b{display:block; font-size:var(--fs-sub); font-weight:700;}
+#iac-rb .irb-lane-top small{display:block; margin-top:2.4px; font-size:12px; color:#A3A3AB;}
+#iac-rb .irb-clock{text-align:right; font-family:var(--mono);}
+#iac-rb .irb-clock span{display:block; font-size:10.5px; color:#8A8A93;}
+#iac-rb .irb-clock b{font-size:19.2px; font-weight:700; letter-spacing:-.5px;}
+#iac-rb .irb-robot .irb-clock b{color:var(--iac-amber);}
+#iac-rb .irb-tiles{display:grid; grid-template-columns:repeat(20,minmax(0,1fr)); gap:4px; margin:16px 0 12.8px;}
+@container irb (max-width:1180px){#iac-rb .irb-tiles{grid-template-columns:repeat(10,minmax(0,1fr));}}
+@container irb (max-width:899px){#iac-rb .irb-tiles{grid-template-columns:repeat(20,minmax(0,1fr)); gap:3.2px;}}
+@container irb (max-width:599px){#iac-rb .irb-tiles{grid-template-columns:repeat(10,minmax(0,1fr));}}
+#iac-rb .irb-tiles i{position:relative; aspect-ratio:3/4; border-radius:3.2px; border:1px solid #34343A; background:var(--iac-surface-2); transition:background-color .25s, border-color .25s, transform .25s var(--ease);}
+#iac-rb .irb-tiles i::after{content:""; position:absolute; left:22%; right:22%; top:28%; height:1.5px; border-radius:2px; background:#3A3A40; box-shadow:0 3.2px 0 #3A3A40, 0 6.4px 0 #3A3A40;}
+#iac-rb .irb-tiles i.irb-run{border-color:var(--iac-amber); transform:scale(1.08);}
+#iac-rb .irb-tiles i.irb-done{background:#2C2C31; border-color:#3E3E45;}
+#iac-rb .irb-robot .irb-tiles i.irb-done{background:rgba(248,177,38,.22); border-color:rgba(248,177,38,.55);}
+#iac-rb .irb-tiles i.irb-done::after{background:#6B6B74; box-shadow:0 3.2px 0 #6B6B74, 0 6.4px 0 #6B6B74;}
+#iac-rb .irb-robot .irb-tiles i.irb-done::after{background:var(--iac-amber); box-shadow:0 3.2px 0 var(--iac-amber), 0 6.4px 0 var(--iac-amber);}
+#iac-rb .irb-tiles i.irb-err{border-color:var(--state-alert); background:rgba(248,165,165,.15);}
+#iac-rb .irb-lane-foot{display:flex; justify-content:space-between; align-items:baseline; gap:9.6px; font-family:var(--mono); font-size:12px;}
+#iac-rb .irb-lane-foot .irb-step{color:#A3A3AB;}
+#iac-rb .irb-robot .irb-lane-foot .irb-step{color:var(--iac-amber);}
+#iac-rb .irb-lane-foot .irb-cnt{color:#fff; font-weight:700; white-space:nowrap;}
+#iac-rb .irb-sim-sum{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12.8px; margin-top:12.8px; padding-top:16px; border-top:1px solid var(--iac-line-dark); transition:opacity .5s var(--ease), transform .5s var(--ease);}
+#iac-rb .irb-sim-sum.irb-wait{opacity:.35;}
+#iac-rb .irb-sim-sum div span{display:block; font-family:var(--mono); font-size:11px; color:#8A8A93;}
+#iac-rb .irb-sim-sum div b{display:block; margin-top:3.2px; font-size:var(--fs-sub);}
+#iac-rb .irb-sim-sum div:last-child b{color:var(--iac-amber);}
+@container irb (max-width:899px){#iac-rb .irb-lanes{grid-template-columns:1fr;}
+#iac-rb .irb-sim{padding:17.6px 14.4px; border-radius:14.4px;}
+#iac-rb .irb-sim-sum{grid-template-columns:1fr; gap:9.6px;}}
+#iac-rb .irb-flow-cap{margin-top:35.2px; display:flex; flex-wrap:wrap; align-items:center; gap:8px 11.2px; font-family:var(--mono); font-size:12px; color:#A3A3AB;}
+#iac-rb .irb-flow-cap b{color:#fff; font-weight:500;}
+#iac-rb .irb-flow{display:grid; grid-template-columns:minmax(0,1fr) 51.2px minmax(0,1fr) 51.2px minmax(0,1fr); margin-top:14.4px;}
+#iac-rb .irb-fnode{position:relative; background:var(--iac-surface); border:1px solid var(--iac-line-dark); border-radius:16px; padding:19.2px;}
+#iac-rb .irb-fnode .irb-glow{position:absolute; inset:-1px; border-radius:inherit; border:1.5px solid var(--iac-amber); box-shadow:0 0 0 4.8px rgba(248,177,38,.08); opacity:0; pointer-events:none;}
+#iac-rb .irb-f-ico{width:38.4px; height:38.4px; border-radius:11.2px; display:grid; place-items:center; background:var(--iac-surface-2); border:1px solid var(--iac-line-dark); color:var(--iac-amber);}
+#iac-rb .irb-f-ico svg{width:20.8px; height:20.8px;}
+#iac-rb .irb-f-ico svg *{fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-fnode h4{margin-top:14.4px;}
+#iac-rb .irb-fnode p{margin-top:6.4px; color:var(--text-muted-dark);}
+#iac-rb .irb-fnode .irb-note{display:block; margin-top:11.2px;}
+#iac-rb .irb-fstat{position:relative; margin-top:12.8px; padding-top:11.2px; border-top:1px solid var(--iac-line-dark); height:36.8px; font-family:var(--mono); font-size:11.5px;}
+#iac-rb .irb-fstat span{position:absolute; left:0; right:0; top:11.2px;}
+#iac-rb .irb-fstat .irb-idle{color:#6B6B74;}
+#iac-rb .irb-fstat .irb-act{color:var(--iac-amber); opacity:0;}
+#iac-rb .irb-fconn{position:relative;}
+#iac-rb .irb-fconn .irb-trk{position:absolute; left:4.8px; right:4.8px; top:50%; height:2px; margin-top:-1px; background:#2A2A2E; overflow:hidden;}
+#iac-rb .irb-fconn .irb-trk i{position:absolute; inset:0; background:var(--iac-amber); transform-origin:0 50%; transform:scaleX(1);}
+#iac-rb .irb-fconn .irb-dot{position:absolute; left:4.8px; top:50%; width:8px; height:8px; margin:-4px 0 0 -4px; border-radius:50%; background:var(--iac-amber); box-shadow:0 0 0 4px rgba(248,177,38,.15); opacity:0;}
+#iac-rb .irb-flow-out{margin-top:14.4px; display:flex; justify-content:flex-end; gap:8px; font-family:var(--mono); font-size:12px; color:#A3A3AB;}
+#iac-rb .irb-flow-out b{color:var(--state-ok); font-weight:500;}
+#iac-rb.js .irb-flow.irb-play .irb-n1 .irb-glow, #iac-rb.js .irb-flow.irb-play .irb-n1 .irb-act{animation:irb-fOn 6s linear infinite;}
+#iac-rb.js .irb-flow.irb-play .irb-n2 .irb-glow, #iac-rb.js .irb-flow.irb-play .irb-n2 .irb-act{animation:irb-fOn 6s linear infinite 2s;}
+#iac-rb.js .irb-flow.irb-play .irb-n3 .irb-glow, #iac-rb.js .irb-flow.irb-play .irb-n3 .irb-act{animation:irb-fOn 6s linear infinite 4s;}
+#iac-rb.js .irb-flow.irb-play .irb-n1 .irb-idle{animation:irb-fOff 6s linear infinite;}
+#iac-rb.js .irb-flow.irb-play .irb-n2 .irb-idle{animation:irb-fOff 6s linear infinite 2s;}
+#iac-rb.js .irb-flow.irb-play .irb-n3 .irb-idle{animation:irb-fOff 6s linear infinite 4s;}
+#iac-rb.js .irb-flow.irb-play .irb-n1 .irb-f-ico svg{animation:irb-fIco 6s var(--ease) infinite;}
+#iac-rb.js .irb-flow.irb-play .irb-n2 .irb-f-ico svg{animation:irb-fIco 6s var(--ease) infinite 2s;}
+#iac-rb.js .irb-flow.irb-play .irb-n3 .irb-f-ico svg{animation:irb-fIco 6s var(--ease) infinite 4s;}
+#iac-rb.js .irb-flow.irb-play .irb-c1 .irb-trk i{animation:irb-fFill 6s var(--ease) infinite 1.6s;}
+#iac-rb.js .irb-flow.irb-play .irb-c2 .irb-trk i{animation:irb-fFill 6s var(--ease) infinite 3.6s;}
+#iac-rb.js .irb-flow.irb-play .irb-c1 .irb-dot{animation:irb-fDot 6s var(--ease) infinite 1.6s;}
+#iac-rb.js .irb-flow.irb-play .irb-c2 .irb-dot{animation:irb-fDot 6s var(--ease) infinite 3.6s;}
+#iac-rb.js .irb-flow .irb-trk i{transform:scaleX(0);}
+@keyframes irb-fOn{ 0%{ opacity:0; } 4%{ opacity:1; } 31%{ opacity:1; } 35%{ opacity:0; } 100%{ opacity:0; } }
+@keyframes irb-fOff{ 0%{ opacity:1; } 4%{ opacity:0; } 31%{ opacity:0; } 35%{ opacity:1; } 100%{ opacity:1; } }
+@keyframes irb-fIco{ 0%{ transform:scale(1); } 6%{ transform:scale(1.16); } 14%{ transform:scale(1); } 100%{ transform:scale(1); } }
+@keyframes irb-fFill{ 0%{ transform:scaleX(0); opacity:1; } 8%{ transform:scaleX(1); opacity:1; } 60%{ transform:scaleX(1); opacity:1; } 70%{ opacity:0; } 100%{ transform:scaleX(0); opacity:0; } }
+@keyframes irb-fDot{ 0%{ transform:translateX(0); opacity:0; } 1%{ opacity:1; } 8%{ transform:translateX(41.6px); opacity:1; } 11%{ opacity:0; } 100%{ transform:translateX(41.6px); opacity:0; } }
+#iac-rb .irb-remate{margin-top:44.8px; font-size:19.2px; font-weight:700; letter-spacing:-.6px; line-height:1.2;}
+@container irb (max-width:899px){#iac-rb .irb-flow{grid-template-columns:1fr; grid-template-rows:auto 35.2px auto 35.2px auto;}
+#iac-rb .irb-fconn .irb-trk{left:24px; right:auto; top:3.2px; bottom:3.2px; width:2px; height:auto; margin:0;}
+#iac-rb .irb-fconn .irb-trk i{transform-origin:50% 0;}
+#iac-rb.js .irb-flow .irb-trk i{transform:scaleY(0);}
+#iac-rb .irb-fconn .irb-dot{left:24.8px; top:3.2px; margin:-4px 0 0 -4px;}
+#iac-rb.js .irb-flow.irb-play .irb-c1 .irb-trk i, #iac-rb.js .irb-flow.irb-play .irb-c2 .irb-trk i{animation-name:irb-fFillY;}
+#iac-rb.js .irb-flow.irb-play .irb-c1 .irb-dot, #iac-rb.js .irb-flow.irb-play .irb-c2 .irb-dot{animation-name:irb-fDotY;}
+#iac-rb .irb-flow-out{justify-content:flex-start;}}
+@keyframes irb-fFillY{ 0%{ transform:scaleY(0); opacity:1; } 8%{ transform:scaleY(1); opacity:1; } 60%{ transform:scaleY(1); opacity:1; } 70%{ opacity:0; } 100%{ transform:scaleY(0); opacity:0; } }
+@keyframes irb-fDotY{ 0%{ transform:translateY(0); opacity:0; } 1%{ opacity:1; } 8%{ transform:translateY(28.8px); opacity:1; } 11%{ opacity:0; } 100%{ transform:translateY(28.8px); opacity:0; } }
+#iac-rb .irb-caps{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:38.4px;}
+#iac-rb .irb-cap{display:flex; flex-direction:column; background:var(--card-l); border:1px solid var(--line-l); border-radius:16px; padding:14.4px 14.4px 17.6px; transition:transform .2s var(--ease), border-color .2s var(--ease);}
+#iac-rb .irb-cap:hover{transform:translateY(-2.4px); border-color:#D9D5CB;}
+#iac-rb .irb-cap h4{margin-top:16px; color:var(--text-on-light);}
+#iac-rb .irb-cap p.irb-cd{margin-top:6.4px; color:var(--text-body-light);}
+#iac-rb .irb-cap .irb-prod{margin-top:auto; padding-top:12.8px; font-family:var(--mono); font-size:11.5px; color:#5B6472; display:flex; align-items:center; gap:6.4px;}
+#iac-rb .irb-cap .irb-prod::before{content:""; width:11.2px; height:2px; border-radius:2px; background:var(--iac-amber);}
+#iac-rb .irb-caps-note{margin-top:12.8px;}
+#iac-rb .irb-v{position:relative; min-height:156.8px; border-radius:11.2px; background:#fff; border:1px solid var(--line-l); overflow:hidden; padding:11.2px; font-family:var(--mono); font-size:10.5px; color:#5B6472;}
+#iac-rb .irb-v-hd{display:flex; justify-content:space-between; align-items:center; gap:6.4px; margin-bottom:8px; font-size:10px;}
+#iac-rb .irb-v-hd b{color:#141414; font-weight:700;}
+#iac-rb .irb-v-ok{color:var(--iac-amber-ink); font-weight:700;}
+#iac-rb .irb-v-al{color:#B91C1C; font-weight:700;}
+#iac-rb .irb-chk{display:inline-grid; place-items:center; width:11.2px; height:11.2px; border-radius:50%; background:#141414; flex:none;}
+#iac-rb .irb-chk svg{width:7.2px; height:7.2px;}
+#iac-rb .irb-chk path{stroke:var(--iac-amber); stroke-width:2.4; fill:none; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb.js .irb-v *{animation-play-state:paused!important;}
+#iac-rb.js .irb-cap.irb-play .irb-v *{animation-play-state:running!important;}
+#iac-rb .irb-v-rpa .irb-pp{display:grid; grid-template-columns:minmax(0,1fr) 27.2px minmax(0,1fr); align-items:stretch; min-height:116.8px;}
+@container irb (max-width:479px){#iac-rb .irb-v-rpa .irb-mail.irb-dim{display:none;}}
+#iac-rb .irb-pane{border:1px solid var(--line-l); border-radius:8px; background:var(--card-l); padding:6.4px; display:flex; flex-direction:column; gap:4.8px;}
+#iac-rb .irb-pane-h{font-size:9.5px; color:#5B6472; display:flex; align-items:center; gap:4px;}
+#iac-rb .irb-pane-h::before{content:""; width:4.8px; height:4.8px; border-radius:50%; background:var(--iac-gray-2);}
+#iac-rb .irb-mail{position:relative; border:1px solid var(--line-l); border-radius:5.6px; background:#fff; padding:4.8px 5.6px; line-height:1.45;}
+#iac-rb .irb-mail b{display:block; color:#141414; font-weight:700;}
+#iac-rb .irb-mail .irb-hi{position:absolute; inset:-1px; border-radius:inherit; border:1.5px solid var(--iac-amber); opacity:0;}
+#iac-rb .irb-mail.irb-dim{opacity:.55;}
+#iac-rb .irb-pipe{position:relative; display:grid; place-items:center;}
+#iac-rb .irb-pipe::before{content:""; position:absolute; left:3.2px; right:3.2px; top:50%; border-top:1.5px dashed #CFCABE;}
+#iac-rb .irb-pipe i{position:relative; width:11.2px; height:11.2px; border-radius:3.2px; background:var(--iac-amber); opacity:0;}
+#iac-rb .irb-erp{border:1px solid var(--line-l); border-radius:5.6px; background:#fff; padding:4px 5.6px; display:flex; justify-content:space-between; align-items:center; gap:4.8px;}
+#iac-rb .irb-erp.irb-new{border-color:rgba(248,177,38,.7); background:#FFF8E8; color:#141414;}
+#iac-rb .irb-v-rpa .irb-mail .irb-hi{animation:irb-rHi 6s linear infinite;}
+#iac-rb .irb-v-rpa .irb-pipe i{animation:irb-rFly 6s var(--ease) infinite;}
+#iac-rb .irb-v-rpa .irb-erp.irb-new{animation:irb-rNew 6s var(--ease) infinite;}
+#iac-rb .irb-v-rpa .irb-v-st .irb-a{animation:irb-fOff 6s linear infinite; animation-name:irb-rA;}
+#iac-rb .irb-v-rpa .irb-v-st .irb-b{animation:irb-rB 6s linear infinite;}
+@keyframes irb-rHi{ 0%{ opacity:0; } 6%,30%{ opacity:1; } 36%,100%{ opacity:0; } }
+@keyframes irb-rFly{ 0%,28%{ opacity:0; transform:translateX(-12.8px) scale(.6); } 34%{ opacity:1; } 46%{ opacity:1; transform:translateX(12.8px) scale(1); } 52%,100%{ opacity:0; transform:translateX(12.8px); } }
+@keyframes irb-rNew{ 0%,46%{ opacity:0; transform:translateX(-6.4px); } 54%,92%{ opacity:1; transform:none; } 100%{ opacity:0; } }
+@keyframes irb-rA{ 0%,44%{ opacity:1; } 46%,98%{ opacity:0; } 100%{ opacity:1; } }
+@keyframes irb-rB{ 0%,47%{ opacity:0; } 50%,96%{ opacity:1; } 98%,100%{ opacity:0; } }
+#iac-rb .irb-v-st{position:relative; height:12.8px; margin-top:8px;}
+#iac-rb .irb-v-st span{position:absolute; left:0; top:0; white-space:nowrap;}
+#iac-rb .irb-v-st .irb-b{opacity:0;}
+#iac-rb .irb-v-ai .irb-pp{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:8px; min-height:116.8px;}
+#iac-rb .irb-doc{position:relative; border:1px solid var(--line-l); border-radius:6.4px; background:var(--card-l); padding:6.4px; overflow:hidden;}
+#iac-rb .irb-doc .irb-dh{color:#141414; font-weight:700; font-size:9.5px;}
+#iac-rb .irb-doc .irb-ln{display:block; height:4px; border-radius:2.4px; background:var(--iac-gray-2); margin-top:5.6px;}
+#iac-rb .irb-doc .irb-ln.irb-k{background:#141414;}
+#iac-rb .irb-doc .irb-scan{position:absolute; left:0; right:0; top:0; height:2px; background:var(--iac-amber); box-shadow:0 0 0 4px rgba(248,177,38,.15); opacity:0;}
+#iac-rb .irb-flds{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4.8px;}
+#iac-rb .irb-flds li{border:1px solid var(--line-l); border-radius:5.6px; background:#fff; padding:4px 5.6px; line-height:1.35;}
+#iac-rb .irb-flds li span{display:block; font-size:9px; color:#6B7280;}
+#iac-rb .irb-flds li b{color:#141414; font-weight:700;}
+#iac-rb .irb-v-ai .irb-scan{animation:irb-aScan 6s ease-in-out infinite;}
+#iac-rb .irb-v-ai .irb-flds li{animation:irb-aFld 6s var(--ease) infinite;}
+#iac-rb .irb-v-ai .irb-flds li:nth-child(2){animation-delay:.45s;}
+#iac-rb .irb-v-ai .irb-flds li:nth-child(3){animation-delay:.9s;}
+#iac-rb .irb-v-ai .irb-v-st .irb-a{animation:irb-aA 6s linear infinite;}
+#iac-rb .irb-v-ai .irb-v-st .irb-b{animation:irb-aB 6s linear infinite;}
+@keyframes irb-aScan{ 0%{ opacity:0; transform:translateY(0); } 4%{ opacity:1; } 40%{ opacity:1; transform:translateY(112px); } 44%,100%{ opacity:0; transform:translateY(112px); } }
+@keyframes irb-aFld{ 0%,18%{ opacity:0; transform:translateX(6.4px); } 26%,92%{ opacity:1; transform:none; } 100%{ opacity:0; } }
+@keyframes irb-aA{ 0%,42%{ opacity:1; } 44%,98%{ opacity:0; } 100%{ opacity:1; } }
+@keyframes irb-aB{ 0%,45%{ opacity:0; } 48%,96%{ opacity:1; } 98%,100%{ opacity:0; } }
+#iac-rb .irb-frm{display:flex; flex-direction:column; gap:6.4px; height:116.8px;}
+#iac-rb .irb-fr{display:grid; grid-template-columns:35.2px minmax(0,1fr) 12.8px; gap:6.4px; align-items:center;}
+#iac-rb .irb-fr label{font-size:9.5px; color:#5B6472;}
+#iac-rb .irb-inp{position:relative; height:22.4px; border:1px solid var(--line-l); border-radius:5.6px; background:#fff; padding:0 6.4px; display:flex; align-items:center; color:#141414; font-weight:700; overflow:hidden;}
+#iac-rb .irb-inp .irb-bad, #iac-rb .irb-inp .irb-good{position:absolute; left:6.4px; top:5.6px; white-space:nowrap;}
+#iac-rb .irb-inp .irb-ring{position:absolute; inset:-1px; border-radius:inherit; border:1.5px solid #DC2626; opacity:0;}
+#iac-rb .irb-fr .irb-chk{opacity:1;}
+#iac-rb .irb-fmsg{height:11.2px; margin-left:41.6px; font-size:9.5px; color:#B91C1C; opacity:0;}
+#iac-rb .irb-v-xp .irb-inp .irb-bad{opacity:0;}
+#iac-rb .irb-v-xp .irb-r1 .irb-ring{animation:irb-xRing 6s linear infinite;}
+#iac-rb .irb-v-xp .irb-r1 .irb-bad{animation:irb-xBad 6s linear infinite;}
+#iac-rb .irb-v-xp .irb-r1 .irb-good{animation:irb-xGood 6s linear infinite;}
+#iac-rb .irb-v-xp .irb-fmsg{animation:irb-xRing 6s linear infinite;}
+#iac-rb .irb-v-xp .irb-r1 .irb-chk{animation:irb-xChk 6s var(--ease) infinite;}
+#iac-rb .irb-v-xp .irb-r2 .irb-chk{animation:irb-xChk2 6s var(--ease) infinite;}
+#iac-rb .irb-v-xp .irb-r3 .irb-chk{animation:irb-xChk3 6s var(--ease) infinite;}
+@keyframes irb-xRing{ 0%,8%{ opacity:0; } 12%,40%{ opacity:1; } 46%,100%{ opacity:0; } }
+@keyframes irb-xBad{ 0%,6%{ opacity:0; } 10%,42%{ opacity:1; } 46%,100%{ opacity:0; } }
+@keyframes irb-xGood{ 0%,42%{ opacity:0; } 48%,94%{ opacity:1; } 100%{ opacity:0; } }
+@keyframes irb-xChk{ 0%,48%{ opacity:0; transform:scale(.3); } 54%,94%{ opacity:1; transform:scale(1); } 100%{ opacity:0; } }
+@keyframes irb-xChk2{ 0%,58%{ opacity:0; transform:scale(.3); } 64%,94%{ opacity:1; transform:scale(1); } 100%{ opacity:0; } }
+@keyframes irb-xChk3{ 0%,68%{ opacity:0; transform:scale(.3); } 74%,94%{ opacity:1; transform:scale(1); } 100%{ opacity:0; } }
+#iac-rb .irb-steps{position:relative; list-style:none; margin:0; padding:0 0 0 19.2px; display:flex; flex-direction:column; gap:7.2px; height:116.8px;}
+#iac-rb .irb-steps::before{content:""; position:absolute; left:5.6px; top:6.4px; bottom:6.4px; width:2px; background:var(--line-l);}
+#iac-rb .irb-steps .irb-bar{position:absolute; left:5.6px; top:6.4px; bottom:6.4px; width:2px; background:var(--iac-amber); transform-origin:50% 0;}
+#iac-rb .irb-steps li{position:relative; display:flex; justify-content:space-between; align-items:center; gap:6.4px; height:22.4px; padding:0 6.4px; border:1px solid var(--line-l); border-radius:5.6px; background:#fff; color:#141414;}
+#iac-rb .irb-steps li::before{content:""; position:absolute; left:-16.8px; top:50%; width:8px; height:8px; margin-top:-4px; border-radius:50%; background:#fff; border:2px solid #CFCABE;}
+#iac-rb .irb-steps li .irb-on{position:absolute; left:-16.8px; top:50%; width:8px; height:8px; margin-top:-4px; border-radius:50%; background:var(--iac-amber); border:2px solid var(--iac-amber);}
+#iac-rb .irb-steps li em{font-style:normal; font-size:9px; padding:1px 4.8px; border-radius:799.2px; background:#141414; color:#fff;}
+#iac-rb .irb-v-sat .irb-bar{animation:irb-sBar 6s var(--ease) infinite;}
+#iac-rb .irb-v-sat li .irb-on{animation:irb-sOn 6s var(--ease) infinite;}
+#iac-rb .irb-v-sat li:nth-child(3) .irb-on{animation-delay:.9s;}
+#iac-rb .irb-v-sat li:nth-child(4) .irb-on{animation-delay:1.8s;}
+#iac-rb .irb-v-sat li:nth-child(5) .irb-on{animation-delay:2.7s;}
+@keyframes irb-sBar{ 0%{ transform:scaleY(0); } 60%,92%{ transform:scaleY(1); } 100%{ transform:scaleY(0); } }
+@keyframes irb-sOn{ 0%,4%{ opacity:0; transform:scale(.4); } 10%,92%{ opacity:1; transform:scale(1); } 100%{ opacity:0; } }
+#iac-rb .irb-orc{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4.8px; height:116.8px;}
+#iac-rb .irb-orc li{display:grid; grid-template-columns:minmax(0,1fr) 102.4px; align-items:center; gap:6.4px; height:24px; padding:0 6.4px; border:1px solid var(--line-l); border-radius:5.6px; background:#fff; color:#141414;}
+#iac-rb .irb-stt{position:relative; height:11.2px;}
+#iac-rb .irb-stt span{position:absolute; right:0; top:0; display:inline-flex; align-items:center; gap:4px; white-space:nowrap; font-weight:700;}
+#iac-rb .irb-stt span::before{content:""; width:5.6px; height:5.6px; border-radius:50%; background:currentColor;}
+#iac-rb .irb-stt .irb-ok{color:var(--iac-amber-ink);}
+#iac-rb .irb-stt .irb-run{color:#4B5563; opacity:0;}
+#iac-rb .irb-stt .irb-al{color:#B91C1C; opacity:0;}
+#iac-rb .irb-v-orc li:nth-child(2) .irb-run{animation:irb-oRun 6s linear infinite;}
+#iac-rb .irb-v-orc li:nth-child(2) .irb-ok{animation:irb-oOk 6s linear infinite;}
+#iac-rb .irb-v-orc li:nth-child(3) .irb-al{animation:irb-oAl 6s linear infinite;}
+#iac-rb .irb-v-orc li:nth-child(3) .irb-ok{animation:irb-oOk2 6s linear infinite;}
+#iac-rb .irb-v-orc li:nth-child(4) .irb-run{animation:irb-oRun 6s linear infinite 2.4s;}
+#iac-rb .irb-v-orc li:nth-child(4) .irb-ok{animation:irb-oOk 6s linear infinite 2.4s;}
+@keyframes irb-oRun{ 0%,5%{ opacity:0; } 7%,46%{ opacity:1; } 48%,100%{ opacity:0; } }
+@keyframes irb-oOk{ 0%,3%{ opacity:1; } 4%,48%{ opacity:0; } 50%,100%{ opacity:1; } }
+@keyframes irb-oAl{ 0%,21%{ opacity:0; } 23%,62%{ opacity:1; } 64%,100%{ opacity:0; } }
+@keyframes irb-oOk2{ 0%,19%{ opacity:1; } 20%,64%{ opacity:0; } 66%,100%{ opacity:1; } }
+#iac-rb .irb-nx{display:grid; grid-template-columns:1fr 1fr; gap:6.4px; height:116.8px; grid-template-rows:auto 1fr;}
+#iac-rb .irb-kp{border:1px solid var(--line-l); border-radius:6.4px; background:#fff; padding:4.8px 6.4px; line-height:1.3;}
+#iac-rb .irb-kp span{display:block; font-size:9px; color:#6B7280;}
+#iac-rb .irb-kp b{font-family:var(--sans); font-size:13.6px; color:#141414; letter-spacing:-.3px;}
+#iac-rb .irb-chart{grid-column:1 / -1; display:flex; align-items:flex-end; gap:4.8px; padding:6.4px; border:1px solid var(--line-l); border-radius:6.4px; background:#fff;}
+#iac-rb .irb-chart i{flex:1; border-radius:2.4px 2.4px 0 0; background:var(--iac-gray-2); transform-origin:50% 100%;}
+#iac-rb .irb-chart i.irb-amb{background:var(--iac-amber);}
+#iac-rb .irb-v-nx .irb-chart i{animation:irb-nGrow 6s var(--ease) infinite;}
+#iac-rb .irb-v-nx .irb-chart i:nth-child(2){animation-delay:.12s;}
+#iac-rb .irb-v-nx .irb-chart i:nth-child(3){animation-delay:.24s;}
+#iac-rb .irb-v-nx .irb-chart i:nth-child(4){animation-delay:.36s;}
+#iac-rb .irb-v-nx .irb-chart i:nth-child(5){animation-delay:.48s;}
+#iac-rb .irb-v-nx .irb-chart i:nth-child(6){animation-delay:.6s;}
+#iac-rb .irb-v-nx .irb-chart i:nth-child(7){animation-delay:.72s;}
+@keyframes irb-nGrow{ 0%{ transform:scaleY(.1); } 18%,90%{ transform:scaleY(1); } 100%{ transform:scaleY(.1); } }
+@container irb (max-width:1023px){#iac-rb .irb-caps{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@container irb (max-width:639px){#iac-rb .irb-caps{grid-template-columns:1fr;}}
+#iac-rb .irb-tabs-wrap{margin-top:35.2px; position:relative; border-bottom:1px solid var(--iac-line-dark);}
+#iac-rb .irb-tabs{position:relative; display:flex; gap:3.2px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch;}
+#iac-rb .irb-tabs::-webkit-scrollbar{display:none;}
+#iac-rb .irb-tab{flex:none; display:inline-flex; align-items:center; gap:7.2px; background:none; border:0; padding:11.2px 14.4px 12.8px; font-size:12px; font-weight:600; color:#A3A3AB; cursor:pointer; white-space:nowrap; transition:color .18s;}
+#iac-rb .irb-tab:first-child{padding-left:0;}
+#iac-rb .irb-tab svg{width:16px; height:16px;}
+#iac-rb .irb-tab svg *{fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-tab:hover, #iac-rb .irb-tab[aria-selected="true"]{color:#fff;}
+#iac-rb .irb-tab[aria-selected="true"] svg{color:var(--iac-amber);}
+#iac-rb .irb-tab-ind{position:absolute; left:0; bottom:0; width:80px; height:2px; background:var(--iac-amber); transform-origin:0 50%; transform:scaleX(0); transition:transform .45s var(--ease);}
+#iac-rb:not(.js) .irb-tabs-wrap{display:none;}
+#iac-rb .irb-ind-panel{padding-top:32px;}
+#iac-rb.js .irb-ind-panel{opacity:0; transform:translateY(6.4px); transition:opacity .45s var(--ease), transform .45s var(--ease);}
+#iac-rb.js .irb-ind-panel.irb-show{opacity:1; transform:none;}
+#iac-rb:not(.js) .irb-ind-panel + .irb-ind-panel{border-top:1px solid var(--iac-line-dark); margin-top:32px;}
+#iac-rb .irb-ind-grid{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:32px; align-items:start;}
+#iac-rb .irb-ind-tag{display:inline-flex; align-items:center; gap:6.4px; font-family:var(--mono); font-size:11.5px; color:var(--iac-amber); margin-bottom:9.6px;}
+#iac-rb .irb-ind-h{font-size:var(--fs-sub); line-height:1.4;}
+#iac-rb .irb-stake{margin-top:12.8px; padding:11.2px 12.8px; border-radius:11.2px; background:var(--iac-surface); border:1px solid var(--iac-line-dark); color:var(--text-muted-dark);}
+#iac-rb .irb-stake b{display:block; font-family:var(--mono); font-size:11px; font-weight:500; color:#A3A3AB; margin-bottom:3.2px;}
+#iac-rb .irb-procs{list-style:none; margin:16px 0 0; padding:0;}
+#iac-rb .irb-procs li{display:grid; grid-template-columns:28.8px 1fr; gap:6.4px; padding:10.4px 0; border-top:1px solid var(--iac-line-dark); color:#E4E4E8;}
+#iac-rb .irb-procs li:last-child{border-bottom:1px solid var(--iac-line-dark);}
+#iac-rb .irb-procs .irb-mono{color:var(--iac-amber); font-size:12px; padding-top:1px;}
+#iac-rb .irb-scene{background:var(--iac-surface); border:1px solid var(--iac-line-dark); border-radius:17.6px; overflow:hidden;}
+#iac-rb .irb-scene-hd{display:flex; justify-content:space-between; align-items:center; gap:9.6px; padding:11.2px 14.4px; border-bottom:1px solid var(--iac-line-dark); font-size:12px; font-weight:600;}
+#iac-rb .irb-scene-hd span:first-child{display:inline-flex; align-items:center; gap:7.2px;}
+#iac-rb .irb-scene-hd span:first-child::before{content:""; width:5.6px; height:5.6px; border-radius:50%; background:var(--iac-amber); animation:irb-pulse 1.1s ease-in-out infinite;}
+#iac-rb .irb-scene svg.irb-art{width:100%; height:auto; aspect-ratio:400/220; background:radial-gradient(circle at 50% 60%, rgba(248,177,38,.07), transparent 60%);}
+#iac-rb .irb-art *{fill:none; stroke:#5E5E68; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-art .irb-w{stroke:#E4E4E8;}
+#iac-rb .irb-art .irb-a{stroke:var(--iac-amber);}
+#iac-rb .irb-art .irb-fa{fill:var(--iac-amber); stroke:none;}
+#iac-rb .irb-art .irb-fd{fill:#1B1B1F;}
+#iac-rb .irb-art .irb-fs{fill:#232328;}
+#iac-rb .irb-art text{stroke:none; fill:#C9C9CF; font-family:var(--mono); font-size:10px;}
+#iac-rb .irb-art text.irb-ta{fill:var(--iac-amber); font-weight:700;}
+#iac-rb .irb-art text.irb-tg{fill:var(--state-ok); font-weight:700;}
+#iac-rb .irb-art .irb-tb{transform-box:fill-box; transform-origin:center;}
+#iac-rb .irb-art .irb-tbb{transform-box:fill-box; transform-origin:50% 100%;}
+#iac-rb .irb-art .irb-tbt{transform-box:fill-box; transform-origin:50% 0;}
+#iac-rb .irb-scene .irb-ops-list{height:auto; padding:0 14.4px; -webkit-mask-image:none; mask-image:none; border-top:1px solid var(--iac-line-dark);}
+#iac-rb .irb-scene .irb-row{height:35.2px; font-size:11.5px;}
+#iac-rb .irb-scene .irb-row .irb-r-d{-webkit-line-clamp:1;}
+#iac-rb .irb-flowart{display:block; width:100%; height:auto; background:linear-gradient(180deg, rgba(255,255,255,.015), transparent);}
+#iac-rb .irb-flowart .irb-nd{fill:#18181C; stroke:#2C2C32; stroke-width:1.2;}
+#iac-rb .irb-flowart .irb-kt{fill:#151518; stroke:#26262B; stroke-width:1;}
+#iac-rb .irb-flowart .irb-ln{stroke:#2C2C32; stroke-width:1.5; fill:none;}
+#iac-rb .irb-flowart .irb-pulse{fill:var(--iac-amber); stroke:none;}
+#iac-rb .irb-flowart .irb-area{fill:rgba(248,177,38,.08); stroke:none;}
+#iac-rb .irb-flowart .irb-spark{fill:none; stroke:var(--iac-amber); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:100; stroke-dashoffset:0;}
+#iac-rb .irb-flowart text{stroke:none; font-family:var(--sans);}
+#iac-rb .irb-flowart .irb-t1{fill:#F2F2F4; font-size:13px; font-weight:700;}
+#iac-rb .irb-flowart .irb-t2{fill:#8A8A93; font-size:10px; font-weight:500;}
+#iac-rb .irb-flowart .irb-t3{fill:#FFFFFF; font-size:19px; font-weight:800; letter-spacing:-.3px;}
+@container irb (max-width:1023px){#iac-rb .irb-ind-grid{grid-template-columns:1fr; gap:22.4px;}}
+#iac-rb .irb-res{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:38.4px;}
+#iac-rb .irb-rc{position:relative; display:flex; flex-direction:column; background:var(--card-l); border:1px solid var(--line-l); border-radius:16px; padding:19.2px; overflow:hidden; transition:transform .25s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease);}
+#iac-rb .irb-rc::before{content:""; position:absolute; left:0; right:0; top:0; height:2.4px; background:var(--iac-amber); transform-origin:0 50%; transform:scaleX(1); transition:transform .9s var(--ease) .15s;}
+#iac-rb.js .irb-rc:not(.irb-in)::before{transform:scaleX(0);}
+#iac-rb .irb-rc:hover{transform:translateY(-3.2px); border-color:#D9D5CB; box-shadow:0 14.4px 32px -19.2px rgba(20,20,20,.25);}
+#iac-rb .irb-logo-slot{min-height:44.8px; display:flex; align-items:center; gap:9.6px; padding-bottom:11.2px; border-bottom:1px solid var(--line-l);}
+#iac-rb .irb-logo-slot .irb-wm{font-size:19.2px; font-weight:800; letter-spacing:-.6px; color:#141414; line-height:1.05;}
+#iac-rb .irb-logo-slot .irb-wm small{display:block; font-size:11px; font-weight:600; letter-spacing:0; color:#5B6472;}
+#iac-rb .irb-logo-slot .irb-gico{width:35.2px; height:35.2px; border-radius:9.6px; display:grid; place-items:center; background:#fff; border:1px solid var(--line-l); color:#141414;}
+#iac-rb .irb-logo-slot .irb-gico svg{width:17.6px; height:17.6px;}
+#iac-rb .irb-logo-slot .irb-gico svg *{fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-logo-slot .irb-conf{font-size:12px; font-weight:700; color:#141414; line-height:1.2;}
+#iac-rb .irb-logo-slot .irb-conf small{display:block; font-family:var(--mono); font-size:10.5px; font-weight:500; color:#5B6472;}
+#iac-rb .irb-rc-k{margin-top:14.4px; font-family:var(--mono); font-size:11.5px; color:#5B6472;}
+#iac-rb .irb-rc h4{margin-top:6.4px; color:var(--text-on-light);}
+#iac-rb .irb-rc-m{display:flex; flex-wrap:wrap; gap:11.2px 22.4px; margin-top:16px;}
+#iac-rb .irb-rc-m > div > b{display:block; font-size:24px; font-weight:800; letter-spacing:-1px; line-height:1; color:#141414; font-variant-numeric:tabular-nums;}
+#iac-rb .irb-rc-m .irb-u{color:#F8B126;}
+#iac-rb .irb-rc-m > div > span{display:block; margin-top:4.8px; font-size:12px; color:var(--text-body-light); max-width:144px; line-height:1.45;}
+#iac-rb .irb-rc-f{margin-top:auto; padding-top:16px;}
+#iac-rb .irb-rc-f .irb-note{display:block; padding-top:11.2px; border-top:1px solid var(--line-l); line-height:1.6;}
+#iac-rb .irb-res-note{margin-top:17.6px; font-size:12px; color:var(--text-body-light);}
+@container irb (max-width:1023px){#iac-rb .irb-res{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@container irb (max-width:639px){#iac-rb .irb-res{grid-template-columns:1fr;}
+#iac-rb .irb-rc{padding:16px;}}
+#iac-rb .irb-levels{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:38.4px;}
+#iac-rb .irb-lvl{background:var(--iac-surface); border:1px solid var(--iac-line-dark); border-radius:16px; padding:20.8px; transition:transform .25s var(--ease), border-color .25s var(--ease);}
+#iac-rb .irb-lvl:hover{transform:translateY(-2.4px); border-color:#3A3A40;}
+#iac-rb .irb-l-ico{width:51.2px; height:51.2px; border-radius:14.4px; display:grid; place-items:center; background:var(--iac-surface-2); border:1px solid var(--iac-line-dark);}
+#iac-rb .irb-l-ico svg{width:28.8px; height:28.8px; overflow:visible;}
+#iac-rb .irb-l-ico svg *{fill:none; stroke:#E4E4E8; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-l-ico svg .irb-a{stroke:var(--iac-amber);}
+#iac-rb .irb-l-ico svg .irb-fa{fill:var(--iac-amber); stroke:none;}
+#iac-rb .irb-l-ico .irb-tb{transform-box:fill-box; transform-origin:center;}
+#iac-rb .irb-lvl .irb-mono{display:block; margin-top:17.6px; font-size:11.5px; color:#A3A3AB;}
+#iac-rb .irb-lvl h4{margin-top:4.8px;}
+#iac-rb .irb-lvl p.irb-one{margin-top:6.4px; color:var(--text-muted-dark); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+@container irb (max-width:399px){#iac-rb .irb-lvl p.irb-one{white-space:normal;}}
+#iac-rb.js .irb-lvl .irb-l-ico *{animation-play-state:paused;}
+#iac-rb.js .irb-lvl.irb-in .irb-l-ico *{animation-play-state:running;}
+#iac-rb .irb-ic-chart{stroke-dasharray:60; animation:irb-icChart 3.2s var(--ease) infinite;}
+@keyframes irb-icChart{ 0%{ stroke-dashoffset:60; } 45%,85%{ stroke-dashoffset:0; } 100%{ stroke-dashoffset:60; } }
+#iac-rb .irb-ic-dot{animation:irb-icDot 3.2s var(--ease) infinite;}
+@keyframes irb-icDot{ 0%,40%{ opacity:0; transform:scale(.3); } 50%,85%{ opacity:1; transform:scale(1); } 100%{ opacity:0; } }
+#iac-rb .irb-ic-hand{transform-box:view-box; transform-origin:14.4px 14.4px; animation:spin 4s linear infinite;}
+#iac-rb .irb-ic-hand2{transform-box:view-box; transform-origin:14.4px 14.4px; animation:spin 24s linear infinite;}
+#iac-rb .irb-ic-ck{stroke-dasharray:20; animation:irb-icCk 3.2s var(--ease) infinite;}
+@keyframes irb-icCk{ 0%,30%{ stroke-dashoffset:20; } 55%,88%{ stroke-dashoffset:0; } 100%{ stroke-dashoffset:20; } }
+#iac-rb .irb-ic-p2{animation:irb-icP 3.2s var(--ease) infinite;}
+@keyframes irb-icP{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-2px); } }
+@container irb (max-width:899px){#iac-rb .irb-levels{grid-template-columns:1fr; gap:11.2px;}}
+#iac-rb .irb-tl{position:relative; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22.4px; list-style:none; margin:44.8px 0 0; padding:40px 0 0;}
+#iac-rb .irb-tl .irb-tl-track{position:absolute; left:9.6px; right:0; top:8.8px; height:2px; background:#26262B;}
+#iac-rb .irb-tl .irb-tl-track span{position:absolute; inset:0; background:var(--iac-amber); transform-origin:0 50%;}
+#iac-rb.js .irb-tl .irb-tl-track span{transform:scaleX(0); transition:transform 1.8s var(--ease);}
+#iac-rb.js .irb-tl.irb-drawn .irb-tl-track span{transform:scaleX(1);}
+#iac-rb .irb-tl > li:not(.irb-tl-track){position:relative;}
+#iac-rb .irb-tl-node{position:absolute; top:-40px; left:0; width:19.2px; height:19.2px; border-radius:50%; background:var(--iac-black); border:1.5px solid #3A3A40; display:grid; place-items:center; transition:background-color .3s var(--ease) var(--d,0s), border-color .3s var(--ease) var(--d,0s);}
+#iac-rb .irb-tl-node svg{width:9.6px; height:9.6px; opacity:0; transition:opacity .3s var(--ease) var(--d,0s);}
+#iac-rb .irb-tl-node path{stroke:#111; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-tl.irb-drawn .irb-tl-node, #iac-rb:not(.js) .irb-tl-node{background:var(--iac-amber); border-color:var(--iac-amber);}
+#iac-rb .irb-tl.irb-drawn .irb-tl-node svg, #iac-rb:not(.js) .irb-tl-node svg{opacity:1;}
+#iac-rb .irb-tl > li:nth-child(3) .irb-tl-node{--d:.45s;}
+#iac-rb .irb-tl > li:nth-child(4) .irb-tl-node{--d:.9s;}
+#iac-rb .irb-tl > li:nth-child(5) .irb-tl-node{--d:1.35s;}
+#iac-rb .irb-tl .irb-num{font-family:var(--mono); font-size:17.6px; font-weight:700; color:var(--iac-amber); line-height:1;}
+#iac-rb .irb-tl h4{margin-top:8px;}
+#iac-rb .irb-tl p{margin-top:6.4px; color:var(--text-muted-dark);}
+@container irb (max-width:899px){#iac-rb .irb-tl{grid-template-columns:1fr; gap:25.6px; padding:0 0 0 38.4px; margin-top:35.2px;}
+#iac-rb .irb-tl .irb-tl-track{left:8.8px; right:auto; top:9.6px; bottom:9.6px; width:2px; height:auto;}
+#iac-rb .irb-tl .irb-tl-track span{transform-origin:50% 0;}
+#iac-rb.js .irb-tl .irb-tl-track span{transform:scaleY(0);}
+#iac-rb.js .irb-tl.irb-drawn .irb-tl-track span{transform:scaleY(1);}
+#iac-rb .irb-tl-node{top:0; left:-38.4px;}}
+#iac-rb .irb-calc{display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:16px; margin-top:32px; align-items:start;}
+#iac-rb .irb-calc-in{background:var(--card-l); border:1px solid var(--line-l); border-radius:16px; padding:19.2px; display:grid; grid-template-columns:1fr 1fr; gap:14.4px 16px; align-content:start;}
+#iac-rb .irb-calc-in .irb-full{grid-column:1 / -1;}
+#iac-rb .irb-field label, #iac-rb .irb-field .irb-lbl{display:block; font-size:12px; font-weight:600; color:var(--text-on-light); margin-bottom:6.4px;}
+#iac-rb .irb-num-row{display:grid; grid-template-columns:minmax(0,1fr) 60.8px; gap:9.6px; align-items:center;}
+#iac-rb .irb-calc input[type=number]{width:100%; height:33.6px; padding:0 9.6px; border:1px solid #D9D5CB; border-radius:8px; background:#fff; font-family:var(--mono); font-weight:700; font-size:12px; color:#141414;}
+#iac-rb .irb-calc input[type=number]:focus{outline:2px solid var(--iac-amber-deep); outline-offset:1px;}
+#iac-rb .irb-calc input[type=range]{-webkit-appearance:none; appearance:none; width:100%; height:17.6px; background:transparent; cursor:pointer;}
+#iac-rb .irb-calc input[type=range]::-webkit-slider-runnable-track{height:3.2px; border-radius:2px; background:linear-gradient(to right, #141414 var(--p,50%), #E2DED4 var(--p,50%));}
+#iac-rb .irb-calc input[type=range]::-moz-range-track{height:3.2px; border-radius:2px; background:#E2DED4;}
+#iac-rb .irb-calc input[type=range]::-moz-range-progress{height:3.2px; border-radius:2px; background:#141414;}
+#iac-rb .irb-calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none; width:16px; height:16px; margin-top:-6.4px; border-radius:50%; background:var(--iac-amber); border:2.4px solid #141414;}
+#iac-rb .irb-calc input[type=range]::-moz-range-thumb{width:11.2px; height:11.2px; border-radius:50%; background:var(--iac-amber); border:2.4px solid #141414;}
+#iac-rb .irb-seg{display:inline-flex; padding:3.2px; border:1px solid #D9D5CB; border-radius:799.2px; background:#fff;}
+#iac-rb .irb-seg input{position:absolute; opacity:0; pointer-events:none;}
+#iac-rb .irb-seg label{margin:0!important; padding:4.8px 11.2px; border-radius:799.2px; font-family:var(--mono); font-size:12px; font-weight:700; color:#5B6472; cursor:pointer; transition:background-color .18s, color .18s;}
+#iac-rb .irb-seg input:checked + label{background:#141414; color:#fff;}
+#iac-rb .irb-seg input:focus-visible + label{outline:2px solid var(--iac-amber-deep); outline-offset:2px;}
+#iac-rb .irb-help{margin-top:4.8px; font-size:12px; color:#5B6472;}
+#iac-rb .irb-calc-out{background:var(--iac-night); color:#fff; border-radius:16px; padding:19.2px; display:flex; flex-direction:column;}
+#iac-rb .irb-out-row{padding:11.2px 0; border-bottom:1px solid var(--iac-line-dark);}
+#iac-rb .irb-out-row:first-child{padding-top:0;}
+#iac-rb .irb-out-k{font-size:12px; color:var(--text-muted-dark);}
+#iac-rb .irb-out-v{margin-top:4.8px; font-size:clamp(19.2px,2.7cqi,30.4px); font-weight:800; letter-spacing:-1px; line-height:1.05; color:#fff; overflow-wrap:anywhere; font-variant-numeric:tabular-nums;}
+#iac-rb .irb-out-v.irb-amb{color:var(--iac-amber);}
+#iac-rb .irb-out-v small{font-size:.42em; letter-spacing:0; color:#C9C9CF; font-weight:600; margin-left:4.8px;}
+#iac-rb .irb-formula{margin-top:11.2px; font-family:var(--mono); font-size:11.5px; color:#A3A3AB;}
+#iac-rb .irb-calc-note{margin-top:auto; padding-top:12.8px; font-size:12px; color:#E4E4E8; display:flex; gap:8px;}
+#iac-rb .irb-calc-note::before{content:""; flex:none; width:4.8px; height:4.8px; margin-top:5.6px; border-radius:50%; background:var(--iac-amber);}
+@container irb (max-width:899px){#iac-rb .irb-calc{grid-template-columns:1fr;}}
+@container irb (max-width:479px){#iac-rb .irb-calc-in{grid-template-columns:1fr;}}
+#iac-rb .irb-calc-cta{display:flex; flex-wrap:wrap; gap:8px; margin-top:14.4px;}
+#iac-rb .irb-calc-cta .irb-btn{flex:1 1 auto;}
+#iac-rb .irb-btn-wa{background:var(--iac-amber); color:#111;}
+#iac-rb .irb-btn-wa:hover{background:var(--iac-amber-hover);}
+#iac-rb .irb-btn .irb-wa-i{width:14.4px; height:14.4px; flex:none;}
+#iac-rb .irb-brands{margin-top:28.8px; padding:17.6px 19.2px; border:1px solid var(--line-l); border-radius:16px; background:var(--card-l);}
+#iac-rb .irb-brands-k{display:flex; flex-wrap:wrap; align-items:baseline; gap:4.8px 9.6px; font-size:var(--fs-sub); font-weight:700; color:var(--text-on-light);}
+#iac-rb .irb-brands-g{list-style:none; margin:14.4px 0 0; padding:0; display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:8px;}
+#iac-rb .irb-brands-g li{display:grid; place-items:center; min-height:51.2px; padding:6.4px; border-radius:11.2px; background:#fff; border:1px solid var(--line-l); font-size:12.8px; font-weight:800; letter-spacing:-.3px; color:#3B3B42; text-align:center; line-height:1.15; transition:transform .2s var(--ease), border-color .2s, color .2s;}
+#iac-rb .irb-brands-g li:hover{transform:translateY(-2px); border-color:#D9D5CB; color:#141414;}
+@container irb (max-width:1023px){#iac-rb .irb-brands-g{grid-template-columns:repeat(4,minmax(0,1fr));}}
+@container irb (max-width:479px){#iac-rb .irb-brands-g{grid-template-columns:repeat(2,minmax(0,1fr));}
+#iac-rb .irb-brands{padding:14.4px;}}
+#iac-rb .irb-faq{max-width:688px; margin:0 auto;}
+#iac-rb .irb-faq-hd{text-align:center; margin-bottom:28.8px;}
+#iac-rb .irb-faq-hd .irb-kicker{justify-content:center;}
+#iac-rb .irb-faq-hd .irb-title{margin:0 auto;}
+#iac-rb .irb-faq-list{border-top:1px solid var(--iac-line-dark); text-align:left;}
+#iac-rb .irb-faq details{border-bottom:1px solid var(--iac-line-dark);}
+#iac-rb .irb-faq summary{list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:flex-start; gap:19.2px; padding:16px 0; font-size:var(--fs-sub); font-weight:600; letter-spacing:-.2px; color:#fff;}
+#iac-rb .irb-faq summary::-webkit-details-marker{display:none;}
+#iac-rb .irb-faq summary .irb-pm{position:relative; flex:none; width:22.4px; height:22.4px; border-radius:50%; border:1px solid #3A3A40; transition:border-color .2s;}
+#iac-rb .irb-faq summary .irb-pm::before, #iac-rb .irb-faq summary .irb-pm::after{content:""; position:absolute; left:50%; top:50%; width:8.8px; height:1.5px; margin:-.75px 0 0 -4.4px; background:#fff; transition:transform .25s var(--ease);}
+#iac-rb .irb-faq summary .irb-pm::after{transform:rotate(90deg);}
+#iac-rb .irb-faq details[open] summary .irb-pm{border-color:var(--iac-amber);}
+#iac-rb .irb-faq details[open] summary .irb-pm::after{transform:rotate(0deg);}
+#iac-rb .irb-faq .irb-ans{padding:0 41.6px 17.6px 0; color:var(--text-muted-dark);}
+@container irb (max-width:899px){#iac-rb .irb-faq .irb-ans{padding-right:0;}}
+#iac-rb.js .irb-rv{opacity:0; transform:translateY(12.8px); transition:opacity .6s var(--ease), transform .6s var(--ease); transition-delay:calc(var(--i,0) * 75ms);}
+#iac-rb.js .irb-rv.irb-in{opacity:1; transform:none;}
+#iac-rb.js .irb-rc.irb-rv.irb-in:hover{transform:translateY(-3.2px);}
+#iac-rb.show-tbc [data-tbc]{outline:1.5px dashed #E25A5A!important; outline-offset:2.4px; position:relative;}
+#iac-rb.show-tbc [data-tbc]::after{content:attr(data-tbc); position:absolute; left:0; top:calc(100% + 4.8px); z-index:20; white-space:nowrap; font:700 8px/1.4 var(--mono); background:#E25A5A; color:#fff; padding:2px 4.8px; border-radius:3.2px;}
+#iac-rb.show-tbc .irb-seals{display:flex;}
+#iac-rb .irb-seals{margin-top:12.8px; min-height:35.2px; align-items:center; justify-content:center; border:1px dashed #4A4A52; border-radius:9.6px; font-family:var(--mono); font-size:11px; color:#8A8A93;}
+@container irb (min-width:1024px){#iac-rb .irb-hero-grid{grid-template-columns:minmax(0,1fr) 340px; gap:44px;}
+#iac-rb .irb-hero h1{font-size:clamp(20px, calc((100cqi - 448px) / 23), 29px); line-height:1.16; letter-spacing:-.6px; max-width:none; text-wrap:wrap;}}
+#iac-rb .irb-hero-sub{max-width:680px; margin:16px 0 26px; font-size:14px;}
+@container irb (min-width:720px) and (max-width:1023px){#iac-rb .irb-hero h1{font-size:clamp(20px, calc((100cqi - 64px) / 23), 29px); line-height:1.16; max-width:none; text-wrap:wrap;}}
+@container irb (min-width:1024px){#iac-rb .irb-title.irb-one{white-space:nowrap; max-width:none;}}
+#iac-rb .irb-conseq2 li{grid-template-columns:1fr; gap:16px; padding:22px;}
+#iac-rb .irb-conseq2 .irb-ico-box{width:60px; height:60px; border-radius:16px; background:var(--iac-amber); border:0; color:#111; box-shadow:0 12px 26px -14px rgba(248,177,38,.9);}
+#iac-rb .irb-conseq2 .irb-ico-box svg{width:30px; height:30px; animation:irb-icoFloat 3.6s ease-in-out infinite;}
+#iac-rb .irb-conseq2 li:nth-child(2) .irb-ico-box svg{animation-delay:.5s;}
+#iac-rb .irb-conseq2 li:nth-child(3) .irb-ico-box svg{animation-delay:1s;}
+#iac-rb .irb-conseq2 .irb-ico-box svg *{stroke-width:1.7;}
+#iac-rb .irb-conseq2 p{font-size:18px; line-height:1.35;}
+@container irb (min-width:1024px){#iac-rb .irb-conseq2 p{white-space:nowrap;}}
+@keyframes irb-icoFloat{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-3px); } }
+#iac-rb .irb-f-ico{position:relative; width:64px; height:64px; border-radius:18px; background:var(--iac-amber); border:0; color:#111;}
+#iac-rb .irb-f-ico svg{width:34px; height:34px;}
+#iac-rb .irb-f-ico svg *{stroke-width:1.7;}
+#iac-rb .irb-f-ico::after{content:""; position:absolute; inset:-6px; border-radius:22px; border:1.5px solid rgba(248,177,38,.55); animation:irb-ring 2.4s ease-out infinite;}
+#iac-rb .irb-n2 .irb-f-ico::after{animation-delay:.8s;}
+#iac-rb .irb-n3 .irb-f-ico::after{animation-delay:1.6s;}
+@keyframes irb-ring{ 0%{ transform:scale(.92); opacity:.9; } 100%{ transform:scale(1.22); opacity:0; } }
+#iac-rb .irb-brands-g li{min-height:84px; padding:14px 18px;}
+#iac-rb .irb-brands-g img{display:block; width:auto; height:auto; max-width:100%; max-height:34px; object-fit:contain; opacity:1; transition:filter .25s var(--ease), opacity .25s var(--ease), transform .25s var(--ease);}
+#iac-rb .irb-brands-g li:nth-child(5) img{max-height:64px;}
+#iac-rb .irb-brands-g li:nth-child(6) img{max-height:52px; border-radius:6px;}
+#iac-rb .irb-brands-g li:hover img{transform:scale(1.05);}
+#iac-rb .irb-brands-g .irb-wm-only{font-size:17px; font-weight:800; letter-spacing:-.3px; color:#3B3B42;}
+@container irb (min-width:1024px){#iac-rb .irb-brands-g{grid-template-columns:repeat(7,minmax(0,1fr));}}
+#iac-rb .irb-levels{gap:16px; margin-top:32px;}
+#iac-rb .irb-lvl{display:grid; grid-template-columns:64px minmax(0,1fr); grid-template-areas:'ico hd' 'tx tx'; gap:14px 16px; align-items:center; padding:20px 22px;}
+#iac-rb .irb-lvl .irb-l-ico{grid-area:ico;}
+#iac-rb .irb-lvl .irb-lv-hd{grid-area:hd;}
+#iac-rb .irb-lvl p.irb-one{grid-area:tx;}
+#iac-rb .irb-lvl .irb-mono{margin-top:0;}
+#iac-rb .irb-lvl h4{margin-top:2px;}
+#iac-rb .irb-lvl p.irb-one{margin-top:4px;}
+#iac-rb .irb-l-ico{width:64px; height:64px; border-radius:18px; background:var(--iac-amber); border:0;}
+#iac-rb .irb-l-ico svg{width:38px; height:38px;}
+#iac-rb .irb-l-ico svg *{stroke:#111; stroke-width:1.8;}
+#iac-rb .irb-l-ico svg .irb-fa{fill:#111; stroke:none;}
+#iac-rb .irb-l-ico svg .irb-dk{stroke:var(--iac-amber); stroke-width:2;}
+#iac-rb .irb-l-ico .irb-tb{transform-box:fill-box; transform-origin:center;}
+#iac-rb .irb-l-ico .irb-tbb{transform-box:fill-box; transform-origin:50% 100%;}
+#iac-rb .irb-l-ico .irb-b1{animation:irb-bGrow 2.4s ease-in-out infinite;}
+#iac-rb .irb-l-ico .irb-b2{animation:irb-bGrow 2.4s ease-in-out infinite .25s;}
+#iac-rb .irb-l-ico .irb-b3{animation:irb-bGrow 2.4s ease-in-out infinite .5s;}
+#iac-rb .irb-l-ico .irb-arw{stroke-dasharray:60; animation:irb-draw 2.4s var(--ease) infinite;}
+#iac-rb .irb-l-ico .irb-r1{animation:irb-pulseRing 2.4s ease-in-out infinite;}
+#iac-rb .irb-l-ico .irb-r2{animation:irb-pulseRing 2.4s ease-in-out infinite .4s;}
+#iac-rb .irb-l-ico .irb-dart{stroke-dasharray:30; animation:irb-draw 2.4s var(--ease) infinite .3s;}
+#iac-rb .irb-l-ico .irb-p1, #iac-rb .irb-l-ico .irb-p2{transform-box:fill-box;}
+#iac-rb .irb-l-ico .irb-p2{animation:irb-bob 2.4s ease-in-out infinite;}
+#iac-rb .irb-l-ico .irb-bdg{animation:irb-pop 2.4s var(--ease) infinite;}
+@keyframes irb-bGrow{ 0%,100%{ transform:scaleY(.6); } 50%{ transform:scaleY(1); } }
+@keyframes irb-draw{ 0%{ stroke-dashoffset:60; } 45%,85%{ stroke-dashoffset:0; } 100%{ stroke-dashoffset:60; } }
+@keyframes irb-pulseRing{ 0%,100%{ transform:scale(1); opacity:1; } 50%{ transform:scale(.9); opacity:.55; } }
+@keyframes irb-bob{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-6%); } }
+@keyframes irb-pop{ 0%,30%{ transform:scale(.4); opacity:0; } 45%,85%{ transform:scale(1); opacity:1; } 100%{ transform:scale(.4); opacity:0; } }
+@container irb (min-width:900px){#iac-rb .irb-lvl p.irb-one{white-space:nowrap;}}
+#iac-rb #metodologia .irb-tl .irb-tl-track{background:#E7E4DC;}
+#iac-rb #metodologia .irb-tl-node{background:#fff; border-color:#CFCABE;}
+#iac-rb #metodologia .irb-tl.irb-drawn .irb-tl-node{background:var(--iac-amber); border-color:var(--iac-amber);}
+#iac-rb #metodologia .irb-tl h4{color:#141414;}
+#iac-rb #metodologia .irb-tl p{color:var(--text-body-light);}
+#iac-rb #metodologia .irb-tl .irb-num{color:#F8B126; font-size:18px;}
+#iac-rb .irb-m-ico{display:grid; place-items:center; width:56px; height:56px; border-radius:16px; background:#141414; margin-bottom:14px;}
+#iac-rb .irb-m-ico svg{width:32px; height:32px; overflow:visible;}
+#iac-rb .irb-m-ico svg *{fill:none; stroke:#fff; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round;}
+#iac-rb .irb-m-ico svg .irb-a{stroke:var(--iac-amber);}
+#iac-rb .irb-m-ico svg .irb-fa{fill:var(--iac-amber); stroke:none;}
+#iac-rb .irb-m-ico svg .irb-ghost{stroke:rgba(255,255,255,.22);}
+#iac-rb .irb-m-ico .irb-tb{transform-box:fill-box; transform-origin:center;}
+#iac-rb .irb-m-ico .irb-mg{transform-box:fill-box; animation:irb-scanMove 3s ease-in-out infinite;}
+#iac-rb .irb-m-ico .irb-scanl{animation:irb-blink 1.5s ease-in-out infinite;}
+#iac-rb .irb-m-ico .irb-route{stroke-dasharray:100; animation:irb-route 3.2s var(--ease) infinite;}
+#iac-rb .irb-m-ico .irb-gear{animation:irb-spinG 6s linear infinite;}
+#iac-rb .irb-m-ico .irb-opt{stroke-dasharray:100; animation:irb-route 3.2s var(--ease) infinite;}
+#iac-rb .irb-m-ico .irb-opd{animation:irb-pop 3.2s var(--ease) infinite;}
+@keyframes irb-scanMove{ 0%,100%{ transform:translate(0,0); } 50%{ transform:translate(10%,-6%); } }
+@keyframes irb-blink{ 0%,100%{ opacity:1; } 50%{ opacity:.2; } }
+@keyframes irb-route{ 0%{ stroke-dashoffset:100; } 50%,85%{ stroke-dashoffset:0; } 100%{ stroke-dashoffset:100; } }
+@keyframes irb-spinG{ to{ transform:rotate(360deg); } }
+#iac-rb #calculadora .irb-calc{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch;}
+#iac-rb #calculadora .irb-calc-in{background:var(--iac-surface); border-color:var(--iac-line-dark); align-content:space-between;}
+#iac-rb #calculadora .irb-calc-out{background:var(--iac-surface); border:1px solid var(--iac-line-dark);}
+#iac-rb #calculadora .irb-field label, #iac-rb #calculadora .irb-field .irb-lbl{color:#E4E4E8;}
+#iac-rb #calculadora input[type=number]{background:var(--iac-surface-2); border-color:#34343A; color:#fff;}
+#iac-rb #calculadora input[type=number]:focus{outline-color:var(--iac-amber);}
+#iac-rb #calculadora input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(to right, var(--iac-amber) var(--p,50%), #34343A var(--p,50%));}
+#iac-rb #calculadora input[type=range]::-moz-range-track{background:#34343A;}
+#iac-rb #calculadora input[type=range]::-moz-range-progress{background:var(--iac-amber);}
+#iac-rb #calculadora input[type=range]::-webkit-slider-thumb{background:#fff; border-color:var(--iac-amber);}
+#iac-rb #calculadora input[type=range]::-moz-range-thumb{background:#fff; border-color:var(--iac-amber);}
+#iac-rb #calculadora .irb-seg{background:var(--iac-surface-2); border-color:#34343A;}
+#iac-rb #calculadora .irb-seg label{color:#A3A3AB;}
+#iac-rb #calculadora .irb-seg input:checked + label{background:var(--iac-amber); color:#111;}
+#iac-rb #calculadora .irb-help{color:#A3A3AB;}
+#iac-rb #calculadora :focus-visible{outline-color:var(--iac-amber);}
+@container irb (max-width:899px){#iac-rb #calculadora .irb-calc{grid-template-columns:1fr;}}
+#iac-rb #preguntas .irb-faq-list{border-top-color:var(--line-l);}
+#iac-rb #preguntas .irb-faq details{border-bottom-color:var(--line-l);}
+#iac-rb #preguntas .irb-faq summary{color:#141414;}
+#iac-rb #preguntas .irb-faq summary .irb-pm{border-color:#CFCABE;}
+#iac-rb #preguntas .irb-faq summary .irb-pm::before, #iac-rb #preguntas .irb-faq summary .irb-pm::after{background:#141414;}
+#iac-rb #preguntas .irb-faq details[open] summary .irb-pm{border-color:var(--iac-amber-deep);}
+#iac-rb #preguntas .irb-faq .irb-ans{color:var(--text-body-light);}
+</style>
+<div id="iac-rb" class="iac-rb">
+<script data-no-optimize="1" data-no-defer="1" data-cfasync="false" nowprocket>document.getElementById('iac-rb').classList.add('js');</script>
+<div class="irb-progress" aria-hidden="true"></div>
+
+<div class="irb-iac-main">
+
+<!-- ===================== HERO ===================== -->
+<section class="irb-sec irb-hero irb-s-dark" id="top" aria-labelledby="t-hero">
+  <div class="irb-wrap">
+    <div class="irb-hero-grid">
+      <div>
+        <p class="irb-kicker irb-rv">Rocketbot en Ecuador · Robots de software e IA</p>
+        <!-- Variante A (activa) -->
+        <h1 id="t-hero" class="irb-rv">Tu equipo no fue contratado para copiar y pegar. <span class="irb-hl">Pero lo hace todos los días.</span></h1>
+        <!-- Variante B (A/B): Cada mes, las mejores personas de tu empresa pierden cientos de horas en trabajo que <span class="irb-hl">un robot haría en minutos.</span> -->
+        <!-- Variante C (A/B): El trabajo repetitivo no se ve en el organigrama. <span class="irb-hl">Se ve en tus resultados.</span> -->
+        <p class="irb-hero-sub irb-rv" style="--i:1">Facturas, pólizas y pedidos que hoy se hacen a mano: con Rocketbot, IAC pone robots de software e IA a trabajar sobre tus sistemas actuales, sin cambiarlos.</p>
+        <div class="irb-hero-ctas irb-rv" style="--i:2">
+          <a class="irb-btn irb-btn-primary irb-magnetic" href="#diagnostico" data-ev="cta_hero_click" data-ev-cta="primario">Encuentra tus primeros 5 procesos para automatizar <svg class="irb-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="irb-btn irb-btn-ghost" href="#simulacion" data-ev="cta_hero_click" data-ev-cta="secundario" data-replay>Mira cómo trabaja un robot</a>
+        </div>
+      </div>
+
+      <div class="irb-ops irb-rv" style="--i:2" role="img" aria-label="Simulación de un panel de operación: robots de software completan tareas en secuencia, como registrar una factura en SAP, radicar un siniestro con soportes, validar 37 órdenes de compra y aprobar una devolución. Contador ilustrativo: 1.284 horas devueltas al equipo este mes.">
+        <div class="irb-ops-head"><span class="irb-ops-title"><i></i>Robots trabajando ahora</span><span class="irb-tagsim">Simulación</span></div>
+        <ol class="irb-ops-list" id="ops-list">
+          <li class="irb-row irb-is-done"><span class="irb-r-t">08:01</span><span class="irb-r-d">Reporte de ventas enviado a 12 tiendas</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+          <li class="irb-row irb-is-done"><span class="irb-r-t">08:02</span><span class="irb-r-d">Factura #4821 registrada en SAP</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+          <li class="irb-row irb-is-done"><span class="irb-r-t">08:02</span><span class="irb-r-d">Siniestro #118 radicado con soportes</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+          <li class="irb-row irb-is-done"><span class="irb-r-t">08:03</span><span class="irb-r-d">37 órdenes de compra validadas</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+          <li class="irb-row irb-is-run"><span class="irb-r-t">08:03</span><span class="irb-r-d">Devolución a cliente aprobada</span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span></li>
+        </ol>
+        <div class="irb-ops-foot">
+          <p>Horas devueltas a tu equipo este mes <small>Dato ilustrativo</small></p>
+          <span class="irb-ops-count" data-count="1284">1.284</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 1 · EL PROBLEMA ===================== -->
+<section class="irb-sec irb-s-light" id="problema" aria-labelledby="k-problema">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-problema">Automatización de procesos repetitivos en empresas</h2>
+    <h3 class="irb-title irb-rv">El trabajo que nadie ve es el que <span class="irb-hl">más tiempo se lleva.</span></h3>
+    <p class="irb-desc irb-rv" style="--i:1">Copiar datos de un correo al ERP, descargar reportes de tres portales, revisar facturas una por una: trabajo necesario, repetitivo y propenso a errores, hecho por personas que podrían atender clientes, analizar o decidir.</p>
+
+    <ul class="irb-conseq irb-conseq2">
+      <li class="irb-rv">
+        <span class="irb-ico-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 11h6M9 14h3"/><path d="M14.5 16.5l3 3M17.5 16.5l-3 3"/></svg></span>
+        <p>Un dato mal digitado. <strong>Una factura rechazada.</strong></p>
+      </li>
+      <li class="irb-rv" style="--i:1">
+        <span class="irb-ico-box" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2.5h6"/><path d="M19 5l1.5-1.5"/></svg></span>
+        <p>Un reporte que llega tarde. <strong>Una decisión que espera.</strong></p>
+      </li>
+      <li class="irb-rv" style="--i:2">
+        <span class="irb-ico-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20V14M10 20V10M14 20V6M18 20V3"/><path d="M15.5 9.5l4-4"/></svg></span>
+        <p>Un pico de demanda. <strong>Un equipo desbordado.</strong></p>
+      </li>
+    </ul>
+
+    <div class="irb-sim irb-rv" id="simulacion" role="group" aria-label="Ejemplo ilustrativo: registrar 40 facturas de proveedores a mano frente a con un robot">
+      <div class="irb-sim-head">
+        <div>
+          <span class="irb-note">Ejemplo ilustrativo</span>
+          <h4>Registrar 40 facturas de proveedores en el ERP</h4>
+          <p class="irb-sub">Mismo trabajo, misma mañana. Empiezan a las 08:00.</p>
+        </div>
+        <button type="button" class="irb-btn irb-btn-ghost irb-btn-sm irb-sim-replay" data-ev="demo_repetir">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Repetir
+        </button>
+      </div>
+      <div class="irb-lanes">
+        <div class="irb-lane irb-manual">
+          <div class="irb-lane-top">
+            <div><b>Hoy, a mano</b><small>Una persona, factura por factura</small></div>
+            <div class="irb-clock"><span>Hora</span><b class="irb-ck">09:15</b></div>
+          </div>
+          <div class="irb-tiles" aria-hidden="true"></div>
+          <div class="irb-lane-foot"><span class="irb-step">Digitando en el ERP</span><span class="irb-cnt">12 / 40</span></div>
+        </div>
+        <div class="irb-lane irb-robot">
+          <div class="irb-lane-top">
+            <div><b>Con un robot</b><small>Lee, valida y registra cada factura</small></div>
+            <div class="irb-clock"><span>Hora</span><b class="irb-ck">08:20</b></div>
+          </div>
+          <div class="irb-tiles" aria-hidden="true"></div>
+          <div class="irb-lane-foot"><span class="irb-step">Listo</span><span class="irb-cnt">40 / 40</span></div>
+        </div>
+      </div>
+      <div class="irb-sim-sum">
+        <div><span>A mano</span><b>Termina hacia las 12:00</b></div>
+        <div><span>Con un robot</span><b>Listo a las 08:20</b></div>
+        <div><span>Tu equipo</span><b>Gana la mañana para revisar excepciones</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 2 · CÓMO FUNCIONA ===================== -->
+<section class="irb-sec irb-s-dark" id="como-funciona" aria-labelledby="k-como">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-como">Qué es RPA: robots de software con inteligencia artificial</h2>
+    <h3 class="irb-title irb-one irb-rv">Un colaborador digital que trabaja <span class="irb-hl">como una persona.</span></h3>
+    <p class="irb-desc irb-rv" style="--i:1">Un robot de software abre los programas que usa tu equipo y copia, valida y registra sobre tus sistemas actuales. Con inteligencia artificial, además lee documentos y correos y entiende qué hacer con ellos.</p>
+
+    <p class="irb-flow-cap irb-rv"><span>Ejemplo:</span><b>llega un correo con una factura de proveedor</b></p>
+    <div class="irb-flow irb-rv" role="img" aria-label="Proceso conectado en tres pasos: las manos abren el correo y descargan la factura, los ojos leen la factura y extraen los datos, y la coordinación valida, registra y avisa a una persona si hay una excepción.">
+      <div class="irb-fnode irb-n1">
+        <span class="irb-glow"></span>
+        <span class="irb-f-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M3 8h18M8 20h8M12 16v4"/><path d="M11 10.5l2 4.5.9-1.8 1.8-.9z"/></svg></span>
+        <h4>Las manos</h4>
+        <p>Robots que ejecutan tareas en tus sistemas: abren, copian, validan y registran.</p>
+        <div class="irb-fstat"><span class="irb-idle">En espera</span><span class="irb-act">Abre el correo · descarga factura.pdf</span></div>
+        <span class="irb-note">RPA Studio</span>
+      </div>
+      <div class="irb-fconn irb-c1" aria-hidden="true"><span class="irb-trk"><i></i></span><span class="irb-dot"></span></div>
+      <div class="irb-fnode irb-n2">
+        <span class="irb-glow"></span>
+        <span class="irb-f-ico"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 11h6M9 14h6M9 17h3"/><path d="M3 13h18" stroke-dasharray="2 2"/></svg></span>
+        <h4>Los ojos</h4>
+        <p>IA que lee facturas, órdenes, correos y PDF, y saca de ellos los datos que importan.</p>
+        <div class="irb-fstat"><span class="irb-idle">En espera</span><span class="irb-act">Lee la factura · extrae RUC, valor y fecha</span></div>
+        <span class="irb-note">AI Studio</span>
+      </div>
+      <div class="irb-fconn irb-c2" aria-hidden="true"><span class="irb-trk"><i></i></span><span class="irb-dot"></span></div>
+      <div class="irb-fnode irb-n3">
+        <span class="irb-glow"></span>
+        <span class="irb-f-ico"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><circle cx="12" cy="12" r="2"/><path d="M7.5 12H10M13.7 11l3.2-3.6M13.7 13l3.2 3.6"/></svg></span>
+        <h4>La coordinación</h4>
+        <p>Procesos completos donde personas, robots e IA se pasan el trabajo en orden.</p>
+        <div class="irb-fstat"><span class="irb-idle">En espera</span><span class="irb-act">Registra en el ERP · avisa si hay excepción</span></div>
+        <span class="irb-note">Saturn Studio · Orchestrator</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 3 · CAPACIDADES ===================== -->
+<section class="irb-sec irb-s-light" id="capacidades" aria-labelledby="k-caps">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-caps">Plataforma Rocketbot: RPA e IA</h2>
+    <h3 class="irb-title irb-one irb-rv">Seis capacidades para que tu equipo <span class="irb-hl">recupere su tiempo.</span></h3>
+
+    <div class="irb-caps">
+      <!-- 1 · RPA Studio -->
+      <article class="irb-cap irb-rv" tabindex="0">
+        <div class="irb-v irb-v-rpa" aria-hidden="true">
+          <div class="irb-pp">
+            <div class="irb-pane"><span class="irb-pane-h">Correo</span>
+              <div class="irb-mail"><span class="irb-hi"></span><b>Factura #4821</b>Acme S.A.<br>USD 2.150</div>
+              <div class="irb-mail irb-dim"><b>Factura #4820</b>Lumen Cía. Ltda.</div>
+            </div>
+            <div class="irb-pipe"><i></i></div>
+            <div class="irb-pane"><span class="irb-pane-h">ERP · SAP</span>
+              <div class="irb-erp">#4819 <span class="irb-chk"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span></div>
+              <div class="irb-erp">#4820 <span class="irb-chk"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span></div>
+              <div class="irb-erp irb-new">#4821 <span class="irb-chk"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span></div>
+            </div>
+          </div>
+          <div class="irb-v-st"><span class="irb-a">Copiando datos del correo…</span><span class="irb-b irb-v-ok">Factura registrada en SAP</span></div>
+        </div>
+        <h4>Manos digitales que trabajan en tus sistemas, sin cambiarlos</h4>
+        <p class="irb-cd">El robot toma los datos del correo y los registra en el ERP, como lo haría tu equipo.</p>
+        <p class="irb-prod">RPA Studio</p>
+      </article>
+
+      <!-- 2 · AI Studio -->
+      <article class="irb-cap irb-rv" style="--i:1" tabindex="0">
+        <div class="irb-v irb-v-ai" aria-hidden="true">
+          <div class="irb-pp">
+            <div class="irb-doc"><span class="irb-dh">factura.pdf</span>
+              <span class="irb-ln irb-k" style="width:55%"></span><span class="irb-ln" style="width:85%"></span><span class="irb-ln" style="width:70%"></span><span class="irb-ln" style="width:80%"></span><span class="irb-ln" style="width:45%"></span><span class="irb-ln irb-k" style="width:38%"></span><span class="irb-ln" style="width:65%"></span>
+              <span class="irb-scan"></span>
+            </div>
+            <ul class="irb-flds">
+              <li><span>Proveedor</span><b>Acme S.A.</b></li>
+              <li><span>RUC</span><b>1790012345001</b></li>
+              <li><span>Total</span><b>USD 2.150,00</b></li>
+            </ul>
+          </div>
+          <div class="irb-v-st"><span class="irb-a">Leyendo factura.pdf…</span><span class="irb-b irb-v-ok">3 datos extraídos</span></div>
+        </div>
+        <h4>Lee facturas, órdenes y correos por tu equipo</h4>
+        <p class="irb-cd">La IA entiende el documento y saca los datos que importan, sin digitarlos.</p>
+        <p class="irb-prod">AI Studio</p>
+      </article>
+
+      <!-- 3 · Xperience -->
+      <article class="irb-cap irb-rv" style="--i:2" tabindex="0">
+        <div class="irb-v irb-v-xp" aria-hidden="true">
+          <div class="irb-frm">
+            <div class="irb-fr irb-r1"><label>RUC</label><span class="irb-inp"><span class="irb-ring"></span><span class="irb-bad">1790012</span><span class="irb-good">1790012345001</span></span><span class="irb-chk"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span></div>
+            <p class="irb-fmsg">RUC incompleto</p>
+            <div class="irb-fr irb-r2"><label>Correo</label><span class="irb-inp">pagos@acme.co</span><span class="irb-chk"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span></div>
+            <div class="irb-fr irb-r3"><label>Valor</label><span class="irb-inp">USD 2.150,00</span><span class="irb-chk"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span></div>
+          </div>
+        </div>
+        <h4>El dato entra bien desde el primer paso</h4>
+        <p class="irb-cd">Formularios que validan cada campo antes de que el error llegue a tus sistemas.</p>
+        <p class="irb-prod">Xperience</p>
+      </article>
+
+      <!-- 4 · Saturn Studio -->
+      <article class="irb-cap irb-rv" tabindex="0">
+        <div class="irb-v irb-v-sat" aria-hidden="true">
+          <ol class="irb-steps">
+            <span class="irb-bar"></span>
+            <li><span class="irb-on"></span>Correo recibido <em>Robot</em></li>
+            <li><span class="irb-on"></span>Lee la solicitud <em>IA</em></li>
+            <li><span class="irb-on"></span>Aprueba el pago <em>Persona</em></li>
+            <li><span class="irb-on"></span>Registra en el ERP <em>Robot</em></li>
+          </ol>
+        </div>
+        <h4>El proceso completo, de punta a punta, con personas cuando hacen falta</h4>
+        <p class="irb-cd">Cada paso pasa al siguiente en orden, y una persona decide donde se necesita criterio.</p>
+        <p class="irb-prod">Saturn Studio</p>
+      </article>
+
+      <!-- 5 · Orchestrator -->
+      <article class="irb-cap irb-rv" style="--i:1" tabindex="0">
+        <div class="irb-v irb-v-orc" aria-hidden="true">
+          <div class="irb-v-hd"><b>4 robots activos</b><span>Hoy 09:42</span></div>
+          <ul class="irb-orc">
+            <li>Robot Facturas<span class="irb-stt"><span class="irb-ok">Listo</span></span></li>
+            <li>Robot Pólizas<span class="irb-stt"><span class="irb-ok">Listo</span><span class="irb-run">Ejecutando</span></span></li>
+            <li>Robot Pedidos<span class="irb-stt"><span class="irb-ok">Listo</span><span class="irb-al">Excepción · avisado</span></span></li>
+            <li>Robot Reportes<span class="irb-stt"><span class="irb-ok">Listo</span><span class="irb-run">Ejecutando</span></span></li>
+          </ul>
+        </div>
+        <h4>Un centro de control para ver qué hace cada robot</h4>
+        <p class="irb-cd">Ves en tiempo real qué robot trabaja, cuál terminó y si algo necesita atención.</p>
+        <p class="irb-prod">Orchestrator</p>
+      </article>
+
+      <!-- 6 · Nexus -->
+      <article class="irb-cap irb-rv" style="--i:2" tabindex="0">
+        <div class="irb-v irb-v-nx" aria-hidden="true">
+          <div class="irb-nx">
+            <div class="irb-kp"><span>Horas devueltas</span><b>1.284</b></div>
+            <div class="irb-kp"><span>Procesos al día</span><b>98 %</b></div>
+            <div class="irb-chart"><i style="height:35%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:60%"></i><i style="height:55%"></i><i style="height:74%"></i><i class="irb-amb" style="height:92%"></i></div>
+          </div>
+        </div>
+        <h4>Tu operación, en una sola pantalla para la gerencia</h4>
+        <p class="irb-cd">Un tablero con los resultados de la automatización, listo para decidir.</p>
+        <p class="irb-prod">Nexus</p>
+      </article>
+    </div>
+    <p class="irb-note irb-caps-note">Visuales ilustrativos de cada capacidad.</p>
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 4 · INDUSTRIAS ===================== -->
+<section class="irb-sec irb-s-dark" id="industrias" aria-labelledby="k-ind">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-ind">Automatización de procesos por industria</h2>
+    <h3 class="irb-title irb-rv">Cada industria tiene su propio trabajo invisible. <span class="irb-hl">Conocemos el tuyo.</span></h3>
+
+    <div class="irb-tabs-wrap irb-rv" style="--i:1">
+      <div class="irb-tabs" role="tablist" aria-label="Industrias">
+        <button class="irb-tab" role="tab" id="tab-telco" aria-controls="p-telco" aria-selected="true" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9v12M9 21l3-12 3 12M8 6.5a5 5 0 0 1 8 0M5.5 4a8.5 8.5 0 0 1 13 0"/><circle cx="12" cy="9" r="1.2"/></svg>Telecomunicaciones</button>
+        <button class="irb-tab" role="tab" id="tab-seguros" aria-controls="p-seguros" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Seguros</button>
+        <button class="irb-tab" role="tab" id="tab-retail" aria-controls="p-retail" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Retail</button>
+        <button class="irb-tab" role="tab" id="tab-manu" aria-controls="p-manu" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l5 3V10l5 3V10l5 3V5h3v16z"/><path d="M7 17h2M12 17h2"/></svg>Manufactura</button>
+        <button class="irb-tab" role="tab" id="tab-cons" aria-controls="p-cons" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M3 4h17M6 4l4 3M17 4v4"/><rect x="15" y="8" width="4" height="3"/><path d="M11 21V14h8v7M3 21h18"/></svg>Construcción</button>
+        <span class="irb-tab-ind" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- Telecomunicaciones -->
+    <div class="irb-ind-panel irb-show" role="tabpanel" id="p-telco" aria-labelledby="tab-telco" tabindex="0">
+      <div class="irb-ind-grid">
+        <div>
+          <p class="irb-ind-tag">Telecomunicaciones</p>
+          <h4 class="irb-ind-h">Cada activación, portabilidad o reclamo pasa por cinco pantallas antes de resolverse.</h4>
+          <p class="irb-stake"><b>En juego</b>Clientes esperando, ejecutivos saturados y reclamos que escalan.</p>
+          <ul class="irb-procs">
+            <li><span class="irb-mono">01</span><span>Activaciones y portabilidad entre sistemas.</span></li>
+            <li><span class="irb-mono">02</span><span>Conciliación de pagos y reconexión de servicios.</span></li>
+            <li><span class="irb-mono">03</span><span>Apoyo a ejecutivos de servicio: el robot reúne la información del cliente mientras atienden.</span></li>
+          </ul>
+        </div>
+        <div class="irb-scene" role="img" aria-label="Simulación de un flujo automatizado en telecomunicaciones: solicitud, CRM, facturación y activación en la red, con indicadores del día.">
+          <div class="irb-scene-hd"><span>Flujo automatizado · Telecomunicaciones</span><span class="irb-tagsim">Simulación</span></div>
+          <svg class="irb-art irb-flowart" viewBox="0 0 560 250" aria-hidden="true">
+            <g><rect x="16" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></rect><text x="30" y="44" class="irb-t1">Solicitud</text><text x="30" y="62" class="irb-t2">Portal o app</text><circle cx="120" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M136 49H152" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M136 49H152" dur="4.8s" begin="0.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="0.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="152" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></rect><text x="166" y="44" class="irb-t1">CRM</text><text x="166" y="62" class="irb-t2">Datos del cliente</text><circle cx="256" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M272 49H288" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M272 49H288" dur="4.8s" begin="1.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="1.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="288" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></rect><text x="302" y="44" class="irb-t1">Facturación</text><text x="302" y="62" class="irb-t2">Plan y pagos</text><circle cx="392" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M408 49H424" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M408 49H424" dur="4.8s" begin="2.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="2.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="424" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></rect><text x="438" y="44" class="irb-t1">Red</text><text x="438" y="62" class="irb-t2">Activación</text><circle cx="528" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></circle></g>
+            <rect x="16" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="30" y="118" class="irb-t2">Portabilidades hoy</text><text x="30" y="141" class="irb-t3">1.248</text>
+            <rect x="198" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="212" y="118" class="irb-t2">Tiempo por caso</text><text x="212" y="141" class="irb-t3">3 min</text>
+            <rect x="380" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="394" y="118" class="irb-t2">Derivadas a una persona</text><text x="394" y="141" class="irb-t3">4</text>
+            <text x="16" y="174" class="irb-t2">Procesos completados hoy</text><path d="M16 236H544" class="irb-ln"/>
+            <path d="M16,236 L16,228 L69,222 L122,224 L174,214 L227,210 L280,212 L333,202 L386,196 L438,198 L491,188 L544,182 L544,236 Z" class="irb-area"/>
+            <polyline points="16,228 69,222 122,224 174,214 227,210 280,212 333,202 386,196 438,198 491,188 544,182" class="irb-spark" pathLength="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.45;1" dur="6s" repeatCount="indefinite"/></polyline>
+            <circle cx="544" cy="182" r="4" class="irb-pulse"><animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="1.6s" repeatCount="indefinite"/></circle>
+          </svg>
+          <ol class="irb-ops-list" aria-hidden="true">
+            <li class="irb-row irb-is-done"><span class="irb-r-t">09:12</span><span class="irb-r-d">Portabilidad #5530 activada</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-done"><span class="irb-r-t">09:13</span><span class="irb-r-d">Pago conciliado y servicio reconectado</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-run"><span class="irb-r-t">09:13</span><span class="irb-r-d">Ficha del cliente lista para el ejecutivo</span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seguros -->
+    <div class="irb-ind-panel" role="tabpanel" id="p-seguros" aria-labelledby="tab-seguros" tabindex="0">
+      <div class="irb-ind-grid">
+        <div>
+          <p class="irb-ind-tag">Seguros</p>
+          <h4 class="irb-ind-h">Una póliza o un siniestro no deberían esperar a que alguien tenga tiempo de digitarlos.</h4>
+          <p class="irb-stake"><b>En juego</b>Renovaciones que se pierden, SLA incumplidos y clientes que no vuelven.</p>
+          <ul class="irb-procs">
+            <li><span class="irb-mono">01</span><span>Emisión, renovación y migración de pólizas.</span></li>
+            <li><span class="irb-mono">02</span><span>Recepción y validación de siniestros con documentos leídos por IA.</span></li>
+            <li><span class="irb-mono">03</span><span>Intercambio de archivos con bancos, aliados y proveedores.</span></li>
+          </ul>
+        </div>
+        <div class="irb-scene" role="img" aria-label="Simulación de un flujo automatizado en seguros: correo con soportes, lectura con IA, core de pólizas y notificación al cliente.">
+          <div class="irb-scene-hd"><span>Flujo automatizado · Seguros</span><span class="irb-tagsim">Simulación</span></div>
+          <svg class="irb-art irb-flowart" viewBox="0 0 560 250" aria-hidden="true">
+            <g><rect x="16" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></rect><text x="30" y="44" class="irb-t1">Correo</text><text x="30" y="62" class="irb-t2">Siniestro y soportes</text><circle cx="120" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M136 49H152" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M136 49H152" dur="4.8s" begin="0.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="0.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="152" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></rect><text x="166" y="44" class="irb-t1">IA</text><text x="166" y="62" class="irb-t2">Lee documentos</text><circle cx="256" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M272 49H288" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M272 49H288" dur="4.8s" begin="1.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="1.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="288" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></rect><text x="302" y="44" class="irb-t1">Core</text><text x="302" y="62" class="irb-t2">Pólizas</text><circle cx="392" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M408 49H424" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M408 49H424" dur="4.8s" begin="2.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="2.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="424" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></rect><text x="438" y="44" class="irb-t1">Cliente</text><text x="438" y="62" class="irb-t2">Notificación</text><circle cx="528" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></circle></g>
+            <rect x="16" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="30" y="118" class="irb-t2">Pólizas renovadas</text><text x="30" y="141" class="irb-t3">386</text>
+            <rect x="198" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="212" y="118" class="irb-t2">Siniestros radicados</text><text x="212" y="141" class="irb-t3">92</text>
+            <rect x="380" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="394" y="118" class="irb-t2">A revisión</text><text x="394" y="141" class="irb-t3">3</text>
+            <text x="16" y="174" class="irb-t2">Procesos completados hoy</text><path d="M16 236H544" class="irb-ln"/>
+            <path d="M16,236 L16,230 L69,226 L122,220 L174,221 L227,214 L280,206 L333,208 L386,200 L438,192 L491,190 L544,184 L544,236 Z" class="irb-area"/>
+            <polyline points="16,230 69,226 122,220 174,221 227,214 280,206 333,208 386,200 438,192 491,190 544,184" class="irb-spark" pathLength="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.45;1" dur="6s" repeatCount="indefinite"/></polyline>
+            <circle cx="544" cy="184" r="4" class="irb-pulse"><animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="1.6s" repeatCount="indefinite"/></circle>
+          </svg>
+          <ol class="irb-ops-list" aria-hidden="true">
+            <li class="irb-row irb-is-done"><span class="irb-r-t">10:04</span><span class="irb-r-d">Póliza #88-310 renovada y notificada</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-done"><span class="irb-r-t">10:05</span><span class="irb-r-d">Siniestro #2093 validado con documentos</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-run"><span class="irb-r-t">10:05</span><span class="irb-r-d">Archivo enviado al banco aliado</span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Retail -->
+    <div class="irb-ind-panel" role="tabpanel" id="p-retail" aria-labelledby="tab-retail" tabindex="0">
+      <div class="irb-ind-grid">
+        <div>
+          <p class="irb-ind-tag">Retail</p>
+          <h4 class="irb-ind-h">En temporada alta, el equipo que procesa devoluciones a mano se convierte en el cuello de botella.</h4>
+          <p class="irb-stake"><b>En juego</b>Reclamos, clientes esperando su dinero y precios o stock desactualizados en fechas clave.</p>
+          <ul class="irb-procs">
+            <li><span class="irb-mono">01</span><span>Devoluciones y reembolsos verificados contra el medio de pago.</span></li>
+            <li><span class="irb-mono">02</span><span>Carga de precios y stock para eventos comerciales.</span></li>
+            <li><span class="irb-mono">03</span><span>Reportes de venta listos en tienda a primera hora.</span></li>
+          </ul>
+        </div>
+        <div class="irb-scene" role="img" aria-label="Simulación de un flujo automatizado en retail: devolución, validación del pago, ERP y reembolso al cliente.">
+          <div class="irb-scene-hd"><span>Flujo automatizado · Retail</span><span class="irb-tagsim">Simulación</span></div>
+          <svg class="irb-art irb-flowart" viewBox="0 0 560 250" aria-hidden="true">
+            <g><rect x="16" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></rect><text x="30" y="44" class="irb-t1">Devolución</text><text x="30" y="62" class="irb-t2">Tienda o web</text><circle cx="120" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M136 49H152" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M136 49H152" dur="4.8s" begin="0.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="0.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="152" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></rect><text x="166" y="44" class="irb-t1">Pago</text><text x="166" y="62" class="irb-t2">Valida el medio</text><circle cx="256" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M272 49H288" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M272 49H288" dur="4.8s" begin="1.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="1.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="288" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></rect><text x="302" y="44" class="irb-t1">ERP</text><text x="302" y="62" class="irb-t2">Inventario</text><circle cx="392" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M408 49H424" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M408 49H424" dur="4.8s" begin="2.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="2.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="424" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></rect><text x="438" y="44" class="irb-t1">Cliente</text><text x="438" y="62" class="irb-t2">Reembolso</text><circle cx="528" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></circle></g>
+            <rect x="16" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="30" y="118" class="irb-t2">Devoluciones hoy</text><text x="30" y="141" class="irb-t3">214</text>
+            <rect x="198" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="212" y="118" class="irb-t2">Precios actualizados</text><text x="212" y="141" class="irb-t3">8.540</text>
+            <rect x="380" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="394" y="118" class="irb-t2">A revisión</text><text x="394" y="141" class="irb-t3">2</text>
+            <text x="16" y="174" class="irb-t2">Procesos completados hoy</text><path d="M16 236H544" class="irb-ln"/>
+            <path d="M16,236 L16,226 L69,224 L122,216 L174,218 L227,208 L280,210 L333,200 L386,192 L438,194 L491,186 L544,180 L544,236 Z" class="irb-area"/>
+            <polyline points="16,226 69,224 122,216 174,218 227,208 280,210 333,200 386,192 438,194 491,186 544,180" class="irb-spark" pathLength="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.45;1" dur="6s" repeatCount="indefinite"/></polyline>
+            <circle cx="544" cy="180" r="4" class="irb-pulse"><animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="1.6s" repeatCount="indefinite"/></circle>
+          </svg>
+          <ol class="irb-ops-list" aria-hidden="true">
+            <li class="irb-row irb-is-done"><span class="irb-r-t">07:41</span><span class="irb-r-d">Devolución #2291 reembolsada</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-done"><span class="irb-r-t">07:42</span><span class="irb-r-d">Precios de temporada en 212 tiendas</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-run"><span class="irb-r-t">07:42</span><span class="irb-r-d">Reporte de ventas de la tienda 14</span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manufactura -->
+    <div class="irb-ind-panel" role="tabpanel" id="p-manu" aria-labelledby="tab-manu" tabindex="0">
+      <div class="irb-ind-grid">
+        <div>
+          <p class="irb-ind-tag">Manufactura</p>
+          <h4 class="irb-ind-h">Cuando compras, planta y logística se cruzan información a mano, el error llega antes que el pedido.</h4>
+          <p class="irb-stake"><b>En juego</b>Órdenes duplicadas, inventario que no cuadra y despachos detenidos.</p>
+          <ul class="irb-procs">
+            <li><span class="irb-mono">01</span><span>Órdenes de compra y facturas de proveedores registradas en el ERP.</span></li>
+            <li><span class="irb-mono">02</span><span>Cruce de información con navieras, agentes y puertos.</span></li>
+            <li><span class="irb-mono">03</span><span>Reportes de producción e inventario consolidados cada día.</span></li>
+          </ul>
+        </div>
+        <div class="irb-scene" role="img" aria-label="Simulación de un flujo automatizado en manufactura: orden de compra, factura del proveedor, registro en ERP y despacho.">
+          <div class="irb-scene-hd"><span>Flujo automatizado · Manufactura</span><span class="irb-tagsim">Simulación</span></div>
+          <svg class="irb-art irb-flowart" viewBox="0 0 560 250" aria-hidden="true">
+            <g><rect x="16" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></rect><text x="30" y="44" class="irb-t1">Compras</text><text x="30" y="62" class="irb-t2">Orden de compra</text><circle cx="120" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M136 49H152" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M136 49H152" dur="4.8s" begin="0.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="0.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="152" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></rect><text x="166" y="44" class="irb-t1">Proveedor</text><text x="166" y="62" class="irb-t2">Factura</text><circle cx="256" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M272 49H288" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M272 49H288" dur="4.8s" begin="1.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="1.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="288" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></rect><text x="302" y="44" class="irb-t1">ERP / MRP</text><text x="302" y="62" class="irb-t2">Registro</text><circle cx="392" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M408 49H424" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M408 49H424" dur="4.8s" begin="2.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="2.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="424" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></rect><text x="438" y="44" class="irb-t1">Logística</text><text x="438" y="62" class="irb-t2">Despacho</text><circle cx="528" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></circle></g>
+            <rect x="16" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="30" y="118" class="irb-t2">OC registradas</text><text x="30" y="141" class="irb-t3">163</text>
+            <rect x="198" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="212" y="118" class="irb-t2">Facturas cruzadas</text><text x="212" y="141" class="irb-t3">158</text>
+            <rect x="380" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="394" y="118" class="irb-t2">Diferencias</text><text x="394" y="141" class="irb-t3">5</text>
+            <text x="16" y="174" class="irb-t2">Procesos completados hoy</text><path d="M16 236H544" class="irb-ln"/>
+            <path d="M16,236 L16,230 L69,224 L122,226 L174,218 L227,212 L280,206 L333,208 L386,202 L438,194 L491,188 L544,186 L544,236 Z" class="irb-area"/>
+            <polyline points="16,230 69,224 122,226 174,218 227,212 280,206 333,208 386,202 438,194 491,188 544,186" class="irb-spark" pathLength="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.45;1" dur="6s" repeatCount="indefinite"/></polyline>
+            <circle cx="544" cy="186" r="4" class="irb-pulse"><animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="1.6s" repeatCount="indefinite"/></circle>
+          </svg>
+          <ol class="irb-ops-list" aria-hidden="true">
+            <li class="irb-row irb-is-done"><span class="irb-r-t">06:58</span><span class="irb-r-d">OC #7781 registrada en el ERP</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-done"><span class="irb-r-t">06:59</span><span class="irb-r-d">Booking cruzado con la naviera</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-run"><span class="irb-r-t">06:59</span><span class="irb-r-d">Inventario de planta consolidado</span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Construcción -->
+    <div class="irb-ind-panel" role="tabpanel" id="p-cons" aria-labelledby="tab-cons" tabindex="0">
+      <div class="irb-ind-grid">
+        <div>
+          <p class="irb-ind-tag">Construcción</p>
+          <h4 class="irb-ind-h">En obra, una orden de compra que se aprueba tarde detiene a una cuadrilla completa.</h4>
+          <p class="irb-stake"><b>En juego</b>Materiales que no llegan, subcontratistas sin pago y cronogramas que se corren.</p>
+          <ul class="irb-procs">
+            <li><span class="irb-mono">01</span><span>Cruce de órdenes de compra contra remisiones y entradas de almacén de materiales.</span></li>
+            <li><span class="irb-mono">02</span><span>Conciliación de facturas y estados de cuenta con proveedores y subcontratistas.</span></li>
+            <li><span class="irb-mono">03</span><span>Consolidación de reportes de avance y costos de obra entre hojas de cálculo, portales y ERP.</span></li>
+            <li><span class="irb-mono">04</span><span>Actas de avance y cortes de pago a subcontratistas validados con soportes.</span></li>
+          </ul>
+        </div>
+        <div class="irb-scene" role="img" aria-label="Simulación de un flujo automatizado en construcción: orden de compra, remisión del proveedor, entrada de almacén y costos en el ERP.">
+          <div class="irb-scene-hd"><span>Flujo automatizado · Construcción</span><span class="irb-tagsim">Simulación</span></div>
+          <svg class="irb-art irb-flowart" viewBox="0 0 560 250" aria-hidden="true">
+            <g><rect x="16" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></rect><text x="30" y="44" class="irb-t1">OC</text><text x="30" y="62" class="irb-t2">Materiales</text><circle cx="120" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M136 49H152" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M136 49H152" dur="4.8s" begin="0.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="0.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="152" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></rect><text x="166" y="44" class="irb-t1">Remisión</text><text x="166" y="62" class="irb-t2">Proveedor</text><circle cx="256" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="1.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M272 49H288" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M272 49H288" dur="4.8s" begin="1.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="1.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="288" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></rect><text x="302" y="44" class="irb-t1">Almacén</text><text x="302" y="62" class="irb-t2">Entrada</text><circle cx="392" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle></g>
+            <path d="M408 49H424" class="irb-ln"/><circle r="3.5" class="irb-pulse" opacity="0"><animateMotion path="M408 49H424" dur="4.8s" begin="2.55s" keyPoints="0;1;1" keyTimes="0;0.12;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.11;0.13;1" dur="4.8s" begin="2.55s" repeatCount="indefinite"/></circle>
+            <g><rect x="424" y="20" width="120" height="58" rx="12" class="irb-nd"><animate attributeName="stroke" values="#2C2C32;#F8B126;#F8B126;#2C2C32;#2C2C32" keyTimes="0;0.06;0.22;0.3;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></rect><text x="438" y="44" class="irb-t1">ERP</text><text x="438" y="62" class="irb-t2">Costos de obra</text><circle cx="528" cy="34" r="3.5" fill="#3A3A40"><animate attributeName="fill" values="#3A3A40;#F8B126;#F8B126;#3A3A40" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="3.0s" repeatCount="indefinite"/></circle></g>
+            <rect x="16" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="30" y="118" class="irb-t2">Remisiones cruzadas</text><text x="30" y="141" class="irb-t3">97</text>
+            <rect x="198" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="212" y="118" class="irb-t2">Entradas conciliadas</text><text x="212" y="141" class="irb-t3">94</text>
+            <rect x="380" y="98" width="164" height="54" rx="10" class="irb-kt"/><text x="394" y="118" class="irb-t2">Diferencias</text><text x="394" y="141" class="irb-t3">3</text>
+            <text x="16" y="174" class="irb-t2">Procesos completados hoy</text><path d="M16 236H544" class="irb-ln"/>
+            <path d="M16,236 L16,228 L69,226 L122,218 L174,220 L227,212 L280,204 L333,206 L386,198 L438,196 L491,188 L544,182 L544,236 Z" class="irb-area"/>
+            <polyline points="16,228 69,226 122,218 174,220 227,212 280,204 333,206 386,198 438,196 491,188 544,182" class="irb-spark" pathLength="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.45;1" dur="6s" repeatCount="indefinite"/></polyline>
+            <circle cx="544" cy="182" r="4" class="irb-pulse"><animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="1.6s" repeatCount="indefinite"/></circle>
+          </svg>
+          <ol class="irb-ops-list" aria-hidden="true">
+            <li class="irb-row irb-is-done"><span class="irb-r-t">08:30</span><span class="irb-r-d">Remisión #3381 cruzada con OC #7781</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-done"><span class="irb-r-t">08:31</span><span class="irb-r-d">Entrada de almacén conciliada con el proveedor</span><span class="irb-r-s"><i></i><b>LISTO</b></span></li>
+            <li class="irb-row irb-is-run"><span class="irb-r-t">08:31</span><span class="irb-r-d">Costos de obra consolidados en el ERP</span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 5 · CASOS DE ÉXITO ===================== -->
+<section class="irb-sec irb-s-light" id="casos" aria-labelledby="k-casos">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-casos">Resultados de la automatización de procesos con RPA e IA</h2>
+    <h3 class="irb-title irb-rv">Casos de éxito de <span class="irb-hl">Rocketbot</span></h3>
+
+    <div class="irb-brands irb-rv" style="--i:1">
+      <p class="irb-brands-k">Empresas que ya automatizan con Rocketbot</p>
+      <ul class="irb-brands-g">
+        <li><img src="https://iaclatam.com/wp-content/uploads/2026/12/Samsung_Black_icon.svg_.webp" alt="Samsung" loading="lazy" decoding="async"></li>
+        <li><img src="https://iaclatam.com/wp-content/uploads/2026/12/Ricoh_logo_2005.svg_-scaled.webp" alt="Ricoh" loading="lazy" decoding="async"></li>
+        <li><img src="https://iaclatam.com/wp-content/uploads/2026/12/BDO_Deutsche_Warentreuhand_Logo.svg_.webp" alt="BDO" loading="lazy" decoding="async"></li>
+        <li><img src="https://iaclatam.com/wp-content/uploads/2026/12/Lockton_Logo_Black.svg_.webp" alt="Lockton" loading="lazy" decoding="async"></li>
+        <li><img src="https://iaclatam.com/wp-content/uploads/2026/12/juan-valdez-cafe-logo-png_seeklogo-288011.png" alt="Juan Valdez Café" loading="lazy" decoding="async"></li>
+        <li><img src="https://iaclatam.com/wp-content/uploads/2026/12/images.png" alt="Agrosuper" loading="lazy" decoding="async"></li>
+        <!-- [LOGO PROTECCIÓN] Reemplazar el nombre por el logo oficial -->
+        <li class="irb-wm-only" data-tbc="LOGO PROTECCIÓN">Protección</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 6 · BENEFICIOS ===================== -->
+<section class="irb-sec irb-s-dark" id="beneficios" aria-labelledby="k-ben">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-ben">Beneficios de la automatización con robots de software</h2>
+    <h3 class="irb-title irb-one irb-rv">Una misma automatización. <span class="irb-hl">Tres razones para celebrarla.</span></h3>
+    <div class="irb-levels">
+      <div class="irb-lvl irb-rv" style="--i:0">
+        <span class="irb-l-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M5 39h34"/><rect class="irb-b1 irb-tbb" x="9" y="24" width="6" height="15" rx="1.5"/><rect class="irb-b2 irb-tbb" x="19" y="17" width="6" height="22" rx="1.5"/><rect class="irb-b3 irb-tbb irb-a" x="29" y="9" width="6" height="30" rx="1.5"/><path class="irb-a irb-arw" d="M8 16l9-7 6 4 11-8M30 5h4v4"/></svg></span>
+        <div class="irb-lv-hd"><span class="irb-mono">Nivel 1</span><h4>Para la dirección</h4></div><p class="irb-one">Más capacidad sin crecer la nómina.</p>
+      </div>
+      <div class="irb-lvl irb-rv" style="--i:1">
+        <span class="irb-l-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><circle class="irb-ring irb-r1 irb-tb" cx="22" cy="22" r="17"/><circle class="irb-ring irb-r2 irb-tb" cx="22" cy="22" r="11"/><circle class="irb-fa irb-tb irb-dotc" cx="22" cy="22" r="4"/><path class="irb-a irb-dart" d="M22 22L38 6M33 6h5v5"/></svg></span>
+        <div class="irb-lv-hd"><span class="irb-mono">Nivel 2</span><h4>Para los líderes de área</h4></div><p class="irb-one">Procesos a tiempo, aun en picos de demanda.</p>
+      </div>
+      <div class="irb-lvl irb-rv" style="--i:2">
+        <span class="irb-l-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><g class="irb-p1"><circle cx="15" cy="14" r="5.5"/><path d="M4 37c0-6.5 5-11 11-11s11 4.5 11 11"/></g><g class="irb-p2"><circle cx="30" cy="16" r="4.5"/><path d="M27 26.5c5.5 0 10 4 10 10.5"/></g><g class="irb-bdg irb-tb"><circle class="irb-fa" cx="34" cy="8" r="6"/><path class="irb-dk" d="M31.2 8l2 2 3.8-3.8"/></g></svg></span>
+        <div class="irb-lv-hd"><span class="irb-mono">Nivel 3</span><h4>Para los equipos</h4></div><p class="irb-one">Menos trabajo mecánico, más tiempo con criterio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== METODOLOGÍA IAC ===================== -->
+<section class="irb-sec irb-s-light" id="metodologia" aria-labelledby="k-met">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-met">Cómo implementamos RPA e IA en tu empresa</h2>
+    <h3 class="irb-title irb-rv">Metodología <span class="irb-hl">IAC</span></h3>
+    <ol class="irb-tl">
+      <li class="irb-tl-track" aria-hidden="true"><span></span></li>
+      <li class="irb-rv"><span class="irb-tl-node" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span><span class="irb-m-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><g class="irb-mg"><circle cx="19" cy="19" r="11"/><path d="M27 27l9 9"/></g><path class="irb-a irb-scanl" d="M13 19h12"/></svg></span><span class="irb-num">01</span><h4>Diagnóstico</h4><p>Evaluamos tus procesos actuales e identificamos ineficiencias y su impacto en tu operación.</p></li>
+      <li class="irb-rv" style="--i:1"><span class="irb-tl-node" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span><span class="irb-m-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="9" cy="34" r="4"/><circle class="irb-fa" cx="35" cy="10" r="4"/><path class="irb-ghost" d="M12 31c6-6 2-12 10-14s8-4 10-5"/><path class="irb-a irb-route" d="M12 31c6-6 2-12 10-14s8-4 10-5" pathLength="100"/></svg></span><span class="irb-num">02</span><h4>Estrategia</h4><p>Diseñamos un modelo operativo AAO alineado con tus automatizaciones, agentes, plataformas, riesgos y objetivos de negocio.</p></li>
+      <li class="irb-rv" style="--i:2"><span class="irb-tl-node" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span><span class="irb-m-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><g class="irb-gear irb-tb"><circle cx="22" cy="22" r="7"/><path d="M22 6v5M22 33v5M6 22h5M33 22h5M10.7 10.7l3.5 3.5M29.8 29.8l3.5 3.5M10.7 33.3l3.5-3.5M29.8 14.2l3.5-3.5"/></g><circle class="irb-fa" cx="22" cy="22" r="2.5"/></svg></span><span class="irb-num">03</span><h4>Implementación</h4><p>Configuramos monitoreo, alertas, tableros, permisos, protocolos de respuesta y mecanismos de gobernanza para tus sistemas automatizados.</p></li>
+      <li class="irb-rv" style="--i:3"><span class="irb-tl-node" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 8.5l2.5 2.5L12 5.5"/></svg></span><span class="irb-m-ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M6 38h32M6 38V6"/><path class="irb-ghost" d="M10 31l8-8 6 5 12-14"/><path class="irb-a irb-opt" d="M10 31l8-8 6 5 12-14" pathLength="100"/><circle class="irb-fa irb-opd irb-tb" cx="36" cy="14" r="3"/></svg></span><span class="irb-num">04</span><h4>Optimización</h4><p>Medimos disponibilidad, tasa de éxito, incidentes, tiempos de resolución, costos operativos y oportunidades de mejora continua.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== CALCULADORA ===================== -->
+<section class="irb-sec irb-s-dark" id="calculadora" aria-labelledby="k-calc">
+  <div class="irb-wrap">
+    <h2 class="irb-kicker irb-rv" id="k-calc">Calculadora de ahorro en automatización de procesos</h2>
+    <h3 class="irb-title irb-rv">Ponle número al <span class="irb-hl">trabajo invisible</span> de tu equipo.</h3>
+    <div class="irb-calc irb-rv">
+      <form class="irb-calc-in" id="calc" novalidate onsubmit="return false">
+        <div class="irb-field">
+          <label for="c-people">Personas que hacen la tarea</label>
+          <div class="irb-num-row">
+            <input type="range" id="c-people-r" min="1" max="50" value="4" aria-label="Personas que hacen la tarea (control deslizante)">
+            <input type="number" id="c-people" min="1" max="500" step="1" value="4" inputmode="numeric">
+          </div>
+        </div>
+        <div class="irb-field">
+          <label for="c-hours">Horas por persona a la semana</label>
+          <div class="irb-num-row">
+            <input type="range" id="c-hours-r" min="1" max="40" value="10" aria-label="Horas por persona a la semana (control deslizante)">
+            <input type="number" id="c-hours" min="1" max="40" step="1" value="10" inputmode="numeric">
+          </div>
+        </div>
+        <div class="irb-field">
+          <label for="c-cost">Costo hora promedio (<span id="c-cur-l">USD</span>)</label>
+          <input type="number" id="c-cost" min="0" step="any" value="6" inputmode="decimal" aria-describedby="c-cost-h">
+        </div>
+        <p class="irb-help irb-full" id="c-cost-h">Valores de ejemplo. Cámbialos por los de tu equipo.</p>
+      </form>
+      <div class="irb-calc-out" aria-live="polite">
+        <div class="irb-out-row"><p class="irb-out-k">Horas al año en trabajo repetitivo</p><p class="irb-out-v" id="o-hours">1.920<small>h</small></p></div>
+        <div class="irb-out-row"><p class="irb-out-k">Costo anual de ese trabajo</p><p class="irb-out-v irb-amb" id="o-cost">US$ 11.520<small>USD</small></p></div>
+        <p class="irb-formula" id="o-formula">4 personas × 10 h × 48 semanas laborales</p>
+        <p class="irb-calc-note">Estimación de referencia. La revisión la valida con datos reales de tu proceso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PREGUNTAS FRECUENTES ===================== -->
+<section class="irb-sec irb-s-light" id="preguntas" aria-labelledby="k-faq">
+  <div class="irb-wrap">
+    <div class="irb-faq">
+      <div class="irb-faq-hd">
+        <h2 class="irb-kicker irb-rv" id="k-faq">Preguntas frecuentes sobre RPA y Rocketbot</h2>
+        <h3 class="irb-title irb-rv">Lo que suelen preguntarnos <span class="irb-hl">antes de empezar.</span></h3>
+      </div>
+      <div class="irb-faq-list irb-rv" style="--i:1">
+        <details><summary>¿Qué es RPA?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans">RPA (automatización robótica de procesos) son robots de software que ejecutan tareas repetitivas en los sistemas de tu empresa, como lo haría una persona: abren programas, copian datos, validan y registran.</p></details>
+        <details><summary>¿Qué es Rocketbot?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans">Rocketbot es una plataforma creada en Chile en 2018 que combina robots de software, inteligencia artificial y orquestación de procesos. IAC la distribuye e implementa en Ecuador.</p></details>
+        <details><summary>¿Qué procesos se pueden automatizar?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans">Los que son repetitivos, siguen reglas claras y pasan por sistemas digitales: registro de facturas, conciliaciones, órdenes de compra, pólizas, devoluciones, reportes y cruces de información entre plataformas.</p></details>
+        <details><summary>¿Los robots reemplazan a mi equipo?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans">No. Se quedan con lo repetitivo para que tu equipo se dedique a lo que requiere criterio, atención y decisión.</p></details>
+        <details><summary>¿Tengo que cambiar mis sistemas?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans">No. Los robots trabajan sobre los programas que ya usas: ERP, CRM, portales, correo y Excel.</p></details>
+        <details><summary>¿Qué diferencia hay entre un robot y la inteligencia artificial?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans">El robot ejecuta pasos definidos. La IA lee y entiende documentos o correos. Juntos cubren tareas que antes necesitaban a una persona de principio a fin.</p></details>
+        <!-- [CONFIRMAR CON EL EQUIPO TÉCNICO] -->
+        <details><summary>¿Cuánto tarda el primer robot?<span class="irb-pm" aria-hidden="true"></span></summary><p class="irb-ans" data-tbc="CONFIRMAR CON EQUIPO TÉCNICO">Depende del proceso. La revisión define el alcance y, con él, el plazo de tu primer robot en producción.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+</div>
+<script data-no-optimize="1" data-no-defer="1" data-cfasync="false" nowprocket>
+(function(){
+  function boot(){
+(function(){
+  'use strict';
+  var d=document, root=d.documentElement, w=window, RB=d.getElementById('iac-rb');
+  if(!RB || RB.getAttribute('data-init')) return; RB.setAttribute('data-init','1');
+  var RM=false; // las animaciones se mantienen siempre
+  var FINE=w.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var IO='IntersectionObserver' in w;
+  function $(s,c){return (c||RB).querySelector(s)}
+  function $$(s,c){return Array.prototype.slice.call((c||RB).querySelectorAll(s))}
+  function nf(dec){ return new Intl.NumberFormat('es-EC',{minimumFractionDigits:dec,maximumFractionDigits:dec}); }
+  var NF0=nf(0);
+  function fmt(n){return NF0.format(Math.round(n))}
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+
+  /* ---------- Medición ---------- */
+  function track(ev,params){ params=params||{}; try{ if(typeof w.gtag==='function') w.gtag('event',ev,params); else (w.dataLayer=w.dataLayer||[]).push(Object.assign({event:ev},params)); }catch(e){} }
+  function fb(ev,params){ try{ if(typeof w.fbq==='function') w.fbq('track',ev,params||{}); }catch(e){} }
+  fb('ViewContent',{content_name:'Landing Rocketbot por IAC'});
+  d.addEventListener('click',function(e){ var el=e.target.closest('[data-ev]'); if(!el) return; var ev=el.getAttribute('data-ev'); if(ev==='demo_repetir') return; var p={}; if(el.dataset.evCta) p.cta=el.dataset.evCta; track(ev,p); });
+
+  if(/[?&]revision\b/.test(location.search)) RB.classList.add('show-tbc');
+
+  /* ---------- Scroll ---------- */
+  var prog=$('.irb-progress'), s75=false, ticking=false;
+  function onScroll(){
+    ticking=false;
+    var y=w.scrollY||w.pageYOffset, h=root.scrollHeight-w.innerHeight, p=h>0?y/h:0;
+    prog.style.transform='scaleX('+p.toFixed(4)+')';
+    if(!s75 && p>=0.75){ s75=true; track('scroll_75'); }
+  }
+  w.addEventListener('scroll',function(){ if(!ticking){ ticking=true; w.requestAnimationFrame(onScroll); } },{passive:true});
+  onScroll();
+
+  /* ---------- Entradas y activaciones ---------- */
+  var rvs=$$('.irb-rv');
+  if(IO && !RM){
+    var rvIO=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('irb-in'); rvIO.unobserve(en.target); } }); },{rootMargin:'0px 0px -6% 0px',threshold:0.08});
+    rvs.forEach(function(el){ rvIO.observe(el); });
+  } else rvs.forEach(function(el){ el.classList.add('irb-in'); });
+
+  function once(sel,cls,th,cb){
+    var els=$$(sel); if(!els.length) return;
+    if(!IO||RM){ els.forEach(function(el){ el.classList.add(cls); cb&&cb(el); }); return; }
+    var o=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add(cls); cb&&cb(en.target); o.unobserve(en.target); } }); },{threshold:th});
+    els.forEach(function(el){ o.observe(el); });
+  }
+  function whileVisible(sel,cls,th){
+    var els=$$(sel); if(!els.length||RM) return;
+    if(!IO){ els.forEach(function(el){ el.classList.add(cls); }); return; }
+    var o=new IntersectionObserver(function(es){ es.forEach(function(en){ en.target.classList.toggle(cls,en.isIntersecting); }); },{threshold:th});
+    els.forEach(function(el){ o.observe(el); });
+  }
+  once('.irb-tl','irb-drawn',0.3);
+  whileVisible('.irb-flow','irb-play',0.25);
+  whileVisible('.irb-cap','irb-play',0.35);
+
+  /* ---------- Cifras: cuenta regresiva hasta el valor real ---------- */
+  function countDown(el){
+    var to=parseFloat(el.getAttribute('data-count')); if(isNaN(to)||RM) return;
+    var dec=parseInt(el.getAttribute('data-dec')||'0',10), F=nf(dec);
+    var from=el.hasAttribute('data-from')?parseFloat(el.getAttribute('data-from')):Math.max(to+5,Math.ceil(to*1.8));
+    var t0=null, dur=1500;
+    function f(t){ if(!t0) t0=t; var k=clamp((t-t0)/dur,0,1), e=1-Math.pow(1-k,3); var v=from+(to-from)*e; el.textContent=dec?F.format(v):fmt(v); if(k<1) w.requestAnimationFrame(f); else el.textContent=dec?F.format(to):fmt(to); }
+    w.requestAnimationFrame(f);
+  }
+  once('[data-count]','counted',0.4,countDown);
+
+  /* ---------- Hero: robots trabajando ahora ---------- */
+  (function(){
+    var list=$('#ops-list'), ops=$('.irb-hero .irb-ops'), counter=$('.irb-ops-count'); if(!list||RM) return;
+    var pool=[
+      ['Siniestro #2093 radicado con documentos leídos por IA'],['Portabilidad #5530 activada en 3 sistemas'],['Remisión #3381 cruzada con la OC de acero'],
+      ['Factura #4907 con RUC inválido, derivada a una persona','alert'],['Precios de temporada cargados en 212 tiendas'],['Póliza #88-310 renovada y notificada'],
+      ['Reporte de inventario enviado a planta'],['Orden de compra de acero #7781 aprobada'],['Factura #4822 registrada en SAP'],
+      ['Conciliación de 4 bancos cerrada'],['Reembolso verificado contra el medio de pago'],['Reporte de costos de obra consolidado']
+    ];
+    var i=0, min=3, perMin=0, paused=false, visible=true, count=parseInt(counter.getAttribute('data-count'),10), done=0;
+    ops.addEventListener('mouseenter',function(){paused=true}); ops.addEventListener('mouseleave',function(){paused=false});
+    if(IO) new IntersectionObserver(function(es){ visible=es[0].isIntersecting; }).observe(ops);
+    function pad(n){return (n<10?'0':'')+n}
+    function finish(){ var run=$('.irb-is-run',list); if(!run) return; var al=run.getAttribute('data-alert')==='1'; run.classList.remove('irb-is-run'); run.classList.add(al?'irb-is-alert':'irb-is-done'); $('.irb-r-s b',run).textContent=al?'A REVISIÓN':'LISTO'; done++; if(!al && done%2===0 && counter.classList.contains('counted')){ count++; counter.textContent=fmt(count); } }
+    function add(){
+      var item=pool[i++%pool.length]; perMin++; if(perMin>2){ perMin=1; min++; } if(min>59) min=0;
+      var li=d.createElement('li'); li.className='irb-row irb-is-run irb-enter'; if(item[1]==='alert') li.setAttribute('data-alert','1');
+      li.innerHTML='<span class="irb-r-t">08:'+pad(min)+'</span><span class="irb-r-d"></span><span class="irb-r-s"><i></i><b>EJECUTANDO</b></span>';
+      $('.irb-r-d',li).textContent=item[0];
+      var h=list.lastElementChild.getBoundingClientRect().height||60;
+      list.appendChild(li); list.style.transition='none'; list.style.transform='translateY('+h+'px)'; void list.offsetHeight; list.style.transition=''; list.style.transform='';
+      w.requestAnimationFrame(function(){ w.requestAnimationFrame(function(){ li.classList.remove('irb-enter'); }); });
+      while(list.children.length>7) list.removeChild(list.firstElementChild);
+    }
+    setInterval(function(){ if(paused||!visible||d.hidden) return; finish(); setTimeout(add,500); },2600);
+  })();
+
+  /* ---------- Bloque 1: simulación de 40 facturas ---------- */
+  (function(){
+    var box=$('#simulacion'); if(!box) return;
+    var N=40, ROB=0.5, MAN=6, SCALE=8.333, TOTAL=9000; // minutos simulados por factura; minutos simulados por segundo real
+    var lanes={ m:$('.irb-lane.irb-manual',box), r:$('.irb-lane.irb-robot',box) };
+    function build(l){ var t=$('.irb-tiles',l); t.innerHTML=''; for(var k=0;k<N;k++) t.appendChild(d.createElement('i')); return $$('i',t); }
+    var tm=build(lanes.m), tr=build(lanes.r);
+    var ckm=$('.irb-ck',lanes.m), ckr=$('.irb-ck',lanes.r), stm=$('.irb-step',lanes.m), str=$('.irb-step',lanes.r), cm=$('.irb-cnt',lanes.m), cr=$('.irb-cnt',lanes.r), sum=$('.irb-sim-sum',box);
+    function hhmm(min){ var t=8*60+Math.floor(min); var h=Math.floor(t/60), m=t%60; return (h<10?'0':'')+h+':'+(m<10?'0':'')+m; }
+    function paint(tiles,doneN,errIdx){ for(var k=0;k<N;k++){ var c=k<doneN?'irb-done':(k===doneN?'irb-run':''); if(k===errIdx) c='irb-err'; tiles[k].className=c; } }
+    function render(sim){
+      var md=Math.min(N,Math.floor(sim/MAN)), rd=Math.min(N,Math.floor(sim/ROB));
+      var err=(md===4||md===5)?4:-1, frac=(sim%MAN)/MAN;
+      paint(tm,md,err); paint(tr,rd,-1);
+      if(rd>=N){ tr.forEach(function(t){ t.className='irb-done'; }); }
+      ckm.textContent=hhmm(sim); ckr.textContent=hhmm(Math.min(sim,N*ROB));
+      cm.textContent=md+' / '+N; cr.textContent=rd+' / '+N;
+      stm.textContent=err>=0?'Corrigiendo un dato mal digitado':(frac<.25?'Abriendo el correo':frac<.5?'Descargando el PDF':frac<.85?'Digitando en el ERP':'Revisando el registro');
+      str.textContent=rd>=N?'Listo':'Leyendo, validando y registrando';
+    }
+    var raf=null, started=false;
+    function finalState(){ render(TOTAL/1000*SCALE); stm.textContent='Faltan 28 facturas'; sum.classList.remove('irb-wait'); }
+    function run(){
+      started=true; if(RM){ finalState(); return; }
+      if(raf) cancelAnimationFrame(raf); sum.classList.add('irb-wait');
+      var t0=null;
+      function f(ts){ if(!t0) t0=ts; var e=ts-t0; render(Math.min(e,TOTAL)/1000*SCALE); if(e>=TOTAL){ finalState(); raf=null; return; } raf=w.requestAnimationFrame(f); }
+      raf=w.requestAnimationFrame(f);
+    }
+    finalState();
+    if(!RM){
+      render(0); sum.classList.add('irb-wait');
+      if(IO){ var o=new IntersectionObserver(function(es){ if(es[0].isIntersecting && !started) run(); },{threshold:0.4}); o.observe(box); } else run();
+    }
+    $('.irb-sim-replay',box).addEventListener('click',function(){ track('demo_repetir'); run(); });
+    $$('[data-replay]').forEach(function(a){ a.addEventListener('click',function(){ if(started) setTimeout(run,700); }); });
+  })();
+
+  /* ---------- Pestañas de industria ---------- */
+  (function(){
+    var tl=$('[role="tablist"]'); if(!tl) return;
+    var tabs=$$('[role="tab"]',tl), ind=$('.irb-tab-ind',tl), cur=tabs[0];
+    function moveInd(t){ ind.style.transform='translateX('+t.offsetLeft+'px) scaleX('+(t.offsetWidth/100)+')'; }
+    function select(t,focus,user){
+      tabs.forEach(function(x){
+        var on=x===t, p=d.getElementById(x.getAttribute('aria-controls'));
+        x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1;
+        if(on){ p.hidden=false; if(x!==cur||!p.classList.contains('irb-show')){ p.classList.remove('irb-show'); void p.offsetHeight; w.requestAnimationFrame(function(){ p.classList.add('irb-show'); }); } }
+        else { p.hidden=true; p.classList.remove('irb-show'); }
+      });
+      cur=t; moveInd(t);
+      if(focus) t.focus();
+      if(user){ track('industria_tab',{industria:t.textContent.trim()}); var s=tl.scrollLeft, l=t.offsetLeft, r=l+t.offsetWidth; if(l<s||r>s+tl.clientWidth) tl.scrollTo({left:l-16,behavior:RM?'auto':'smooth'}); }
+    }
+    tabs.forEach(function(t,ix){
+      t.addEventListener('click',function(){ select(t,false,true); });
+      t.addEventListener('keydown',function(e){ var n=null; if(e.key==='ArrowRight') n=tabs[(ix+1)%tabs.length]; else if(e.key==='ArrowLeft') n=tabs[(ix-1+tabs.length)%tabs.length]; else if(e.key==='Home') n=tabs[0]; else if(e.key==='End') n=tabs[tabs.length-1]; if(n){ e.preventDefault(); select(n,true,true); } });
+    });
+    $$('[data-tab]').forEach(function(a){ a.addEventListener('click',function(){ var t=d.getElementById(a.getAttribute('data-tab')); if(t) select(t,false,true); }); });
+    tabs.forEach(function(x){ if(x!==cur) d.getElementById(x.getAttribute('aria-controls')).hidden=true; });
+    w.addEventListener('resize',function(){ moveInd(cur); });
+    if(d.fonts&&d.fonts.ready) d.fonts.ready.then(function(){ moveInd(cur); });
+    moveInd(cur);
+  })();
+
+  /* ---------- Calculadora ---------- */
+  (function(){
+    var f=$('#calc'); if(!f) return;
+    var P=$('#c-people'), Pr=$('#c-people-r'), H=$('#c-hours'), Hr=$('#c-hours-r'), C=$('#c-cost');
+    var oh=$('#o-hours'), oc=$('#o-cost'), of=$('#o-formula'), cl=$('#c-cur-l');
+    var WEEKS=48, DEF={COP:35000,USD:6,MXN:170}, PRE={COP:'$ ',USD:'US$ ',MXN:'$ '}, touchedCost=false, used=false, last={h:1920,c:67200000};
+    function curr(){ return ($('input[name="cur"]:checked',f)||{}).value||'USD'; }
+    function paintRange(r){ r.style.setProperty('--p',((r.value-r.min)/(r.max-r.min)*100)+'%'); }
+    function anim(from,to,render){ if(RM||from===to){ render(to); return; } var t0=null; function s(t){ if(!t0) t0=t; var k=clamp((t-t0)/500,0,1), e=1-Math.pow(1-k,3); render(from+(to-from)*e); if(k<1) w.requestAnimationFrame(s); } w.requestAnimationFrame(s); }
+    function calc(){
+      var p=Math.max(0,parseFloat(P.value)||0), h=Math.max(0,parseFloat(H.value)||0), c=Math.max(0,parseFloat(C.value)||0), cu=curr(), hrs=p*h*WEEKS, cost=hrs*c;
+      anim(last.h,hrs,function(v){ oh.innerHTML=fmt(v)+'<small>h</small>'; });
+      anim(last.c,cost,function(v){ oc.innerHTML=PRE[cu]+fmt(v)+'<small>'+cu+'</small>'; });
+      last={h:hrs,c:cost};
+      of.textContent=fmt(p)+(p===1?' persona':' personas')+' × '+fmt(h)+' h × '+WEEKS+' semanas laborales';
+      cl.textContent=cu;
+      var sumTxt='Calculadora: '+fmt(p)+(p===1?' persona':' personas')+' × '+fmt(h)+' h/semana = '+fmt(hrs)+' h al año, costo estimado '+PRE[cu]+fmt(cost)+' '+cu+'.';
+      w.__calcSummary=sumTxt;
+      var cw=$('#calc-wa'); if(cw) cw.href='https://wa.me/573136234082?text='+encodeURIComponent('Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+sumTxt);
+    }
+    function use(){ if(!used){ used=true; track('calculadora_uso'); } }
+    function link(n,r){
+      r.addEventListener('input',function(){ n.value=r.value; paintRange(r); use(); calc(); });
+      n.addEventListener('input',function(){ var v=parseFloat(n.value); if(!isNaN(v)){ r.value=clamp(v,+r.min,+r.max); paintRange(r); } use(); calc(); });
+      paintRange(r);
+    }
+    link(P,Pr); link(H,Hr);
+    var go=$('#calc-go');
+    if(go) go.addEventListener('click',function(){ var t=$('#f-task'), o=$('#f-origin'); if(t && !t.value.trim()) t.value=w.__calcSummary||''; if(o) o.value='calculadora'; });
+    C.addEventListener('input',function(){ touchedCost=true; use(); calc(); });
+    calc();
+    $$('input[name="cur"]',f).forEach(function(x){ x.addEventListener('change',function(){ if(!touchedCost) C.value=DEF[curr()]; use(); last.c=0; calc(); }); });
+  })();
+
+  /* ---------- CTA magnético ---------- */
+  if(FINE && !RM){
+    $$('.irb-magnetic').forEach(function(b){
+      b.addEventListener('mousemove',function(e){ var r=b.getBoundingClientRect(), x=(e.clientX-r.left-r.width/2)/(r.width/2), y=(e.clientY-r.top-r.height/2)/(r.height/2); b.style.setProperty('--mx',(clamp(x,-1,1)*6).toFixed(1)+'px'); b.style.setProperty('--my',(clamp(y,-1,1)*6).toFixed(1)+'px'); });
+      b.addEventListener('mouseleave',function(){ b.style.setProperty('--mx','0px'); b.style.setProperty('--my','0px'); });
+    });
+  }
+
+  /* ---------- CTA hacia el formulario de la página ----------
+     Si la página tiene un formulario con ID "diagnostico" (en Elementor: Avanzado > ID CSS),
+     los botones bajan hasta él. Si no existe, abren WhatsApp. */
+  (function(){
+    var WA='https://wa.me/573136234082?text=';
+    $$('a[href="#diagnostico"]').forEach(function(a){
+      if(d.getElementById('diagnostico')) return;
+      var msg=a.id==='calc-go'?function(){ return 'Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+(w.__calcSummary||''); }:function(){ return 'Hola IAC, quiero identificar mis primeros procesos para automatizar con Rocketbot.'; };
+      a.setAttribute('target','_blank'); a.setAttribute('rel','noopener');
+      a.href=WA+encodeURIComponent(msg());
+      a.addEventListener('click',function(){ a.href=WA+encodeURIComponent(msg()); track('whatsapp_click',{cta:a.getAttribute('data-ev-cta')||'cta'}); });
+    });
+  })();
+})();
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();
+})();
+</script>
