@@ -1641,7 +1641,8 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
   /* ---------- CTA hacia una sección de la página ----------
      Los botones con href "#agendar" o "#diagnostico" bajan suavemente hasta el
      elemento con ese ID CSS (en Elementor: Avanzado > ID CSS), aunque esté fuera
-     del widget. Si ese elemento no existe en la página, abren WhatsApp. */
+     del widget. El botón "#agendar" siempre enlaza a esa sección; solo "#diagnostico"
+     abre WhatsApp si su sección no existe. */
   (function(){
     var WA='https://wa.me/573136234082?text=';
     $$('a[href="#diagnostico"], a[href="#agendar"]').forEach(function(a){
@@ -1649,6 +1650,7 @@ html:not(.js) .ind-panel + .ind-panel{ border-top:1px solid var(--iac-line-dark)
       var msg=a.id==='calc-go'?function(){ return 'Hola IAC, quiero validar este cálculo de trabajo repetitivo. '+(w.__calcSummary||''); }:function(){ return 'Hola IAC, quiero agendar una asesoría sobre automatización con Rocketbot.'; };
       a.addEventListener('click',function(e){
         var t=d.getElementById(id);
+        if(id==='agendar' && !t) return; // siempre enlaza a #agendar, nunca a WhatsApp
         e.preventDefault();
         if(t){
           var top=t.getBoundingClientRect().top+(w.scrollY||w.pageYOffset)-100;

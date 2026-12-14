@@ -98,7 +98,7 @@ Cualquier cambio de diseño o contenido se hace en `index.html` y luego se corre
 
 
 ### Colombia
-- **Botón del hero:** "Agenda una asesoría", que baja a la sección con ID CSS `agendar`. Si esa sección no existe en la página, abre WhatsApp.
+- **Botón del hero:** "Agenda una asesoría", que siempre enlaza a la sección con ID CSS `agendar` (nunca a WhatsApp). Esa sección debe existir en la página.
 - **Textos por industria con contexto colombiano:** PQR, CRC y SIC en telecomunicaciones; SOAT y Superfinanciera en seguros; días sin IVA, derecho de retracto y factura electrónica DIAN en retail; comercio exterior y agencias de aduanas en manufactura; retenciones y retención en garantía en construcción.
 - **Calculadora:** COP por defecto, con opción USD.
 - **Publicación:** usar `elementor-rocketbot-co.html` para la página de Colombia. `elementor-rocketbot.html` es la versión base, sin país.
