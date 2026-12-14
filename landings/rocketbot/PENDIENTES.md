@@ -102,3 +102,15 @@ Cualquier cambio de diseño o contenido se hace en `index.html` y luego se corre
 - **Textos por industria con contexto colombiano:** PQR, CRC y SIC en telecomunicaciones; SOAT y Superfinanciera en seguros; días sin IVA, derecho de retracto y factura electrónica DIAN en retail; comercio exterior y agencias de aduanas en manufactura; retenciones y retención en garantía en construcción.
 - **Calculadora:** COP por defecto, con opción USD.
 - **Publicación:** usar `elementor-rocketbot-co.html` para la página de Colombia. `elementor-rocketbot.html` es la versión base, sin país.
+
+### Ecuador
+- **Botón del hero:** "Agenda una asesoría", que siempre enlaza a la sección con ID CSS `agendar` (nunca a WhatsApp). Esa sección debe existir en la página.
+- **Textos por industria con contexto ecuatoriano:**
+  - **Telecomunicaciones:** reclamos dentro de los plazos de ARCOTEL; recaudos con bancos, cooperativas y puntos de pago.
+  - **Seguros:** pólizas de vehículos, vida y asistencia médica; reembolsos médicos; Superintendencia de Compañías.
+  - **Retail:** Black Friday, temporada escolar y diciembre; comprobantes electrónicos y notas de crédito con el SRI.
+  - **Manufactura:** comercio exterior, contenedores en puerto y declaraciones en ECUAPASS. El flujo animado termina en "Aduana · ECUAPASS".
+  - **Construcción:** guías de remisión, bodega, retenciones y planillas de avance con fiscalización.
+- **Bloque 1 y panel del hero:** reportes del SRI, comprobantes electrónicos y retenciones.
+- **Calculadora:** solo USD.
+
