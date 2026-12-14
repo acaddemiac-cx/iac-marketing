@@ -114,3 +114,15 @@ Cualquier cambio de diseño o contenido se hace en `index.html` y luego se corre
 - **Bloque 1 y panel del hero:** reportes del SRI, comprobantes electrónicos y retenciones.
 - **Calculadora:** solo USD.
 
+### México
+- **Título del hero:** "Tu equipo no fue contratado para capturar datos. Pero se le va el día en eso." En toda la página se usa "capturar" en lugar de "digitar".
+- **Botón del hero:** "Agenda una asesoría", que siempre enlaza a la sección con ID CSS `agendar` (nunca a WhatsApp). Esa sección debe existir en la página.
+- **Textos por industria con contexto mexicano:**
+  - **Telecomunicaciones:** quejas ante Profeco; pagos en bancos y tiendas de conveniencia.
+  - **Seguros:** autos, vida y gastos médicos mayores; dictamen de siniestros; reportes a la CNSF.
+  - **Retail:** Buen Fin, Hot Sale y diciembre; CFDI de ingreso y de egreso con el SAT.
+  - **Manufactura:** pedimentos, agentes aduanales, VUCEM, IMMEX y Carta Porte. El flujo animado termina en "Aduana · Pedimento".
+  - **Construcción:** CFDI, complementos de pago, estimaciones de obra y registro REPSE de subcontratistas.
+- **Bloque 1:** CFDI del SAT y complementos de pago.
+- **Calculadora:** MXN por defecto, con opción USD.
+
